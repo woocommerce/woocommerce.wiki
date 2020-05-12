@@ -1,5 +1,21 @@
 This document is in progress. 
 
+WooCommerce 4.2 includes the following new features:
+
+* Ghana Address Fields
+* Mozambique Address Fields
+
+WooCommerce 4.2 includes updates to the existing feature:
+
+* WooCommerce Admin
+
+Features introduced earlier than 4.2 that we want to test in further in 4.2
+
+* WooCommerce Shipping Prompt
+* WooCommerce Payments
+
+
+
 ### Ghana Address Fields
 
 
