@@ -1,3 +1,11 @@
+This document is in progress. 
+
+### Ghana Address Fields
+
+
+### Mozambique Address Fields
+
+
 ### WooCommerce Shipping Prompt
 
 This simplifies WooCommerce Services Installation/Activation on order detail page for relevant sites.
@@ -8,7 +16,11 @@ Set up:
 - Set up site so prompt will appear:
     - WooCommerce Services plugin must **not** be installed
     - Install and activate Jetpack plugin and connect site to Jetpack
-    - Set store address to the United State
+    - Set store address to the United States 
+      - (for example: Automattic Inc.
+60 29th Street #343
+San Francisco, CA 94110
+United States of America)
     - Set store currency to U.S. dollars
 
 To test:
@@ -20,3 +32,7 @@ To test:
 
 - Prompt should be dismissible by pushing the 'x'
 - Click `Create shipping label` to install/activate WooCommerce Services and open the shipping label purchase flow.
+
+### WooCommerce Admin
+
+### WooCommerce Payments
