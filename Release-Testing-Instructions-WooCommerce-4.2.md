@@ -1,15 +1,10 @@
-WooCommerce 4.2 includes the following new features:
+WooCommerce 4.2 includes: 
 
-* [Ghana Address Fields](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#ghana-address-fields)
-* [Mozambique Address Fields](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#mozambique-address-fields)
-
-WooCommerce 4.2 includes updates to the existing feature:
-
-* [WooCommerce Admin](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#woocommerce-admin)
-
-Feature introduced earlier than 4.2 that we want to test in further in 4.2
-
-* [WooCommerce Shipping Prompt]()
+- Updates to the existing feature: [WooCommerce Admin](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#woocommerce-admin)
+- Enhancements:
+  - [Ghana Address Fields](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#ghana-address-fields)
+  - [Mozambique Address Fields](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#mozambique-address-fields)
+- A feature introduced earlier than 4.2 that we want to test in further in 4.2: [WooCommerce Shipping Prompt]()
 
 
 ### Ghana Address Fields
