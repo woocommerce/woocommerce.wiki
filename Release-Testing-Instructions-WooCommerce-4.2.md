@@ -1,5 +1,3 @@
-_This document is in progress._
-
 WooCommerce 4.2 includes the following new features:
 
 * [Ghana Address Fields](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#ghana-address-fields)
