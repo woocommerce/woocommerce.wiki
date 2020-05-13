@@ -85,3 +85,20 @@ To test:
 
 - Prompt should be dismissible by pushing the 'x'
 - Click `Create shipping label` to install/activate WooCommerce Services and open the shipping label purchase flow.
+
+<!-- WC Payments Instructions Hidden until RC  -->
+<!--
+### WooCommerce Payments
+Instructions to follow for 
+* Setting up test mode
+* Settings
+* Completing a purchase
+* Disputes
+* Deposits 
+-->
+
+<!-- Storefront Instructions Hidden until RC  -->
+<!--
+### Storefront
+Instructions to follow 
+-->
