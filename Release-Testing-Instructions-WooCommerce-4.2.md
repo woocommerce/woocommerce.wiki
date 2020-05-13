@@ -1,4 +1,4 @@
-This document is in progress. 
+_This document is in progress. _
 
 WooCommerce 4.2 includes the following new features:
 
@@ -17,7 +17,23 @@ Features introduced earlier than 4.2 that we want to test in further in 4.2
 
 
 ### Ghana Address Fields
+In 4.2 we made some changes for addresses in Ghana adding the Regions and making the Postcode / Zip optional.
 
+Add a product to your cart and go to checkout.
+
+Select Ghana as your Country/Region on the checkout billing details.
+
+You should see a list of Ghana Regions appear
+
+![](https://cldup.com/7A_f8YLq2i.png)
+
+You should also see the Postcode / Zip field become optional.
+![](https://cldup.com/wGr1DynL8j.png)
+
+Please test around this.
+
+An example Ghana address if needed
+`1234 Quartey Papafio Ave, Accra, Greater Accra, Ghana`
 
 ### Mozambique Address Fields
 
