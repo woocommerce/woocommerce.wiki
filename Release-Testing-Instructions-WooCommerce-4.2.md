@@ -6,6 +6,8 @@ WooCommerce 4.2 includes:
   - [Mozambique Address Fields](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#mozambique-address-fields)
 - A feature introduced earlier than 4.2 that we want to test in further in 4.2: [WooCommerce Shipping Prompt]()
 
+***
+
 ### WooCommerce Admin
 In 4.2 the main updates to WooCommerce Admin are backend changes so we are mainly concerned with any regressions to existing functionality.
 
@@ -19,6 +21,7 @@ Therefore we would like to do some testing in 4.2 around the following areas and
 * Marketplace Hub - We can use the same steps as for the testing in 4.1 **except for the section "3. Google Ads for WooCommerce"** but using 4.2
 [https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-marketing-hub](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-marketing-hub)
 
+***
 
 ### Ghana Address Fields
 In 4.2 we made some changes for addresses in Ghana adding the Regions and making the Postcode / Zip optional.
@@ -40,6 +43,8 @@ Please test around this.
 An example Ghana address if needed
 `1234 Quartey Papafio Ave, Accra, Greater Accra, Ghana`
 
+***
+
 ### Mozambique Address Fields
 In 4.2 we made some changes for addresses in Mozambique adding the Provinces.
 
@@ -55,8 +60,7 @@ Please test around this.
 An example Mozambique address if needed
 `12345 Av. Marginal, Maputo, Maputo, Mozambique`
 
-
-
+***
 
 ### WooCommerce Shipping Prompt
 
