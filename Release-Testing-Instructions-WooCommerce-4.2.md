@@ -1,4 +1,4 @@
-_This document is in progress. _
+_This document is in progress._
 
 WooCommerce 4.2 includes the following new features:
 
@@ -28,6 +28,7 @@ You should see a list of Ghana Regions appear
 ![](https://cldup.com/7A_f8YLq2i.png)
 
 You should also see the Postcode / Zip field become optional.
+
 ![](https://cldup.com/wGr1DynL8j.png)
 
 Please test around this.
@@ -49,10 +50,10 @@ Set up:
     - WooCommerce Services plugin must **not** be installed
     - Install and activate Jetpack plugin and connect site to Jetpack
     - Set store address to the United States 
-      - (for example: Automattic Inc.
-60 29th Street #343
-San Francisco, CA 94110
-United States of America)
+      - (for example: `Automattic Inc.`
+`60 29th Street #343`
+`San Francisco, CA 94110`
+`United States of America`)
     - Set store currency to U.S. dollars
 
 To test:
