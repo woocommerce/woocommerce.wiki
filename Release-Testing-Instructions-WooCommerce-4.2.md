@@ -79,5 +79,16 @@ To test:
 - Click `Create shipping label` to install/activate WooCommerce Services and open the shipping label purchase flow.
 
 ### WooCommerce Admin
+In 4.2 the main updates to WooCommerce Admin are backend changes so we are mainly concerned with any regressions to existing functionality.
+
+Therefore we would like to do some testing around the following areas and make sure everything still loads as it should ok.
+
+* Onboarding Wizard - We can use the same steps as for the testing in 4.1 but using 4.2 [https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-onboarding-experience](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-onboarding-experience)
+* WooCommerce Dashboard - We can use the same steps as for the testing in 4.0 but using 4.2
+[https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0#-woocommerce--dashboard](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0#-woocommerce--dashboard)
+* Analytics - We can use the same steps as for the testing in 4.0 but using 4.2
+[https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0#-analytics](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0#-analytics)
+* Marketplace Hub - We can use the same steps as for the testing in 4.1 but using 4.2
+[https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-marketing-hub](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-marketing-hub)
 
 ### WooCommerce Payments
