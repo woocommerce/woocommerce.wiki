@@ -93,3 +93,9 @@ To test:
 - Click `Create shipping label` to install/activate WooCommerce Services and open the shipping label purchase flow.
 
 ### WooCommerce Payments
+Instructions to follow for 
+* Setting up test mode
+* Settings
+* Completing a purchase
+* Disputes
+* Deposits 
