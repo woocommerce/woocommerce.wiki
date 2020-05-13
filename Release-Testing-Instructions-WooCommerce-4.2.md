@@ -7,10 +7,9 @@ WooCommerce 4.2 includes updates to the existing feature:
 
 * [WooCommerce Admin](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#woocommerce-admin)
 
-Features introduced earlier than 4.2 that we want to test in further in 4.2
+Feature introduced earlier than 4.2 that we want to test in further in 4.2
 
 * [WooCommerce Shipping Prompt]()
-* [WooCommerce Payments]()
 
 
 ### Ghana Address Fields
@@ -89,11 +88,3 @@ To test:
 
 - Prompt should be dismissible by pushing the 'x'
 - Click `Create shipping label` to install/activate WooCommerce Services and open the shipping label purchase flow.
-
-### WooCommerce Payments
-Instructions to follow for 
-* Setting up test mode
-* Settings
-* Completing a purchase
-* Disputes
-* Deposits 
