@@ -37,7 +37,19 @@ An example Ghana address if needed
 `1234 Quartey Papafio Ave, Accra, Greater Accra, Ghana`
 
 ### Mozambique Address Fields
+In 4.2 we made some changes for addresses in Mozambique adding the Provinces.
 
+Add a product to your cart and go to checkout.
+
+Select Ghana as your Country/Region on the checkout billing details.
+
+You should see a list of Mozambique Provinces appear.
+![](https://cldup.com/COvJV5naRM.png)
+
+Please test around this.
+
+An example Mozambique address if needed
+`12345 Av. Marginal, Maputo, Maputo, Mozambique`
 
 ### WooCommerce Shipping Prompt
 
