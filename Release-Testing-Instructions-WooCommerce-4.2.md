@@ -16,7 +16,7 @@ Therefore we would like to do some testing in 4.2 around the following areas and
 * Onboarding Wizard - We can use [the same steps as for the testing in 4.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-onboarding-experience) but using 4.2
 * WooCommerce Dashboard - We can use [the same steps as for the testing in 4.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0#-woocommerce--dashboard) but using 4.2
 * Analytics - We can use [the same steps as for the testing in 4.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0#-analytics) but using 4.2
-* Marketplace Hub - We can use [the same steps as for the testing in 4.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-marketing-hub) **except for the section "3. Google Ads for WooCommerce"** but using 4.2
+* Marketplace Hub - We can use [the same steps as for the testing in 4.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-marketing-hub)  but using 4.2
 
 ***
 
