@@ -8,12 +8,12 @@ WooCommerce 4.2 includes:
 
 ***
 
-### WooCommerce Admin
+## WooCommerce Admin
 In 4.2 the main updates to WooCommerce Admin are backend changes so we are mainly concerned with any regressions to existing functionality.
 
 Therefore we would like to do some testing in 4.2 around the following areas and make sure everything still loads as it should ok.
 
-#### Onboarding Jetpack Connection Flow Test
+### Onboarding Jetpack Connection Flow Test
 
 In 4.2 we will be adding back in the flow to connect a WooCommerce site to Jetpack at the end of the onboarding wizard.
 
@@ -22,7 +22,7 @@ To setup properly for this test, **please be sure to do the following**:
 - If Jetpack is installed, please disconnect and deactivate the plugin. For instructions on how to disconnect Jetpack from WordPress.com please see [this page](https://jetpack.com/support/disconnect-jetpack-sites/) and the section titled *Disconnect an active Jetpack site, using wp-admin.*
 - If WooCommerce Services is installed, please deactivate it.
 
-##### Flow 1: Skip Jetpack/WooCommerce Services Install
+#### Flow 1: Skip Jetpack/WooCommerce Services Install
 1. Launch the Onboarding Wizard by visiting `wp-admin/admin.php?page=wc-admin&reset_profiler=1`
 2. Be sure to use a US-based address, and do not click "CBD" on the industries page. But otherwise select any options you please.
 3. After selecting a theme, you should see the following screen:
@@ -34,7 +34,7 @@ To setup properly for this test, **please be sure to do the following**:
 
 ![](https://cldup.com/8xsMiSrkSi-3000x3000.png)
 
-##### Flow 2: Jetpack Connection 
+#### Flow 2: Jetpack Connection 
 
 Verify you have reset your test site and Jetpack and WooCommerce Services are not active. 
 
@@ -47,7 +47,7 @@ Please note that sometimes the initial connection will fail, and you will be sho
 
 3. Once you see a screen like the above, click "Approve", and verify you are redirected back to the WooCommerce Dashboard with the setup checklist shown.
 
-#### Onboarding Tracks Opt In/Out Test
+### Onboarding Tracks Opt In/Out Test
 
 1. Open the network tab and search for `t.gif`
 
@@ -61,7 +61,7 @@ Please note that sometimes the initial connection will fail, and you will be sho
 
 4. Also check that requests for t.gif ARE made after the checkbox is ticked.
 
-#### Other Tests
+### Other Tests
 
 * Onboarding Wizard - We can use [the same steps as for the testing in 4.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-onboarding-experience) but using 4.2
 * WooCommerce Dashboard - We can use [the same steps as for the testing in 4.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0#-woocommerce--dashboard) but using 4.2
@@ -70,7 +70,7 @@ Please note that sometimes the initial connection will fail, and you will be sho
 
 ***
 
-### Ghana Address Fields
+## Ghana Address Fields
 In 4.2 we made some changes for addresses in Ghana adding the Regions and making the Postcode / Zip optional.
 
 Add a product to your cart and go to checkout.
@@ -92,7 +92,7 @@ An example Ghana address if needed
 
 ***
 
-### Mozambique Address Fields
+## Mozambique Address Fields
 In 4.2 we made some changes for addresses in Mozambique adding the Provinces.
 
 Add a product to your cart and go to checkout.
@@ -109,7 +109,69 @@ An example Mozambique address if needed
 
 ***
 
-### WooCommerce Shipping Prompt
+
+## WooCommerce Payments
+
+### Setting up test mode
+- Create a new site, and activate and connect Jetpack
+- Follow the instructions here to enable WooCommerce Payments Developer Mode https://docs.woocommerce.com/document/payments/testing/dev-mode/#section-1 
+  - As an alternative to editing wp-config.php, the line can be added in a new snippet after installing and activating the “Code Snippets” plugin
+- Follow the instructions here to confirm Developer Mode is active and set up a test account https://docs.woocommerce.com/document/payments/testing/dev-mode/#section-3
+  - Note: You cannot re-use a site for this. It must be a fresh site. Once established, WooCommerce Payments account information is hard-wired to a site on Automattic servers. While it is possible to break that connection, it requires a manual step by Automattic engineers.
+
+### Reviewing Settings, Completing Purchases
+- Navigate to wp-admin > Payments > Settings
+- Verify you can toggle Enable WooCommerce Payments to off.
+  - Verify after doing so that WooCommerce Payments is no longer available as a payment option on checkout
+- Verify you can toggle Enable WooCommerce Payments to on.
+  - Verify after doing so that WooCommerce Payments is again available in checkout. In checkout, WooCommerce Payments appears as follows:
+![](https://cldup.com/B_t-9KBpve.png)
+- Verify that the View and edit account details link takes you to a hosted account details page on stripe.com and that it includes a return link (in the header) to your site settings
+- Verify that your Account status is presented and shows all is complete
+![](https://cldup.com/zSPklvCx2B.png)
+- With Manual capture unchecked (the default), complete a test purchase using WooCommerce Payments. Toggle Manual Capture to checked and complete another purchase. Toggle it back to Manual Capture unchecked.
+- For a test card, use 4242 4242 4242 4242 with exp 12/23 and CVC 123
+- You’ll validate that the transactions were captured vs authorized in a later test.
+
+### Viewing All Transactions, A Specific Transaction
+- Navigate to wp-admin > Payments > Transactions
+- Verify you see your test purchases in the list, except for any authorization only orders which should NOT appear (yet)
+![](https://cldup.com/k1p_x0BOn3.png)
+- Navigate to wp-admin > WooCommerce > Orders
+- Capture the funds for the authorization only order (for that order, under Order Options, choose Capture Charge and then Update) 
+![](https://cldup.com/VP01tYJsOt.png) should update to ![](https://cldup.com/o0OlIWD8lo.png)
+- Navigate to wp-admin > Payments > Transactions
+- Verify you see your test purchases in the list, including the order you just captured
+![](https://cldup.com/EN9nLUmZVA.png)
+  - Click anywhere on any transaction row (except the Deposit details link) and verify you can view details for it, e.g. ![](https://cldup.com/qfotzdHl4G.png)
+
+
+### Completing a Purchase That Results in a Dispute
+- Repeat checkout as above, but use test card 4000 0000 0000 0259 12/23 123 to have the transaction immediately flagged as fraudulent
+- Navigate to wp-admin > Payments > Disputes and ensure the transaction appears there
+![](https://cldup.com/hydxB65Ozz.png)
+
+### Viewing All Disputes, A Specific Dispute
+- Repeat the above transaction if desired to get more disputes in the list view
+- Verify you can click anywhere on a dispute row (except the order number link) to navigate to a detail view, e.g ![](https://cldup.com/7PK0uYSC4j.png)
+
+### Accepting a dispute
+- Verify you can click the Accept dispute button to accept the dispute and that the status is updated to “Lost” in the list, e.g.: ![](https://cldup.com/nJRbTCSfDM.png)
+
+### Challenging a dispute
+- Repeat the process above as needed to get another disputed transaction to work with. This time click on the Challenge dispute button to see the evidence form, e.g. ![](https://cldup.com/LTrxi45kAE.png)
+- Complete the form. If you enter “winning_evidence” here, you’ll win the dispute: ![](https://cldup.com/_zB0jrAKdw.png)
+- Won disputes look like this: ![](https://cldup.com/j10fBn3OGX.png)
+- If you enter “losing_evidence” instead, you’ll lose the dispute
+
+### Viewing All Deposits, A Specific Deposit
+- Navigate to wp-admin > Payments > Deposits
+- Ensure you see a list of deposits (you should have at least one) ![](https://cldup.com/YOhtZi5Vrb.png)
+- Verify you can click anywhere on a deposit row to see details for that deposit ![](https://cldup.com/e5Sl7MMzhC.png)
+
+***
+
+## WooCommerce Shipping Prompt
 
 This simplifies WooCommerce Services Installation/Activation on order detail page for relevant sites.
 
@@ -136,19 +198,7 @@ To test:
 - Prompt should be dismissible by pushing the 'x'
 - Click `Create shipping label` to install/activate WooCommerce Services and open the shipping label purchase flow.
 
-<!-- WC Payments Instructions Hidden until RC  -->
-<!--
-### WooCommerce Payments
-Instructions to follow for 
-* Setting up test mode
-* Settings
-* Completing a purchase
-* Disputes
-* Deposits 
--->
+***
 
-<!-- Storefront Instructions Hidden until RC  -->
-<!--
-### Storefront
-Instructions to follow 
--->
+## Storefront
+Instructions can be found here [here on the Storefront wiki](https://github.com/woocommerce/storefront/wiki/Release-testing-instructions:-Storefront-2.5.7)
