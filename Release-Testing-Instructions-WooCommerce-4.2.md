@@ -57,9 +57,9 @@ Please note that sometimes the initial connection will fail, and you will be sho
 
 ![](https://cldup.com/ymKGwtACGC.png)
 
-3. Check that no further requests for t.gif are made after the checkbox is unticked.
+3. Continue on and check that no further requests for t.gif are made after the checkbox is unticked.
 
-4. Check that requests for t.gif ARE made after the checkbox is ticked.
+4. Also check that requests for t.gif ARE made after the checkbox is ticked.
 
 #### Other Tests
 
