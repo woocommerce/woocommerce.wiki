@@ -47,6 +47,20 @@ Please note that sometimes the initial connection will fail, and you will be sho
 
 3. Once you see a screen like the above, click "Approve", and verify you are redirected back to the WooCommerce Dashboard with the setup checklist shown.
 
+#### Onboarding Tracks Opt In/Out Test
+
+1. Open the network tab and search for `t.gif`
+
+![](https://cldup.com/qE-kgl5OeM.png)
+
+2. After filing in store details on the first of the Onboarding Wizard, you will see this confirmation modal.
+
+![](https://cldup.com/ymKGwtACGC.png)
+
+3. Check that no further requests for t.gif are made after the checkbox is unticked.
+
+4. Check that requests for t.gif ARE made after the checkbox is ticked.
+
 #### Other Tests
 
 * Onboarding Wizard - We can use [the same steps as for the testing in 4.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-onboarding-experience) but using 4.2
