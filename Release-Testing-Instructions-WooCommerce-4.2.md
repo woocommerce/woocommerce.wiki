@@ -7,7 +7,8 @@ WooCommerce 4.2 includes:
 - Features introduced earlier than 4.2 that we want to test in further in 4.2: 
   - [WooCommerce Payments](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#woocommerce-payments)
   - [WooCommerce Shipping Prompt](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#woocommerce-shipping-prompt)
-
+- Other:
+  - [The Storefront theme is aligning its 2.5.7 release with WooCommerce 4.2](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.2#storefront)
 ***
 
 ## WooCommerce Admin
