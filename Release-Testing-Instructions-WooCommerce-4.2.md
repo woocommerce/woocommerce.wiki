@@ -52,7 +52,7 @@ Please note that sometimes the initial connection will fail, and you will be sho
 
 ### Onboarding Tracks Opt In/Out Test
 
-1. Open the network tab and search for `t.gif`
+1. Open your browsers developer tools ([Chrome Instructions](https://developers.google.com/web/tools/chrome-devtools/open#chrome), [Safari Instructions](https://support.apple.com/en-gb/guide/safari/sfri20948/mac)) and open the network tab and search for `t.gif`
 
 ![](https://cldup.com/qE-kgl5OeM.png)
 
