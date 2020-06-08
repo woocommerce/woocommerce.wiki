@@ -4,6 +4,7 @@ WooCommerce 4.3 includes:
 
 - [New WooCommerce Home section](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#new-woocommerce-home-section)
 - [New rule-based Inbox system](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#new-rule-based-inbox-system)
+- Coupons moved to the Marketing section
 
 
 ***
@@ -14,5 +15,9 @@ WooCommerce 4.3 includes:
 Testing instructions here. 
 
 ## New rule-based Inbox system
+
+Testing instructions here. 
+
+## Coupons moved to the Marketing section
 
 Testing instructions here. 
