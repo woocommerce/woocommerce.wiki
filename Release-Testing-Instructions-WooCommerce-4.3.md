@@ -3,7 +3,7 @@ _This document is in progress._
 WooCommerce 4.3 includes:
 
 - [New WooCommerce Home section](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#new-woocommerce-home-section)
-- New rule-based Inbox system
+- [New rule-based Inbox system](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#new-rule-based-inbox-system)
 
 
 ***
