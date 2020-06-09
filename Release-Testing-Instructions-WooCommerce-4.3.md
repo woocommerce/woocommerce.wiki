@@ -24,6 +24,8 @@ Testing instructions here.
 
 ## Updates to WooCommerce Product Blocks
 
+These testing instructions are based on the testing instruction published specifically for WooCommerce Products Blocks [2.6.0](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/release/2.7/docs/testing/releases/260.md) and [2.7.0](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/release/2.7/docs/testing/releases/270.md).
+
 ### All Products
 
 - All of these tests should be done in Safari, Chrome, and Firefox (latest version).
