@@ -164,7 +164,3 @@ Support was added for showing category images in the Product Categories block. T
 
 ### Disabled blocks
 - Verify you can't add any of these blocks: _Cart_, _Checkout_ and _Single Product_.
-
-### `wc_reserved_stock` table
-
-If you have never installed WooCommerce Blocks plugin, check your database and verify you don't have any table named `wc_reserved_stock`.
