@@ -69,7 +69,7 @@ To use it you must:
 
 
 #### Unread notifications
-- Verify that the messages have the right style for `read` and `unread` messages. To do this add a new message using the [helper plugin](https://gist.github.com/octaedro/864315edaf9c6a2a6de71d297be1ed88) mentioned above.
+- Verify that the messages have the right style for `read` and `unread` messages. To do this add a new message using the [helper plugin](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#helper-plugin) mentioned above.
 - Verify that the number of `unread` notes corresponds with the notes not yet read.
 
 ![](https://i.imgur.com/Nfutbi6.png)
@@ -84,7 +84,7 @@ To use it you must:
 
 ![](https://i.imgur.com/eRJZqnD.gif)
 
-To undelete a notification you can press `Undo` in the Snackbar that appears after deleting or you can use the [helper plugin](https://gist.github.com/octaedro/864315edaf9c6a2a6de71d297be1ed88).
+To undelete a notification you can press `Undo` in the Snackbar that appears after deleting or you can use the [helper plugin](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#helper-plugin).
 
 
 #### Undo
