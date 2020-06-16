@@ -164,7 +164,7 @@ These testing instructions are based on the testing instruction published specif
 
 ### All Products
 
-- All of these tests should be done in Safari, Chrome, and Firefox (latest version).
+- All of these tests should be done in Safari, Chrome, Firefox (latest version) and Internet Explorer 11.
 - Also validate the behaviour of the block in mobile views vs desktop.
 
 * [ ] Verify the block can be added to a new page.
