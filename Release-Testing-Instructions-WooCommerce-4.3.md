@@ -31,12 +31,12 @@ To prepare for this test flow, please setup a **new site** with WooCommerce 4.3
 
 ![](https://cldup.com/NocDyc134L-2000x2000.png)
 
-4. Please note that the contenst of the Inbox pictured above may vary depending on the options you selected during the onboarding wizard.
+4. Please note that the contents of the Inbox pictured above may vary depending on the options you selected during the onboarding wizard.
 5. Test Setup Checklist Dismiss: You can either complete all items in the setup checklist, or click the ellipsis menu and hide it:
 
 ![](https://cldup.com/7wQ7JpPKpN-2000x2000.png)
 
-6. After dismissing or completeing the setup checklist, verify that the "Store Management" quick links box is now displayed in the right column
+6. After dismissing or completing the setup checklist, verify that the "Store Management" quick links box is now displayed in the right column
 
 ![](https://cldup.com/5U0GzJrn4f.png)
 
@@ -63,7 +63,7 @@ To complete this step, you will need to have a site that is already setup runnin
 6. Click on Home, and verify the new Home Screen is shown.
 7. Click on the Analytics menu item, and verify the Analytics Overview screen is shown.
 
-### Testing Homescreen Functionality
+### Testing Home Screen Functionality
 
 Using either of the flows above, with the home screen active, you can also test the following items.
 
