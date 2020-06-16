@@ -292,7 +292,12 @@ To test:
 
 ![](https://cldup.com/d2WNVJE_KG.jpg)
 
-- Set tax rate to 15%
+- Set tax rate to 15%:
+
+![](https://cldup.com/xCgnXjlim3.jpg)
+
 - Create 2 products, one with a price of 99.48 and the next with the price of 108.68
 - Create order in admin with 6 of each item
 - Click on recalculate. You should see that the total will match the sum of item subtotal and taxes:
+
+![](https://cldup.com/bU4XWIidYu.jpg)
