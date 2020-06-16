@@ -3,8 +3,6 @@ _This document is in progress._
 WooCommerce 4.3 includes:
 
 - [New WooCommerce Home section](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#new-woocommerce-home-section)
-- [New rule-based Inbox system](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#new-rule-based-inbox-system)
-- [Coupons moved to the Marketing section](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#coupons-moved-to-the-marketing-section)
 - [Updates to WooCommerce Product Blocks](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#updates-to-woocommerce-product-blocks)
 
 ***
@@ -130,33 +128,6 @@ Also, a placeholder will appear instead of the messages while loading.
 - Verify that the new design for the empty inbox message list in the inbox panel is visible.
 
 ![screenshot-empty](https://user-images.githubusercontent.com/1314156/81985436-a594fc80-960c-11ea-878a-5356f40783ef.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## New rule-based Inbox system
-
-Testing instructions here. 
-
-## Coupons moved to the Marketing section
-
-Testing instructions here. 
 
 ## Updates to WooCommerce Product Blocks
 
