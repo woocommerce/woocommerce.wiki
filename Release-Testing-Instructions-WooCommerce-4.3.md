@@ -3,6 +3,7 @@ WooCommerce 4.3 includes:
 - [Updates to the Onboarding Checklist](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#updates-to-the-onboarding-checklist)
 - [New WooCommerce Home section](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#new-woocommerce-home-section)
 - [Updates to WooCommerce Product Blocks](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.3#updates-to-woocommerce-product-blocks)
+- [Notable Bug Fixes]()
 
 ***
 
@@ -279,3 +280,5 @@ Support was added for showing category images in the Product Categories block. T
 
 ### Disabled blocks
 - Verify you can't add any of these blocks: _Cart_, _Checkout_ and _Single Product_.
+
+## Notable Bug Fixes
