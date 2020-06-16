@@ -283,7 +283,7 @@ Support was added for showing category images in the Product Categories block. T
 
 ## Notable Bug Fixes
 
-Fix rounding issue ([#26583](https://github.com/woocommerce/woocommerce/pull/26583))
+1) Fix rounding issue ([#26583](https://github.com/woocommerce/woocommerce/pull/26583))
 
 To test:
 
