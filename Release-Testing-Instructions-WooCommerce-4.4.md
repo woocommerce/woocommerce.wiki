@@ -41,8 +41,6 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 4 - Recommended Coupon Extensions
 
-**Recommended extensions icons are currently a default grey icon - we can update remotely.**
-
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * [Ensure Marketplace Suggestions option is enabled](https://docs.woocommerce.com/document/marketing-hub/#section-4) 
@@ -64,8 +62,6 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 * Navigate to WooCommerce > Marketing > Coupons and confirm that the extension is no longer listed as a recommendation.
 
 ### Flow 6 - WooCommerce Knowledge Base
-
-**Currently on 3 Coupon related posts.**
 
 * Setup a new site with 4.x
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
