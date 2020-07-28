@@ -83,9 +83,11 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 These testing instructions are based on the testing instruction published specifically for WooCommerce Products Blocks [2.7.1](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/release/2.7/docs/testing/releases/271.md), [2.7.2](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/release/2.7/docs/testing/releases/272.md), [2.8.0](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/release/2.7/docs/testing/releases/280.md), [2.9.0](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/release/2.7/docs/testing/releases/290.md), and [3.0.0](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/release/2.7/docs/testing/releases/300.md).
 
 
-### Product Categories List <!-- heading -->
+### Disabled blocks
 
-#### Fix Product Categories List breaking when changing align attribute. <!-- heading -->
+- Verify you can't add any of these blocks: _Cart_, _Checkout_ and _Single Product_.
+
+### Fix Product Categories List breaking when changing align attribute. <!-- heading -->
 
 - [ ] Add a Product Categories List block to a page.
 - [ ] Switch to _Full Width_ align.
@@ -126,7 +128,9 @@ These testing instructions are based on the testing instruction published specif
 ### Remove Dashicon classes
 
 Filter Products by Attribute block: set Query Type: AND, Display Style: Dropdown. Then, select a value and check that the cross icon still shows up correct.
+
 ![image](https://user-images.githubusercontent.com/3616980/87140925-8cbe6580-c2a2-11ea-84da-24bd67923d0a.png)
+
 
 ### Unify Chip styles
 
@@ -142,8 +146,6 @@ Filter Products by Attribute block: set Query Type: AND, Display Style: Dropdown
 4. Catching regressions:
   4.1. Verify there are no regression in the Filter Products by Attribute and the Active Filters blocks with other attribute combinations: verify everything is still working and there are no visual bugs.
 
-### Disabled blocks
-- Verify you can't add any of these blocks: _Cart_, _Checkout_ and _Single Product_.
 
 ***
 
