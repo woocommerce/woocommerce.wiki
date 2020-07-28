@@ -215,7 +215,7 @@ Modify the "Kid shoes" product so that all the variations have the sport style, 
 
 
 1. Start creating a new order in the admin view, and add a product with managed stock.
-2. Product stock will only be reduced when order is saved and moved into `processing` or `completed` status.
+2. Product stock will only be reduced when order is saved and moved into `on-hold`, `processing`, or `completed` status.
 
 ***
 
