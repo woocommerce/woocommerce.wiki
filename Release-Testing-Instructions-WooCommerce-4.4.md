@@ -205,6 +205,9 @@ These testing instructions are based on the testing instruction published specif
 
 -  Add a Product Categories List block to a page.
 -  Switch to _Full Width_ align.
+
+![](https://cldup.com/MIrncFbgbk.png)
+
 -  Verify the block doesn't show an error.
 -  If you are using Storefront or another theme with sidebar, make sure the page has the _Full Width_ template.
 -  Open the page in the frontend and verify the Product Categories List block is aligned as a full width block.
@@ -228,6 +231,10 @@ These testing instructions are based on the testing instruction published specif
 ### Lazy Loading Atomic Components
 
 - Test the All Products block and verify that editing element blocks (the inner blocks that can be added/re-positioned for the rendered grid) on the backend and the behavior of those blocks on the frontend work as expected. The All Products block should work with existing filter blocks as well.
+
+![](https://cldup.com/XaX-swIPvu.png)
+![](https://cldup.com/DirPOEDSyA.png)
+
 - Verify adding the All Products block to a new page works as expected with no errors.
 - Verify loading a pre-existing page with the block from an earlier version of the blocks plugin works as expected.
 
@@ -235,6 +242,7 @@ These testing instructions are based on the testing instruction published specif
 
 Filter Products by Attribute block: set Query Type: AND, Display Style: Dropdown. Then, select a value and check that the cross icon still shows up correct.
 
+![](https://cldup.com/rLkVKTAmPJ.png)
 ![image](https://user-images.githubusercontent.com/3616980/87140925-8cbe6580-c2a2-11ea-84da-24bd67923d0a.png)
 
 
@@ -247,6 +255,9 @@ Filter Products by Attribute block: set Query Type: AND, Display Style: Dropdown
   *   Verify chips have the correct styles.
   *   Try removing them with the keyboard (backspace or <kbd>Del</kbd>).
   *   Try removing them clicking on the chip name.
+
+![](https://cldup.com/OlEYusbkFO.png)
+
 * Active Filters:
   *   Verify chips have the correct styles.
 * Catching regressions:
