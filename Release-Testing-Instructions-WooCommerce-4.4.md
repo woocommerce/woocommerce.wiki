@@ -12,7 +12,7 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 1 - Coupon Menu 
 
-* Setup a new site with 4.x
+* Setup a new site with 4.4
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * Navigate to **WooCommerce > Coupons** (click the menu item)
 * Confirm you are redirected to the new location **WooCommerce > Marketing > Coupons** and that the [admin notice is visible at the top of the page](https://d.pr/i/2u6aeZ ). 
@@ -24,7 +24,7 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 2 - Add Coupons
 
-* Setup a new site with 4.x
+* Setup a new site with 4.4
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * Navigate to **WooCommerce > Marketing > Coupons**
 * [Add a coupon](https://docs.woocommerce.com/document/coupon-management/) 
@@ -33,7 +33,7 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 3 -  Disable Coupon Management
 
-* Setup a new site with 4.x
+* Setup a new site with 4.4
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * Confirm **WooCommerce > Marketing > Coupons** is visible
 * Now go and [disable coupon management](https://docs.woocommerce.com/document/coupon-management/)
@@ -41,7 +41,7 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 4 - Recommended Coupon Extensions
 
-* Setup a new site with 4.x
+* Setup a new site with 4.4
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * [Ensure Marketplace Suggestions option is enabled](https://docs.woocommerce.com/document/marketing-hub/#section-4) 
 * Navigate to **WooCommerce > Marketing > Coupons**
@@ -53,7 +53,7 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 5 - Installed Recommended Extension
 
-* Setup a new site with 4.x
+* Setup a new site with 4.4
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * [Ensure Marketplace Suggestions option is enabled](https://docs.woocommerce.com/document/marketing-hub/#section-4) 
 * Navigate to **WooCommerce > Marketing > Coupons**
@@ -63,7 +63,7 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 6 - WooCommerce Knowledge Base
 
-* Setup a new site with 4.x
+* Setup a new site with 4.4
 * [Ensure coupon management is enabled](https://docs.woocommerce.com/document/coupon-management/) 
 * Navigate to **WooCommerce > Marketing > Coupons**
 * Confirm that the “Knowledgebase Articles” card is visible
@@ -71,7 +71,7 @@ The existing coupon management interface in WooCommerce core is moving to be loc
 
 ### Flow 7 - Profile Colours Picked up by Marketing Pages
 
-* Setup a new site with 4.x
+* Setup a new site with 4.4
 * [Change your profile color scheme](https://www.siteground.com/tutorials/wordpress/color-scheme/)
 * Navigate to **WooCommerce > Marketing** and **WooCommerce > Marketing > Coupons**
 * Confirm color schemes are adjusted to accommodate profile color scheme changes
