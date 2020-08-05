@@ -335,3 +335,9 @@ Modify the "Kid shoes" product so that all the variations have the sport style, 
 
 ***
 
+### 4. Fix . (#[27175](https://github.com/woocommerce/woocommerce/pull/27175))
+
+1. Login as a customer, go to the orders page in My Account 
+2. Verify that all your orders are listed (place a new order if you didn't have any).
+
+![](https://cldup.com/IMGJM5eHaf.png)
