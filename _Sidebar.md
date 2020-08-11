@@ -4,7 +4,7 @@
 - [SCSS and JS minification](https://github.com/woocommerce/woocommerce/wiki/Minification-of-SCSS-and-JS)
 - [Naming conventions](https://github.com/woocommerce/woocommerce/wiki/Naming-conventions)
 - [CSS SASS coding guidelines and naming conventions](CSS-SASS-coding-guidelines-and-naming-conventions)
-- [Core Testing Checklist](https://github.com/woocommerce/woocommerce/wiki/Core-Testing-Checklist)
+- [Critical Flows](https://github.com/woocommerce/woocommerce/wiki/Critical-Flows)
 - [String localisation guidelines](String-localisation-guidelines)
 - [Translating WooCommerce](Translating-WooCommerce)
 - [Deprecation in core](Deprecation-in-core)
