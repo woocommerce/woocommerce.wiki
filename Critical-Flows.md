@@ -61,6 +61,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Merchant  | Orders       | Search Orders                                                    |
 | Merchant  | Orders       | Filter Orders by order status                                    |
 | Merchant  | Email        | Merchant Order Emails (New Order, Payment Auth etc) Recieved     |
+| Merchant  | Plugins      | Can update WooCommerce                                           |
 | Merchant  | Extensions   | Can initiate WooCommerce.com Connection                          |
 
 
