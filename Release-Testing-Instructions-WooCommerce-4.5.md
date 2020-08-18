@@ -1,14 +1,14 @@
 WooCommerce 4.5 includes: 
 
-- [WCA - Tweak: Remove the Composite products option from the onboarding wizard](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#remove-composite-products)
-- [WCA - Setup Payments: Add eWAY for AU/NZ Stores](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#add-eway-for-au-nz-stores)
-- [WCA - Task list - add a shortcut back to store setup](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-task-list-add-a-shortcut-back-to-store-setup)
-- [WCA - Display modal with more info about the new homescreen](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-display-model-with-more-info-about-the-new-homescreen)
-- [WCA - Added personalization to purchase extension task](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-add-personalization-to-purchase-extension-task)
-- [WCA - Activity Panel - event tracking improved](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-activity-panel-event-tracking-improved)
-- [WCA - Use clipRule and fillRule props](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-use-cliprule-and-fillrule-props)
-- [WCA - Enable tax calculation before redirecting to standard tax rates page](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-enable-tax-calculation-before-redirecting-to-standard-tax-rates-page)
-- [WCA - New notification: Don't forget to test your checkout](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-new-notification-dont-forget-to-test-your-checkout)
+- [WCA - Tweak: Remove the Composite products option from the onboarding wizard](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---remove-composite-products)
+- [WCA - Setup Payments: Add eWAY for AU/NZ Stores](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---add-eway-for-au-nz-stores)
+- [WCA - Task list - add a shortcut back to store setup](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---task-list-add-a-shortcut-back-to-store-setup)
+- [WCA - Display modal with more info about the new homescreen](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---display-model-with-more-info-about-the-new-homescreen)
+- [WCA - Added personalization to purchase extension task](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---add-personalization-to-purchase-extension-task)
+- [WCA - Activity Panel - event tracking improved](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---activity-panel-event-tracking-improved)
+- [WCA - Use clipRule and fillRule props](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---use-cliprule-and-fillrule-props)
+- [WCA - Enable tax calculation before redirecting to standard tax rates page](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---enable-tax-calculation-before-redirecting-to-standard-tax-rates-page)
+- [WCA - New notification: Don't forget to test your checkout](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---new-notification-dont-forget-to-test-your-checkout)
 - [Notable Bug Fixes](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#notable-bug-fixes)
 
 ***
