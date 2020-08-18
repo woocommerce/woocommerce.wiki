@@ -72,6 +72,8 @@ Now you are ready to test!
 
 #### To test:
 
+- Complete onboarding if needed
+- Make sure your store's address to be in New Zealand or Australia
 - Visit the Woo Home screen, and click the payments task on the setup list
 - You should see eWAY shown as an option
 - Click 'Set Up'
