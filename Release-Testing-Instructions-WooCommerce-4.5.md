@@ -28,6 +28,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4703
 2. carry through to the product selection step
 3. confirm that the "Composite products" option is not present
 
+![](https://cldup.com/yXJmSQeKZX.png)
 
 ***
 
