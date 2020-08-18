@@ -120,9 +120,11 @@ Testing the setup progress tab will require having a site with some setup tasks 
 
 https://github.com/woocommerce/woocommerce-admin/pull/4890
 
-This adds a new modal with info about the homescreen on a new store.
+This adds a new Home Screen Guide with info about the homescreen on a new store:
 
-- Go to the homescreen on a site that has never dismissed the modal before
+![](https://cldup.com/aHVC6yeZ6g.png)
+
+- After completing onboarding and redirected to the homescreen on a site that has never dismissed the modal before
 - You should see the new welcome modal
 - click through the pages of the modal to see all the content and illustrations. Confirm styling is according to the [designs](https://www.figma.com/file/JH9XMFUCOjfXdr3N09AHRD/On-boarding-iterations-June-'20?node-id=545%3A20969).
 
