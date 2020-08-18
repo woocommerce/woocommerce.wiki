@@ -237,6 +237,8 @@ DELETE FROM `wp_wc_admin_notes` WHERE `wp_wc_admin_notes`.`name` = 'wc-admin-tes
 
 **Bug 1: Coupon usage should be possible if canceling payment via the originally selected payment method.**  
 
+https://github.com/woocommerce/woocommerce/pull/27179
+
 To test:
 
 - Create a coupon (for example, `test-30`) that gives 30% discount to the customer:
