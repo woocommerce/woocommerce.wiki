@@ -60,7 +60,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4849
 
 https://github.com/woocommerce/woocommerce-admin/pull/4947
 
-To setup for this test on the existing site, you need to do the following (or you can create a new test site and jump to [To test]()):
+To setup for this test on the existing site, you need to do the following (or you can create a new test site and jump to [To test](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#to-test)):
 
 - Update your store's address to be in New Zealand or Australia
 - Clear out some options to ensure the setup checklist is shown on the homescreen, and the payments task is shown:
@@ -72,7 +72,7 @@ Also if you happen to have the eWAY extension installed, deactivate and delete i
 
 Now you are ready to test!
 
-##### To test:
+#### To test:
 
 - Visit the Woo Home screen, and click the payments task on the setup list
 - You should see eWAY shown as an option
