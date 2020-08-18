@@ -1,5 +1,7 @@
 WooCommerce 4.5 includes: 
 
+This release doesn't include any new features. Only bug fixes. 
+
 - [WooCommerce Admin Bug Fixes:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#woocommerce-admin-bug-fixes)
   - [WCA - Tweak: Remove the Composite products option from the onboarding wizard](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---remove-composite-products)
   - [WCA - Setup Payments: Add eWAY for AU/NZ Stores](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca---add-eway-for-aunz-stores)
