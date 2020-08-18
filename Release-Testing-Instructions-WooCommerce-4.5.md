@@ -234,7 +234,7 @@ DELETE FROM `wp_wc_admin_notes` WHERE `wp_wc_admin_notes`.`name` = 'wc-admin-tes
 
 ***
 
-## Notable Bug Fixes
+## WooCommerce Core Bug Fixes
 
 ### Coupon usage should be possible if canceling payment via the originally selected payment method  
 
