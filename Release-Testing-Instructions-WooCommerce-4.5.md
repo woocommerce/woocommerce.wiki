@@ -13,6 +13,7 @@ WooCommerce 4.5 includes:
   - [Coupon usage should be possible if canceling payment via the originally selected payment method](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#coupon-usage-should-be-possible-if-canceling-payment-via-the-originally-selected-payment-method)
   - [Coupon code with an ampersand should be consistent between logged in user and guest](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#coupon-code-with-an-ampersand-should-be-consistent-between-logged-in-user-and-guest)
   - [Search for variations should fallback to parent SKU if variation SKU is not entered](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#search-for-variations-should-fallback-to-parent-sku-if-variation-sku-is-not-entered)
+  - [Order details page not displaying variation/attribute name](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#order-details-page-not-displaying-variationattribute-name)
 
 ***
 
