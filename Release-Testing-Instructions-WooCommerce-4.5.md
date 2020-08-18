@@ -40,7 +40,9 @@ https://github.com/woocommerce/woocommerce-admin/pull/4849
 - Go to the 3rd step of the OBW (URL: `/wp-admin/admin.php?page=wc-admin&path=%2Fprofiler&step=product-types`).
 - Select only one paid extension. Be sure you don't have a paid theme selected too. 
 - Go back to the `Dashboard` or `Home` screen (URL: `/wp-admin/admin.php?page=wc-admin`).
-- Now the item `Purchase and install [extension_name] extension` should be visible in the task list.
+- Now the item `Purchase and install [extension_name] extension` should be visible in the task list. For example, if you selected `Subscriptions` in the product types section during onboarding, the task on the Home Screen will look as follows:
+
+![](https://cldup.com/2qsVjjfm3h.jpg)
 
 #### Themes
 - Now unselect the paid extension, choose a free one and go to the 5th step of the OBW and select a paid theme.
