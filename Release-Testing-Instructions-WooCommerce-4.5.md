@@ -18,7 +18,9 @@ WooCommerce 4.5 includes:
 
 ***
 
-## WCA - Remove composite products
+## WooCommerce Admin Bug Fixes
+
+### WCA - Remove composite products
 
 https://github.com/woocommerce/woocommerce-admin/pull/4703
 
@@ -29,7 +31,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4703
 
 ***
 
-## WCA - Added personalization to purchase extension task
+### WCA - Added personalization to purchase extension task
 
 https://github.com/woocommerce/woocommerce-admin/pull/4849
 
@@ -52,7 +54,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4849
 
 ***
 
-## WCA - Add eWay for AU/NZ stores
+### WCA - Add eWay for AU/NZ stores
 
 https://github.com/woocommerce/woocommerce-admin/pull/4947
 
@@ -83,7 +85,7 @@ __BONUS TESTS__
 
 ***
 
-## WCA - Task list - add a shortcut back to store setup
+### WCA - Task list - add a shortcut back to store setup
 
 https://github.com/woocommerce/woocommerce-admin/pull/4853
 
@@ -107,7 +109,7 @@ Testing the setup progress tab will require having a site with some setup tasks 
 
 ***
 
-## WCA - Display modal with more info about the new homescreen
+### WCA - Display modal with more info about the new homescreen
 
 https://github.com/woocommerce/woocommerce-admin/pull/4890
 
@@ -120,7 +122,7 @@ This adds a new modal with info about the homescreen on a new store.
 
 ***
 
-## WCA - Activity Panel - event tracking improved
+### WCA - Activity Panel - event tracking improved
 https://github.com/woocommerce/woocommerce-admin/pull/4861
 
 ![screenshot-one wordpress test-2020 07 26-18_50_03](https://user-images.githubusercontent.com/1314156/88490321-3bd09180-cf71-11ea-8fe9-b30d8d5e4014.png)
@@ -200,7 +202,7 @@ Description: when the user clicks in the customer name
 
 
 ***
-## WCA - Use clipRule and fillRule props
+### WCA - Use clipRule and fillRule props
 https://github.com/woocommerce/woocommerce-admin/pull/4889
 
 - Go to Marketing or Coupon pages
@@ -208,7 +210,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4889
 
 
 ***
-## WCA - Enable tax calculation before redirecting to standard tax rates page
+### WCA - Enable tax calculation before redirecting to standard tax rates page
 https://github.com/woocommerce/woocommerce-admin/pull/4878
 
 - Enable the home screen and task list
@@ -219,7 +221,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4878
 
 
 ***
-## WCA - New notification: Don't forget to test your checkout
+### WCA - New notification: Don't forget to test your checkout
 https://github.com/woocommerce/woocommerce-admin/pull/4805
 
 - Execute the `wc_admin_daily` cron task. To do it you can install [this plugin](https://wordpress.org/plugins/wp-crontrol/) and go to `/wp-admin/tools.php?page=crontrol_admin_manage_page`and press "Run Now" on `wc_admin_daily`.
