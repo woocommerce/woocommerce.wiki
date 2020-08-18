@@ -26,7 +26,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4703
 
 1. start the OBW
 2. carry through to the product selection step
-3. note that the "Composite products" option is no longer present
+3. confirm that the "Composite products" option is not present
 
 
 ***
