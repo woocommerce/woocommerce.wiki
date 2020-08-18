@@ -1,27 +1,235 @@
 WooCommerce 4.5 includes: 
 
-- [Feature 1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#feature-1)
-- [Feature 2](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#feature-2)
-- [Feature 3](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#feature-3)
+- [WCA - Tweak: Remove the Composite products option from the onboarding wizard](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#remove-composite-products)
+- [WCA - Setup Payments: Add eWAY for AU/NZ Stores](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#add-eway-for-au-nz-stores)
+- [WCA - Task list - add a shortcut back to store setup](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-task-list-add-a-shortcut-back-to-store-setup)
+- [WCA - Display modal with more info about the new homescreen](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-display-model-with-more-info-about-the-new-homescreen)
+- [WCA - Added personalization to purchase extension task](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-add-personalization-to-purchase-extension-task)
+- [WCA - Activity Panel - event tracking improved](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-activity-panel-event-tracking-improved)
+- [WCA - Use clipRule and fillRule props](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-use-cliprule-and-fillrule-props)
+- [WCA - Enable tax calculation before redirecting to standard tax rates page](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-enable-tax-calculation-before-redirecting-to-standard-tax-rates-page)
+- [WCA - New notification: Don't forget to test your checkout](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#wca-new-notification-dont-forget-to-test-your-checkout)
 - [Notable Bug Fixes](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#notable-bug-fixes)
 
 ***
 
-## Feature 1
+## WCA - Remove composite products
 
-Instructions to be added here. 
+https://github.com/woocommerce/woocommerce-admin/pull/4703
+
+1. start the OBW
+2. carry through to the product selection step
+3. note that the "Composite products" option is no longer present
+
 
 ***
 
-## Feature 2
+## WCA - Added personalization to purchase extension task
 
-Instructions to be added here. 
+https://github.com/woocommerce/woocommerce-admin/pull/4849
+
+#### Extensions
+- Go to the 3rd step of the OBW (URL: `/wp-admin/admin.php?page=wc-admin&path=%2Fprofiler&step=product-types`).
+- Select only one paid extension. Be sure you don't have a paid theme selected too. 
+- Go back to the `Dashboard` or `Home` screen (URL: `/wp-admin/admin.php?page=wc-admin`).
+- Now the item `Purchase and install [extension_name] extension` should be visible in the task list.
+
+#### Themes
+- Now unselect the paid extension, choose a free one and go to the 5th step of the OBW and select a paid theme.
+- Go back to the `Dashboard` or `Home` screen (URL: `/wp-admin/admin.php?page=wc-admin`).
+- Now the item `Purchase and install [theme_name] theme` should be visible in the task list.
+
+#### More than one item
+- Try adding a paid extension and a paid theme, or two paid extensions.
+- The message `Purchase & install extensions` should be visible.
+
+
 
 ***
 
-## Feature 3
+## WCA - Add eWay for AU/NZ stores
 
-Instructions to be added here. 
+https://github.com/woocommerce/woocommerce-admin/pull/4947
+
+To setup for this test, you need to do the following:
+
+- Update your store's address to be in New Zealand or Australia
+- Clear out some options to ensure the setup checklist is shown on the homescreen, and the payments task is shown:
+- ` wp option delete woocommerce_task_list_complete`
+- `wp option delete woocommerce_task_list_hidden`
+- `wp option delete woocommerce_task_list_payments`
+
+Also if you happen to have the eWAY extension installed, deactivate and delete it and ` wp option delete woocommerce_eway_settings`
+
+Now you are ready to test!
+
+- Visit the Woo Home screen, and click the payments task on the setup list
+- You should see eWAY shown as an option
+- Click 'Set Up'
+- Verify that the plugin installs correctly, and a toast notif is shown when it is installed + active
+- When step 2 is shown, enter in a value in the first field, but not the other. Verify the validation works as expected
+- Enter any random strings in both fields, and verify the setup completes as expected.
+
+![eway](https://user-images.githubusercontent.com/22080/89574903-bd31ea80-d7e1-11ea-9a54-d8dafec4fb9c.gif)
+
+__BONUS TESTS__
+- Note the new help panel item for eWAY in the screenshot above, click the link and verify it works
+
+
+***
+
+## WCA - Task list - add a shortcut back to store setup
+
+https://github.com/woocommerce/woocommerce-admin/pull/4853
+
+#### Test the ActivityPanel refactor
+
+Because there has been some refactoring of the ActivityPanel in general it would be really great to smoke test its general functionality such as:
+
+* click outside close the menu
+* switching between different panels (note the animations still work)
+* view page at mobile size and check the mobile menu toggle still works.
+
+#### Test the Setup Progress tab
+
+Testing the setup progress tab will require having a site with some setup tasks not completed. 
+
+* Visit the home screen and confirm its not shown there.
+* Go to a setup task and confirm its not shown there
+* Go to other menu items in WooCommerce and confirm its shown there.
+* Click the tab. You should be taken back to the home screen
+
+
+***
+
+## WCA - Display modal with more info about the new homescreen
+
+https://github.com/woocommerce/woocommerce-admin/pull/4890
+
+This adds a new modal with info about the homescreen on a new store.
+
+- Go to the homescreen on a site that has never dismissed the modal before
+- You should see the new welcome modal
+- click through the pages of the modal to see all the content and illustrations. Confirm styling is according to the [designs](https://www.figma.com/file/JH9XMFUCOjfXdr3N09AHRD/On-boarding-iterations-June-'20?node-id=545%3A20969).
+
+
+***
+
+## WCA - Activity Panel - event tracking improved
+https://github.com/woocommerce/woocommerce-admin/pull/4861
+
+![screenshot-one wordpress test-2020 07 26-18_50_03](https://user-images.githubusercontent.com/1314156/88490321-3bd09180-cf71-11ea-8fe9-b30d8d5e4014.png)
+
+- Open the order panel
+- Verify the following events are tracked correctly.
+- Executing this sentence in the browser console may help to verify it:
+````
+localStorage.setItem( 'debug', 'wc-admin:*' )
+````
+
+**Orders panel:** 
+
+Event name: wcadmin_activity_panel_orders_begin_fulfillment
+Event prop: NA
+Description: when the user clicks in the "Begin fulfillment" button
+
+Event name: wcadmin_activity_panel_orders_manage
+Event prop: NA
+Description: when the user clicks in the "Manage all orders" button
+
+Event name: wcadmin_activity_panel_order_number
+Event prop: NA
+Description: when the user clicks in the order number link
+
+Event name: wcadmin_activity_panel_customer_name
+Event prop: NA
+Description: when the user clicks in the customer name link
+
+
+![screenshot-one wordpress test-2020 07 26-18_51_43 (1)](https://user-images.githubusercontent.com/1314156/88490356-7cc8a600-cf71-11ea-8c37-6a0b9eac3eb5.png)
+
+- Open the stock panel
+- Verify the following events are tracked correctly.
+
+**Stock:** 
+
+Event name: wcadmin_activity_panel_stock_product_name
+Event prop: NA
+Description: when the user clicks in the product name link
+
+Event name: wcadmin_activity_panel_stock_update_stock
+Event prop: NA
+Description: when the user clicks in the "Update stock" button
+
+Event name: wcadmin_activity_panel_stock_save
+Event prop: `quantity`, the number of products added to the inventory
+Description: when the user clicks in the "Save" button
+
+Event name: wcadmin_activity_panel_stock_cancel
+Event prop: NA
+Description: when the user clicks in the "Cancel" button
+
+
+![screenshot-one wordpress test-2020 07 26-18_51_43](https://user-images.githubusercontent.com/1314156/88490345-6589b880-cf71-11ea-9be8-a39201d3d586.png)
+
+- Open the reviews panel
+- Verify the following events are tracked correctly.
+
+**Reviews:** 
+
+Event name: wcadmin_activity_panel_reviews_learn_more
+Event prop: NA
+Description: when the user clicks in the "Learn More" button in the empty state
+
+Event name: wcadmin_activity_panel_reviews_view_reviews
+Event prop: NA
+Description: when the user clicks in the "View reviews" button in the empty state
+
+Event name: wcadmin_activity_panel_reviews_product
+Event prop: NA
+Description: when the user clicks in the product name
+
+Event name: wcadmin_activity_panel_reviews_customer
+Event prop: NA
+Description: when the user clicks in the customer name
+
+
+***
+## WCA - Use clipRule and fillRule props
+https://github.com/woocommerce/woocommerce-admin/pull/4889
+
+- Go to Marketing or Coupon pages
+- Make sure Amazon, FB and Gift svgs are visible and there are no console errors
+
+
+***
+## WCA - Enable tax calculation before redirecting to standard tax rates page
+https://github.com/woocommerce/woocommerce-admin/pull/4878
+
+- Enable the home screen and task list
+- Turn off tax calculations for the store (WooCommerce > Settings > General - uncheck "Enable tax rates and calculations")
+- Ensure the "install" step will be shown for the Tax setup task (be in a [TaxJar supported country](https://github.com/woocommerce/woocommerce-admin/blob/5e04841d26157795d58ec194a2bf3b6185144816/client/task-list/tasks/tax.js#L77))
+- Click "Set up tax rates manually" on the install step
+- Verify that you are redirected to the Tax settings tab
+
+
+***
+## WCA - New notification: Don't forget to test your checkout
+https://github.com/woocommerce/woocommerce-admin/pull/4805
+
+- Execute the `wc_admin_daily` cron task. To do it you can install [this plugin](https://wordpress.org/plugins/wp-crontrol/) and go to `/wp-admin/tools.php?page=crontrol_admin_manage_page`and press "Run Now" on `wc_admin_daily`.
+- Add a new product.
+- At the end of the process, the note should be visible in the inbox.
+- Remove the note and the variable: `wc_admin_note_test_checkout_product_added` from the database with a sentence like this:
+````
+DELETE FROM `wp_options` WHERE `wp_options`.`option_name` = 'wc_admin_note_test_checkout_product_added';
+DELETE FROM `wp_wc_admin_notes` WHERE `wp_wc_admin_notes`.`name` = 'wc-admin-test-checkout';
+````
+- Import products.
+- At the end of the process, the note should again be visible.
+
+- Verify the call to action button in the note opens the store frontend in a new tab
+
 
 ***
 
