@@ -100,7 +100,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/4853
 
 Because there has been some refactoring of the ActivityPanel in general it would be really great to smoke test its general functionality such as:
 
-* click outside close the menu
+* clicking outside the menu should close the menu
 * switching between different panels (note the animations still work)
 * view page at mobile size and check the mobile menu toggle still works.
 
