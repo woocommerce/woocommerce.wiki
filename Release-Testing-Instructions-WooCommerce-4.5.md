@@ -106,7 +106,9 @@ Because there has been some refactoring of the ActivityPanel in general it would
 
 #### Test the Setup Progress tab
 
-Testing the setup progress tab will require having a site with some setup tasks not completed. 
+Testing the setup progress tab will require having a site with some setup tasks not completed:
+
+![](https://cldup.com/mocY2YnN4C.jpg)
 
 * Visit the home screen and confirm its not shown there.
 * Go to a setup task and confirm its not shown there
