@@ -206,9 +206,10 @@ It could be tricky to verify but you should see the event here:
 
 ***
 
-Event name: `wcadmin_activity_panel_stock_cancel`
-Event prop: NA
-Description: when the user clicks on the `Cancel` button
+* Event name: `wcadmin_activity_panel_stock_cancel`
+* Event prop: NA
+* Description: when the user clicks on the `Cancel` button
+
 ***
 
 
