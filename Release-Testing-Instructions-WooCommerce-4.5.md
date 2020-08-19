@@ -98,9 +98,14 @@ https://github.com/woocommerce/woocommerce-admin/pull/4853
 
 #### Test the ActivityPanel refactor
 
+![](https://cldup.com/oH8hg2IhbB.jpg)
+
 Because there has been some refactoring of the ActivityPanel in general it would be really great to smoke test its general functionality such as:
 
-* clicking outside the menu should close the menu
+* clicking outside the menu when it is open, should close the menu as shown on the gif below:
+
+![](http://g.recordit.co/gW0anXjsLw.gif)
+
 * switching between different panels (note the animations still work)
 * view page at mobile size and check the mobile menu toggle still works.
 
