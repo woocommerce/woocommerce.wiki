@@ -150,11 +150,17 @@ https://github.com/woocommerce/woocommerce-admin/pull/4861
 localStorage.setItem( 'debug', 'wc-admin:*' )
 ````
 
+![](https://cldup.com/EFXTvWK3pE.jpg)
+
 **Orders panel:** 
 
-Event name: wcadmin_activity_panel_orders_begin_fulfillment
+Event name: `wcadmin_activity_panel_orders_begin_fulfillment`
 Event prop: NA
 Description: when the user clicks in the "Begin fulfillment" button
+
+It could be tricky to verify but you should see the event here:
+
+![](https://cldup.com/c40L-jK90e.jpg)
 
 Event name: wcadmin_activity_panel_orders_manage
 Event prop: NA
