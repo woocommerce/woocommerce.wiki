@@ -81,10 +81,10 @@ Note - testing this requires that you have the dev tools/javascript console open
 
 * Create store **without** WooCommerce Services installed
 * Set up store for order page prompt to install:
-*     a. WooCommerce Services **not** installed
-*     b. U.S. Based
-*     c. No extra shipping extensions installed (e.g. 'UPS' live rates)
-*     d. Add shippable product
+> a. WooCommerce Services **not** installed
+> b. U.S. Based
+> c. No extra shipping extensions installed (e.g. 'UPS' live rates)
+> d. Add shippable product
 * Create order for shippable product
 * Go to order edit page
 * See shipping banner
