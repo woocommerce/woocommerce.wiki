@@ -89,7 +89,7 @@ Note - testing this requires that you have the dev tools/javascript console open
 * Go to order edit page
 * See shipping banner
 * Click "Create shipping label" and wait
-* JS error in #5024 should not appear
+* JS error in [#5024](https://github.com/woocommerce/woocommerce-admin/issues/5024) should not appear
 * After installing/activating WCS finishes, **you should expect to see this new error** (instead of the old error):
 
 <img width="725" alt="image" src="https://user-images.githubusercontent.com/6209518/90930150-e7250880-e3ae-11ea-83e5-d59ee7539abf.png">
