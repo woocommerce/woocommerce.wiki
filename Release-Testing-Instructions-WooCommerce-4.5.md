@@ -77,7 +77,7 @@ https://github.com/woocommerce/woocommerce-admin/pull/5040
 
 https://github.com/woocommerce/woocommerce-admin/pull/5025
 
-Note - testing this requires that you have the dev tools/javascript console open.
+Note - testing this requires that you have the browser's dev tools/javascript console open.
 
 * Create store **without** WooCommerce Services installed
 * Set up store for order page prompt to install:
