@@ -11,7 +11,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-Some confusion is present to the way WooCommerce does it's tax calculations. This post should hopefully clear that up.
+Some confusion is present to the way WooCommerce does its tax calculations. This post should hopefully clear that up.
 
 ## Defining Prices
 
