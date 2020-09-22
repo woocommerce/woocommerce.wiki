@@ -9,6 +9,18 @@ WooCommerce 4.6 includes:
 
 Instructions to be added here
 
+### Mobile App Banner for iOS and Android
+
+This step requires using a physical device running iOS and/or Android - or access to an emulator.
+
+- On a site with 4.6 installed, visit a *non WooCommerce* like the Post listing page. Verify you do not see the mobile app banner.
+- Open any WooCommerce page, and verify the mobile app banner is displayed:
+
+![](https://cldup.com/VzK5Rkd27e-3000x3000.png)
+
+- Click the install button, and verify the app store is opened to the WooCommerce App
+- Back on the test site, refresh the WooCommerce page, and verify the app banner is no longer shown.
+
 ### Free Shipping Setup in Onboarding
 
 Some new logic has been added to the onboarding wizard to automatically setup a free shipping zones for sites that meet the following criteria:
