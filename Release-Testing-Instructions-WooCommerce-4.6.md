@@ -1,15 +1,20 @@
 WooCommerce 4.6 includes: 
 
-- [Features TBD:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6)
+- [WooCommerce Admin Improvements](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#woocommerce-admin-improvements)
+  - [WCA - Mobile App Banner for iOS and Android](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#mobile-app-banner-for-ios-and-android)
+  - [WCA - Free Shipping Setup in Onboarding](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#free-shipping-setup-in-onboarding)
+- [Updates to WooCommerce Product Blocks](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#updates-to-woocommerce-product-blocks)
 - [WooCommerce Core Bug Fixes TBD:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#woocommerce-core-bug-fixes)
+  - PayPal Gateway - protect code against a fatal error if WooCommerce is unable to communicate with PayPal
+  - Using tax classes with some non-ASCII characters
 
 ***
 
-## Features TBD
 
-Instructions to be added here
+## WooCommerce Admin Improvements
 
-### Mobile App Banner for iOS and Android
+
+### WCA - Mobile App Banner for iOS and Android
 
 This step requires using a physical device running iOS and/or Android - or access to an emulator.
 
@@ -21,7 +26,7 @@ This step requires using a physical device running iOS and/or Android - or acces
 - Click the install button, and verify the app store is opened to the WooCommerce App
 - Back on the test site, refresh the WooCommerce page, and verify the app banner is no longer shown.
 
-### Free Shipping Setup in Onboarding
+### WCA - Free Shipping Setup in Onboarding
 
 Some new logic has been added to the onboarding wizard to automatically setup a free shipping zones for sites that meet the following criteria:
 
@@ -38,6 +43,10 @@ __To Test__
 - Next visit the WooCommerce homescreen and verify that you see the Shipping Setup task is marked as complete, and a note is in the inbox prompting you to verify shipping settings:
 
 ![](https://cldup.com/2NaFkn11U2-3000x3000.png)
+
+***
+
+## Updates to WooCommerce Product Blocks
 
 ***
 
