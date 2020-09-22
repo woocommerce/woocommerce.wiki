@@ -5,8 +5,8 @@ WooCommerce 4.6 includes:
   - [WCA - Free Shipping Setup in Onboarding](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#free-shipping-setup-in-onboarding)
 - [Updates to WooCommerce Product Blocks](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#updates-to-woocommerce-product-blocks)
 - [WooCommerce Core Bug Fixes TBD:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#woocommerce-core-bug-fixes)
-  - PayPal Gateway - protect code against a fatal error if WooCommerce is unable to communicate with PayPal
-  - Using tax classes with some non-ASCII characters
+  - [PayPal Gateway - protect code against a fatal error if WooCommerce is unable to communicate with PayPal](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#paypal-gateway---protect-code-against-a-fatal-error-if-woocommerce-is-unable-to-communicate-with-paypal)
+  - [Using tax classes with some non-ASCII characters](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#woocommerce-core-bug-fixes)
 
 ***
 
@@ -70,3 +70,16 @@ This is a fix to prevent a fatal error occurring in sites that for some reason a
 There isn't an easy way to test this but as it is related to PayPal payments we should make sure PayPal payments continue to work as expected.
 [Details for setting up PayPal are here on WooCommerce Docs](https://docs.woocommerce.com/document/paypal-standard/)
 For testing you can enable PayPal Sandbox so that no payment/money is taken. To use Sandbox mode, you need a separate sandbox account via [PayPal Sandbox](https://developer.paypal.com/). 
+
+### Using tax classes with some non-ASCII characters
+This is a fix that allows you to now assign to a product a tax class that contains non-ASCII characters.
+To test:
+1. Create a tax class which uses non-ASCII characters
+  1. Go to WooCommerce > Settings > Tax > Tax options > Additional tax classes
+  1. Add new rate using non-ASCII characters. Example: Ψηφιακά προϊόντα. Use GR for country, 24% and tax as the label.
+  1. Save Changes
+1. Edit a product and assign it the class we created.
+  1. Create a new product or editing an existing one
+  1. In the "General" tab, go to the "Tax class" field and select the class you created above.
+  1. Save/Update the product.
+  1. When the page reloads, observe that the Tax class is set to the one we created as hasn't changed to `Standard` or any other class.
