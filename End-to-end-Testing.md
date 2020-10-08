@@ -1,1 +1,1 @@
-Please refer to the [new e2e testing documentation](https://github.com/woocommerce/woocommerce/tree/master/tests/e2e).
+Please refer to the [new e2e testing documentation](https://github.com/woocommerce/woocommerce/blob/master/tests/e2e/README.md).
