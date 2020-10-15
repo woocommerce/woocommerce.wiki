@@ -27,7 +27,7 @@ The `Lost Password` endpoint has two changes allowing it to be used in the creat
 3. Open the reset password email and click the `Click here to reset your password` link.
 4. Enter a new password and log in to the account to confirm password change success.
 
-This flow should work the same with the changes.
+This flow should work the same in WooCommerce 4.7.
 
 In addition, in step 3-4 you can now reset the password in a logged-in browser session. The password reset should not be possible if the logged-in user not the user that triggered the password reset.
 
