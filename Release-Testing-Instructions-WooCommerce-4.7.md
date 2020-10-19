@@ -5,8 +5,8 @@ WooCommerce 4.7 includes:
   - TBD
 - WooCommerce Core Updates:
   - [Improvements to `My Account > Lost password` endpoint](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#improvements-to-my-account--lost-password-endpoint)
-  - [Stock is being reduced if item is added to an already processing order]()
-  - [Variable products can be created and filtered without any issues]()
+  - [Stock is being reduced if item is added to an already processing order](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#stock-is-being-reduced-if-item-is-added-to-an-already-processing-order)
+  - [Variable products can be created and filtered without any issues](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#variable-products-can-be-created-and-filtered-without-any-issues)
 
 
 ***
