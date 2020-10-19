@@ -4,7 +4,7 @@ WooCommerce 4.7 includes:
   - TBD
   - TBD
 - WooCommerce Core Updates:
-  - [Improvements to `My Account > Lost password` endpoint]()
+  - [Improvements to `My Account > Lost password` endpoint](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#improvements-to-my-account--lost-password-endpoint)
   - TBD
 
 
