@@ -5,7 +5,8 @@ WooCommerce 4.7 includes:
   - TBD
 - WooCommerce Core Updates:
   - [Improvements to `My Account > Lost password` endpoint](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#improvements-to-my-account--lost-password-endpoint)
-  - TBD
+  - [Stock is being reduced if item is added to an already processing order]()
+  - [Variable products can be created and filtered without any issues]()
 
 
 ***
@@ -48,3 +49,19 @@ You can simulate this part of the flow by setting an `action=` URL param in the 
 6. Enter a new password and log in to the account to confirm password change success.
 
 
+***
+
+
+### Stock is being reduced if item is added to an already processing order:
+
+https://github.com/woocommerce/woocommerce/pull/27763
+
+
+***
+
+### Variable products can be created and filtered without any issues:
+
+https://github.com/woocommerce/woocommerce/pull/27748
+
+
+***
