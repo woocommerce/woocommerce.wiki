@@ -66,13 +66,6 @@ You can simulate this part of the flow by setting an `action=` URL param in the 
 
 https://github.com/woocommerce/woocommerce/pull/27763
 
-
-***
-
-### Variable products can be created and filtered without any issues:
-
-https://github.com/woocommerce/woocommerce/pull/27748
-
 To test:
 
 1) Create a product with a managed inventory:
@@ -81,6 +74,14 @@ To test:
 
 2) Start creating a new manual order. Add the product from step 1 to that manual order.
 3) Click on the `Create` button to create an order. The stock of the product should be adjusted based on the number of items added to the order.
+
+***
+
+### Variable products can be created and filtered without any issues:
+
+https://github.com/woocommerce/woocommerce/pull/27748
+
+
 
 ***
 
