@@ -8,6 +8,7 @@ WooCommerce 4.7 includes:
   - [Improvements to `My Account > Lost password` endpoint](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#improvements-to-my-account--lost-password-endpoint)
   - [Stock is being reduced if item is added to an already processing order](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#stock-is-being-reduced-if-item-is-added-to-an-already-processing-order)
   - [Variable products can be created and filtered without any issues](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#variable-products-can-be-created-and-filtered-without-any-issues)
+  - [WooCommerce Core Critical Flows]()
 
 
 ***
@@ -74,3 +75,7 @@ https://github.com/woocommerce/woocommerce/pull/27748
 
 
 ***
+
+### WooCommerce Core Critical Flows:
+
+If time allows, please perform exploratory testing of the [WooCommerce Core Critical Flows](https://github.com/woocommerce/woocommerce/wiki/Critical-Flows). 
