@@ -1,7 +1,7 @@
 WooCommerce 4.7 includes:
 
 - WooCommerce Admin Updates:
-  - [WooCommerce Admin testing instructions]()
+  - [WooCommerce Admin testing instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#woocommerce-admin-testing-instructions)
 - WooCommerce Product Blocks Updates:
   - [WooCommerce Blocks testing instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#woocommerce-blocks-testing-instructions)
 - WooCommerce Core Updates:
