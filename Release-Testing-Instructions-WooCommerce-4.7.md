@@ -81,7 +81,7 @@ To test:
 
 https://github.com/woocommerce/woocommerce/pull/27748
 
-Please test as per the testing instructions [here](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#order-details-page-not-displaying-variationattribute-name) (`Order details page not displaying variation/attribute name` Bug Fix). 
+Please test as per the testing instructions [here](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.5#order-details-page-not-displaying-variationattribute-name) (`Order details page not displaying variation/attribute name` bug fix). 
 
 ***
 
