@@ -1,7 +1,7 @@
 WooCommerce 4.7 includes:
 
 - WooCommerce Product Blocks Updates:
-  - [WooCommerce Blocks testing instructions]()
+  - [WooCommerce Blocks testing instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#woocommerce-blocks-testing-instructions)
 - WooCommerce Core Updates:
   - [Improvements to `My Account > Lost password` endpoint](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#improvements-to-my-account--lost-password-endpoint)
   - [Stock is being reduced if item is added to an already processing order](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#stock-is-being-reduced-if-item-is-added-to-an-already-processing-order)
