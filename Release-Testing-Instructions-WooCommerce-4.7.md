@@ -1,5 +1,7 @@
 WooCommerce 4.7 includes:
 
+- WooCommerce Admin Updates:
+  - [WooCommerce Admin testing instructions]()
 - WooCommerce Product Blocks Updates:
   - [WooCommerce Blocks testing instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.7#woocommerce-blocks-testing-instructions)
 - WooCommerce Core Updates:
@@ -9,6 +11,12 @@ WooCommerce 4.7 includes:
 
 
 ***
+
+## WooCommerce Admin Updates:
+
+### WooCommerce Admin testing instructions:
+
+Please use [the same testing instructions that we used for testing WooCommerce Admin in WooCommerce 4.6](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.6#woocommerce-admin-improvements). If possible, please perform more of the exploratory testing around the flows listed there. 
 
 ## WooCommerce Product Blocks Updates:
 
