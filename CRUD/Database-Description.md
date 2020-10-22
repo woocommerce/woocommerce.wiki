@@ -56,6 +56,7 @@ The following tables are installed with WooCommerce. Please note, each table nam
 | `wc_download_log`                              | Logs user downloads of downloadable products.                                         |
 | `wc_product_meta_lookup`                       | Lookup table that indexes order meta data to speed up requests.                       |
 | `wc_tax_rate_classes`                          | Stores tax classes data.                                                              |
+| `wc_reserved_stock`                            | Stores reserved stock and is used to prevent race conditions during checkout.         |
 
 ## Table Details
 
@@ -262,6 +263,16 @@ The following tables are installed with WooCommerce. Please note, each table nam
 | `tax_rate_class_id` | `bigint`       |      | Primary |         | auto_increment |
 | `name`              | `varchar(200)` |      |         |         |                |
 | `slug`              | `varchar(200)` |      | `slug`  |         |                |
+
+### Table: `wp_wc_reserved_stock`
+
+| Field            | Type         | Null | Key     | Default               | Extra |
+|------------------|--------------|------|---------|-----------------------|-------|
+| `order_id`       | `bigint(20)` |      | Primary | Null                  |       |
+| `product_id`     | `bigint(20)` |      | Primary | Null                  |       |
+| `stock_quantity` | `double`     |      |         | 0                     |       |
+| `timestamp`      | `datetime`   |      |         | `0000-00-00 00:00:00` |       |
+| `expires`        | `datetime`   |      |         | `0000-00-00 00:00:00` |       |
 
 ## Source File
 The database scheme is defined in [`includes/class-wc-install.php`](https://github.com/woocommerce/woocommerce/blob/master/includes/class-wc-install.php)
