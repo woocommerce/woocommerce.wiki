@@ -38,6 +38,10 @@ The following tables are installed with WooCommerce. Please note, each table nam
 
 | Table Name                                     | Description                                                                           |
 |------------------------------------------------|---------------------------------------------------------------------------------------|
+| `actionscheduler_actions`                      | Stores information on actions that will be executed by Action Scheduler.
+| `actionscheduler_claims`                       | 
+| `actionscheduler_groups`                       | 
+| `actionscheduler_logs`                         | Logs Action Scheduler execution.
 | `woocommerce_sessions`                         | Stores customer session data, such as carts.                                          |
 | `woocommerce_api_keys`                         | Stores API Keys used for the REST API.                                                |
 | `woocommerce_attribute_taxonomies`             | Stores global attribute taxonomy names for products.                                  |
@@ -59,6 +63,48 @@ The following tables are installed with WooCommerce. Please note, each table nam
 | `wc_reserved_stock`                            | Stores reserved stock and is used to prevent race conditions during checkout.         |
 
 ## Table Details
+
+### Table: `actionscheduler_actions`
+
+| Field                  | Type                  | Null | Key     | Default               | Extra          |
+|------------------------|-----------------------|------|---------|-----------------------|----------------|
+| `action_id`            | `bigint(20) unsigned` |      | Primary | Null                  | auto_increment |
+| `hook`                 | `varchar(191)`        |      | MUL     | Null                  |                |
+| `status`               | `varchar(20)`         |      | MUL     | Null                  |                |
+| `scheduled_date_gmt`   | `datetime`            |      | MUL     | `0000-00-00 00:00:00` |                |
+| `scheduled_date_local` | `datetime`            |      |         | `0000-00-00 00:00:00` |                |
+| `args`                 | `varchar(191)`        | Yes  | MUL     | Null                  |                |
+| `schedule`             | `longtext`            | Yes  |         | Null                  |                |
+| `group_id`             | `bigint(20) unsigned` |      | MUL     | 0                     |                |
+| `attempts`             | `int(11)`             |      |         | 0                     |                |
+| `last_attempt_gmt`     | `datetime`            |      | MUL     | `0000-00-00 00:00:00` |                |
+| `last_attempt_local`   | `datetime`            |      |         | `0000-00-00 00:00:00` |                |
+| `claim_id`             | `bigint(20) unsigned` |      | MUL     | 0                     |                |
+| `extended_args`        | `varchar(8000)`       | Yes  |         | Null                  |                |
+
+### Table: `actionscheduler_claims`
+
+| Field              | Type                  | Null | Key     | Default               | Extra          |
+|--------------------|-----------------------|------|---------|-----------------------|----------------|
+| `claim_id`         | `bigint(20) unsigned` |      | Primary | Null                  | auto_increment |
+| `date_created_gmt` | `datetime`            |      | MUL     | `0000-00-00 00:00:00` |                |
+
+### Table: `wp_actionscheduler_groups`
+
+| Field      | Type                  | Null | Key     | Default | Extra          |
+|------------|-----------------------|------|---------|---------|----------------|
+| `group_id` | `bigint(20) unsigned` |      | Primary | Null    | auto_increment |
+| `slug`     | `varchar(255)`        |      | MUL     | Null    |                |
+
+### Table: `wp_actionscheduler_logs`
+
+| Field            | Type                  | Null | Key     | Default               | Extra          |
+|------------------|-----------------------|------|---------|-----------------------|----------------|
+| `log_id`         | `bigint(20) unsigned` |      | Primary | Null                  | auto_increment |
+| `action_id`      | `bigint(20) unsigned` |      | MUL     | Null                  |                |
+| `message`        | `text`                |      |         | Null                  |                |
+| `log_date_gmt`   | `datetime`            |      | MUL     | `0000-00-00 00:00:00` |                |
+| `log_date_local` | `datetime`            |      |         | `0000-00-00 00:00:00` |                |
 
 ### Table: `woocommerce_sessions`
 
