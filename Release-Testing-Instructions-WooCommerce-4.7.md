@@ -67,7 +67,7 @@ This flow should work the same in WooCommerce 4.7.
 In addition, in step 3-4 you can now reset the password in a logged-in browser session. The password reset should not be possible if the logged-in user not the user that triggered the password reset.
 
 #### Test custom `Set password` title
-This flow will be used for setting a password in new accounts. The [relevant changes in WooCommerce Blocks](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/3236) will be released in WooCommerce Blocks 3.7. 
+This flow will be used for setting a password in new accounts. The [relevant changes in WooCommerce Blocks](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/3236) will be [released in WooCommerce Blocks 3.7](https://github.com/woocommerce/woocommerce-gutenberg-products-block/issues/3286). 
 
 To test with WooCommerce Blocks, [follow the instructions here](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/main/docs/testing/releases/370.md#sign-up-for-a-customer-account-in-checkout-block).
 
