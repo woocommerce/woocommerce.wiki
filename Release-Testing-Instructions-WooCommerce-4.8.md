@@ -116,3 +116,17 @@ This issue is related to the deployment of a site using Beanstalk and it is not 
 2. Make sure the linked products have manage stock enabled and set to zero stocks for all of them.
 3. Go to the grouped product page and ensure the add to cart button no longer displays when all linked products are out of stock.
 
+### Add WooCommerce Payments banner to extensions screen [(28229)](https://github.com/woocommerce/woocommerce/pull/28229)
+1. Ensure your store location is set to US.
+2. Head to WooCommerce -> Extensions
+3. Check that the WooCommerce Pay banner is showing
+
+![](https://camo.githubusercontent.com/8de06225ad184fb55d10bbc93a850f1c261d51757e33d474d0f20c0610cf8038/68747470733a2f2f642e70722f692f657a78386e522b)
+
+4. Click the Payments subheading and check the WooCommerce Pay banner is showing.
+
+![](https://camo.githubusercontent.com/de174a10aee6418d29c808600e646e0568d73d9d9c68834040bf8fe4e193721c/68747470733a2f2f642e70722f692f394c336530542b)
+
+5. Test the install functionality of the button on the banner
+6. Ensure the banner is hidden when WooCommerce Pay is installed and activated.
+
