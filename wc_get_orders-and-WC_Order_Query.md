@@ -65,12 +65,12 @@ $orders = $query->get_orders();
 
 **status**
 
-Accepts a string: one of 'pending', 'processing', 'on-hold', 'completed', 'refunded, 'failed', 'cancelled', or a custom order status.
+Accepts an array of strings: by default is set to the keys from of `wc_get_order_statuses()`.
 
 ```
 // Get orders on hold.
 $args = array(
-    'status' => 'on-hold',
+    'status' => array('wc-processing', 'wc-on-hold'),
 );
 $orders = wc_get_orders( $args );
 ```
