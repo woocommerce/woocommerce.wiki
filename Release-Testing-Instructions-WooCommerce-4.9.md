@@ -2,6 +2,21 @@ WooCommerce 4.9 includes:
 
 ## WooCommerce Admin Updates:
 
+### Razorpay for Stores in India
+
+A new payment setup task list option has been added in WooCommerce 4.9 for the Razorpay gateway. This option is only available to stores based in India
+
+![Capture 2020-12-01 at 08 21 12](https://user-images.githubusercontent.com/63922/100760080-61f2bc00-33bf-11eb-88b7-b8dcdbf94918.gif)
+
+#### Testing Razorpay Payment Setup
+
+- Set up a new store
+- Go through onboarding wizard, specify a location in India
+- Enter the payments task from the setup checklist on the home screen
+- Verify Razorpay is an option
+- Set up Razorpay
+- Verify the Razorpay plugin was installed, and that the gateway is enabled with the Key values specified (WooCommerce > Settings > Payments > Razorpay > Manage)
+
 ### Reviews Home Screen Panel
 
 In this release, the Reviews Activity Panel, which used to be accessed via the icon on the right side of the navigation bar, has been moved to the WooCommerce home screen.
