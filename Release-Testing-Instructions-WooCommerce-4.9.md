@@ -1,5 +1,15 @@
 WooCommerce 4.9 includes:
 
+- [WooCommerce Admin Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#woocommerce-admin-updates)
+  - [Razorpay for Stores in India](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#razorpay-for-stores-in-india)
+  - [Reviews Home Screen Panel](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#reviews-home-screen-panel)
+  - [Stock Home Screen Panel](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#stock-home-screen-panel)
+  - [Customer Effort Score](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#customer-effort-score)
+- WooCommerce Product Blocks Updates:
+  - TBD
+- WooCommerce Core Updates:
+  - TBD
+
 ## WooCommerce Admin Updates:
 
 ### Razorpay for Stores in India
