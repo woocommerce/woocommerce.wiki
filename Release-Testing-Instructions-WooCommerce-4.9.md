@@ -5,8 +5,8 @@ WooCommerce 4.9 includes:
   - [Reviews Home Screen Panel](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#reviews-home-screen-panel)
   - [Stock Home Screen Panel](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#stock-home-screen-panel)
   - [Customer Effort Score](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#customer-effort-score)
-- [WooCommerce Product Blocks Updates:]()
-  - [Input appearance in IE 11 (Create IE11 SCSS mixin)]()
+- [WooCommerce Product Blocks Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#woocommerce-product-blocks-updates)
+  - [Input appearance in IE 11 (Create IE11 SCSS mixin)](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#input-appearance-in-ie-11-create-ie11-scss-mixin)
 - WooCommerce Core Updates:
   - TBD
 
