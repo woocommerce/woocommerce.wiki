@@ -270,8 +270,13 @@ PR for reference: https://github.com/woocommerce/woocommerce/pull/27352
 **To test:**
 
 - Place several orders as a logged-in customer.
-- Navigate to `All Orders` view and filter orders by the customer you used to place orders in step 1.
+- Navigate to `All Orders` view and filter orders by the customer you used to place orders in step 1:
+
+![](https://cldup.com/ICyB2c99vh.jpg)
+
 - Note the number of orders placed by the customer. 
 - Navigate to `WooCommerce/Customers` section.
 - Search for the same customer as in step 2.
-- Confirm that the number of orders of the customer in the `Orders` column matches the number of orders from step 3. 
+- Confirm that the number of orders of the customer in the `Orders` column matches the number of orders from step 3:
+
+ 
