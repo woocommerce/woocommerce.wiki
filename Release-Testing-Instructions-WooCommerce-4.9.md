@@ -11,7 +11,7 @@ WooCommerce 4.9 includes:
   - [Stock management regression fixes](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#stock-management-regression-fixes)
   - [Review count failure fix](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#review-count-failure-fix)
   - [Better error messages when coupons are stuck in a pending order](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#better-error-messages-when-coupons-are-stuck-in-a-pending-order)
-  - [The improved performance of getting the data related to WooCommerce/Customers]()
+  - [The improved performance of getting the data related to WooCommerce/Customers](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.9#the-improved-performance-of-getting-the-data-related-to-woocommercecustomers)
 
 ## WooCommerce Admin Updates:
 
