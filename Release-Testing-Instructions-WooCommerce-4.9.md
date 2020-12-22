@@ -169,6 +169,8 @@ PR for reference: https://github.com/woocommerce/woocommerce/pull/28620
 
 **To test:**
 
+***
+
 **Test Case #1: Product stock should be adjusted after manually deleting a product from the order**
 
 - Place an order with a product that has stock.
@@ -180,6 +182,8 @@ PR for reference: https://github.com/woocommerce/woocommerce/pull/28620
 Screenshot of expected order notes:
 
 ![](https://cldup.com/U2X6teahYy.png)
+
+***
 
 **Test Case #2: Product stock should be reduced when the 'Pending Payment' order is set to 'Cancelled'**
 
@@ -206,6 +210,8 @@ Please test all order statuses by repeating the steps above:
 
 In all cases, the product stock should be restocked back to what it was before placing the order. 
 
+***
+
 **Test Case #3: Product stock should not be decreased after updating an already `Cancelled` order**
 
 - Place an order for a product that has stock enabled. PayPal Standard or Stripe can be used. 
@@ -213,6 +219,8 @@ In all cases, the product stock should be restocked back to what it was before p
 - Change order status to `Cancelled` and click `Update`. The stock should be increased.
 - Click the `Update` order again without making any changes to it.
 - Confirm that no changes to the stock are being made at this point. It should stay as-is. 
+
+***
 
 ### Review count failure fix
 
