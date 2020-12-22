@@ -179,7 +179,7 @@ Test Case #1: Stock should be adjusted after manually deleting a product from th
 
 Screenshot of expected order notes:
 
-![](https://d.pr/i/7dAiIT)
+![](https://cldup.com/U2X6teahYy.png)
 
 ### Review count failure fix
 
