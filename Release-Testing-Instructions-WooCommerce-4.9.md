@@ -188,7 +188,7 @@ Screenshot of expected order notes:
 
 ***
 
-**Test Case #2: Product stock should be reduced when the 'Pending Payment' order is set to 'Cancelled'**
+**Test Case #2: Product stock should be increased when the 'Pending Payment' order is set to 'Cancelled'**
 
 - Create a product and set its stock to 10.
 - Enable PayPal Standard.
