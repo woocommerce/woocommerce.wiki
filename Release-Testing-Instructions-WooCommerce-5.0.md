@@ -24,8 +24,8 @@ TBC
 ### Prevent duplicate new order email from being sent when changing order status [(28809)](https://github.com/woocommerce/woocommerce/pull/28809)
 
 
-1. Go through checkout and use BACS as payment gateway so the initial order status is `on-hold`.
-2. Check your email and ensure you're seeing the `New Order` email to the admin.
+1. Go through checkout and use Direct bank transfer as payment gateway so the initial order status is `on-hold`.
+2. Check your admin email and ensure you're seeing the `New Order` email to the admin.
 3. Change the order status to `pending payment`. At this point there shouldn't be any emails sent.
 4. Change the order status to `completed`.
 5. Check your email and ensure the `New Order` email is not sent again.
@@ -45,6 +45,7 @@ TBC
 
 1. Go to WooCommerce > Reports.
 1. Ensure you're seeing a notice that the report is being replaced with links to documentation and the new analytics page.
+1. Test that it appears throughout the pages in Reports.
 
 ### Refactoring Shipping Zones and Shipping Calculations
 
@@ -73,10 +74,8 @@ This is a change related to searching for extensions in WooCommerce > Extensions
 Navigate to Extensions
 More info: https://docs.woocommerce.com/document/woocommerce-menu-items/#section-7
 
+![](https://cldup.com/-uJM9UA25Y.png)
+
 Search for extensions without being connected to WooCommerce.com
 Search for extensions when connected to WooCommerce.com
 Info on connecting to WooCommerce.com: https://docs.woocommerce.com/document/managing-woocommerce-com-subscriptions/#connect-and-activate
-
-When not authenticated to the WooCommerce.com go to the WooCommerce->Extensions page. The featured tab should work as before. Making a search on the marketplace should also work as before.
-
-When authenticated to the WooCommerce.com, featured and search tabs should keep working the same. This time they should include the Authorization header containing the access_token.
