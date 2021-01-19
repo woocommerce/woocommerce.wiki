@@ -74,15 +74,16 @@ Some scenarios to include
 
 This is a change related to searching for extensions in WooCommerce > Extensions. We want to exploratory test around this.
 
-Navigate to Extensions
-More info: https://docs.woocommerce.com/document/woocommerce-menu-items/#section-7
+* Navigate to Extensions
+
+(More info: https://docs.woocommerce.com/document/woocommerce-menu-items/#section-7)
 
 ![](https://cldup.com/-uJM9UA25Y.png)
 
 * Search for extensions without being connected to WooCommerce.com
 * Search for extensions when connected to WooCommerce.com
 
-(Info on connecting to WooCommerce.com: https://docs.woocommerce.com/document/managing-woocommerce-com-subscriptions/#connect-and-activate)
+(More info on connecting to WooCommerce.com: https://docs.woocommerce.com/document/managing-woocommerce-com-subscriptions/#connect-and-activate)
 
 ### Ensure the orders status is reverted correctly when restoring it from trash [(28690)](https://github.com/woocommerce/woocommerce/pull/28690)
 
