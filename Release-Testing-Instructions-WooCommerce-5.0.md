@@ -85,11 +85,10 @@ Info on connecting to WooCommerce.com: https://docs.woocommerce.com/document/man
 
 ### Ensure the orders status is reverted correctly when restoring it from trash [(28690)](https://github.com/woocommerce/woocommerce/pull/28690)
 
-1. Create a simple product
-2. Create an order
-3. Make order as complete
-4. Trash order
-5. Restore order, it should be complete (not draft).
+1. Create an order with a product
+2. Make order as complete
+3. Trash order
+4. Restore order, it should be complete (not draft).
 
 Also:
 
@@ -97,7 +96,7 @@ Also:
 2. Publish it
 3. Trash it
 4. Restore it
-5. It should now be published, instead of draft.
+5. It should now be published (not draft).
 
 ### Fix: Attributes on Edit Product page [(28681)](https://github.com/woocommerce/woocommerce/pull/28681)
 
