@@ -79,9 +79,10 @@ More info: https://docs.woocommerce.com/document/woocommerce-menu-items/#section
 
 ![](https://cldup.com/-uJM9UA25Y.png)
 
-Search for extensions without being connected to WooCommerce.com
-Search for extensions when connected to WooCommerce.com
-Info on connecting to WooCommerce.com: https://docs.woocommerce.com/document/managing-woocommerce-com-subscriptions/#connect-and-activate
+* Search for extensions without being connected to WooCommerce.com
+* Search for extensions when connected to WooCommerce.com
+
+(Info on connecting to WooCommerce.com: https://docs.woocommerce.com/document/managing-woocommerce-com-subscriptions/#connect-and-activate)
 
 ### Ensure the orders status is reverted correctly when restoring it from trash [(28690)](https://github.com/woocommerce/woocommerce/pull/28690)
 
