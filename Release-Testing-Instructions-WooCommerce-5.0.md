@@ -18,7 +18,131 @@ WooCommerce 5.0 includes:
 
 ## WooCommerce Admin Updates:
 
-TBC
+### Help panel tooltip
+
+We now display a popup tooltip window for the help panel when someone enters a uncompleted task for a second time.
+We do this to help draw attention to the help panel.
+
+![](https://i.imgur.com/Hsurdbp.gif)
+
+
+#### Testing highlight help panel tooltip
+
+- Set up a new store
+- Go through and finish the onboarding wizard, any location will work
+- Navigate to one of the unfinished tasks on the home screen and finish it (Ex: Add my products and add a product)
+- Go to home screen and click on the finished task (no help panel popup should appear)
+- Go to home screen and click an unfinished task (don't finish it)
+- Go to home screen again and click the same unfinished task
+- Note: A popup should appear now, highlighting the Help panel, like this:
+![](https://i.imgur.com/nI9D1db.png)
+- It should of logged the `wcadmin_help_tooltip_view` when the tooltip was viewed, and the `wcadmin_help_tooltip_click` when it was dismissed.
+  - This can be seen when running this in your console - `localStorage.setItem( 'debug', 'wc-admin:*' );` and having `verbose` level enabled.
+- Click `Got it` or the close button (X). 
+- Help panel button should still work correctly.
+- Navigate back home and then back to the unfinished task again
+- The popup should not show up (this goes for any other unfinished tasks as well).
+
+### Add: Welcome modal when coming from Calypso #6004
+![image](https://user-images.githubusercontent.com/224531/103834641-bb8d8b00-50cf-11eb-9aee-84ed43881c64.png)
+
+- Set up a new store
+- Visit `/wp-admin/admin.php?page=wc-admin`. You should see the standard welcome modal. Do not dismiss it.
+- Add `&from-calypso` to the URL. You should see the Calypso welcome modal.
+- Dismiss the modal
+- Refresh the page. The modal should not reappear.
+- Remove the `&from-calypso` from the URL. The standard welcome modal should not reappear.
+
+### Add: Note for users coming from Calypso. #6030
+![image](https://user-images.githubusercontent.com/224531/103984338-a5b4be80-51d2-11eb-8783-289b5df10223.png)
+
+1. Set up a new store
+1. Visit the WooCommerce dashboard. The new note should not be present.
+2. Add `?from-calypso` to the URL. The new note should now be present.
+
+### New note: manage activity from home screen #6072
+![image](https://user-images.githubusercontent.com/224531/104545039-d8e4cb00-5674-11eb-88cd-3cb8865be911.png)
+
+1. Install a WooCommerce version prior to 5.0
+2. Install the version of WooCommerce/WooCommerce Admin under test
+3. Go to the WooCommerce home page. The new note should now be present.
+
+
+
+### Business features install free extensions
+
+![](https://i.imgur.com/Hn90boQ.gif)
+
+This adds a new flow to the onboarding wizard that is only shown for users in a certain segment. This means there are now 2 existing experiments for this flow and the regular one that all other users go through.
+
+The segmentation for this flow is:
+
+1. The store must have selected "US" as country (any state)
+
+2. The user must have chosen **either** of: "Food and Drinks" or "Other" for the industry
+
+#### Testing business features install free extensions flow.
+
+1. Set up a new store
+2. Go through the onboarding wizard. at the "Store details" step ensure you choose "US" as the country. The state you choose should not matter.
+3. In the "Industry" step choose "Other" or "Food & drink" for the industry. 
+4. Continue to the "Business details" step
+5. On this step you should see a new UI with 2 tabs "business details" and "free features". 
+6. The second tab "free features" should be disabled and not navigable until you've completed the minimum required details in the "business details" step
+
+![](https://i.imgur.com/sDRpzAz.png)
+
+
+
+7. Once you've filled in the "business details" step you can move to the next step by either: "clicking the free features tab", which should now appear "enabled" or clicking the "continue" button presented at the bottom of the form.
+
+![](https://i.imgur.com/aTcxhl3.png)
+
+
+8. Once you arrive at the "free features" step you are presented with a (checked by default) checkbox with a label "Add recommended business features to my site".
+
+![](https://i.imgur.com/vEDxgGI.png)
+
+
+9. You can expand the list of extensions by clicking the arrow presented on the right hand side. By default the extensions should all be checked.
+
+![](https://i.imgur.com/fHvMcSv.png)
+
+
+10. If you uncheck "Add recommended business features to my site", it should automatically uncheck all the associated checkboxes in the list that was expanded on step 9.
+
+![](https://i.imgur.com/cEZdwcT.png)
+
+
+11. If you recheck (at least) one of the expanded checkboxes, the "Add recommended business features to my site" checkbox will become rechecked.
+
+![](https://i.imgur.com/pTpmazw.png)
+
+
+12. If you uncheck/recheck the "Add recommended business features to my site". checkbox from this state, all the extensions will be "rechecked" automatically.
+
+13. Click continue at this step
+
+14. Confirm that once the process is completed that the checkboxes you checked did install those extensions on the store (you can go to the Plugins section to confirm this).
+
+15. Confirm also that a new analytics event: `wcadmin_storeprofiler_store_business_features_continue` was recorded for this flow.
+
+
+### Inbox unread indicator
+
+This shows a small colored circle indicator on unread inbox notifications in the home screen.
+
+![](https://i.imgur.com/x9G2jPg.png)
+
+### Testing inbox unread indicator
+
+1. Trigger an inbox notification (the easiest way is via WP-Crontrol and running wc_admin_daily job on a fresh site. This usually shows at least a couple of new user inbox messages.
+
+2. Confirm that the message is initially shown with an unread symbol as in the screenshot.
+
+3. Refresh the page. This should be enough to clear out the unread indicator for your message. Note that the unread indicator no longer displays as in the screenshot below.
+
+![](https://i.imgur.com/BK6iv0Q.png)
 
 ***
 
