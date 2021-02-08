@@ -58,8 +58,8 @@ To install WooCommerce dependencies (this includes some functionality such as Gu
 
 ```
 $ cd ~/vagrant-local/www/wordpress-one/public_html/wp-content/plugins/woocommerce
-$ nvm install 10.22.0
-$ nvm use 10.22.0
+$ nvm install
+$ nvm use
 $ npm install
 $ composer install
 ```
