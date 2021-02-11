@@ -70,7 +70,7 @@ We would like the following features to be tested ahead of WooCommerce 5.1 relea
 - Go to the home screen, and click the **Set up payments** task. **Paypal Payments** option should be listed as an option, with a **Set up** button.
 - Click **Set up** on the Paypal plugin.
 - It should automatically start the **Install** step, and install and enable the [Paypal Payments](https://woocommerce.com/products/woocommerce-paypal-payments/) plugin.
-- For Paypal Payments version greater then `1.1.0`.
+- For Paypal Payments version greater then `1.1.0`, this might not be released yet at time of testing, here is the [zip with the dependent changes](https://d.pr/f/mPDuTT)
   - For the second step it should show a `Connect` button
   - Click on **Connect** and a window should popup for Paypal, follow this until finished. The last button is - Go back to Woocommerce Developers
   - Once done, the page should reload, and briefly show the setup screen again, it should then finish and go back to the payment list.
