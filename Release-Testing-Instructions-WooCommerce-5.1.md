@@ -182,7 +182,7 @@ Once everything is configured and enabled do a client test
 
 #### Defer nonce creation until displayed by WC Admin [(28500)](https://github.com/woocommerce/woocommerce/pull/28500)
 1. Install WooCommerce 4.4.0 (the 4.4.0 version of `woocommerce.zip` can be downloaded from [https://github.com/woocommerce/woocommerce/releases/tag/4.4.0](https://github.com/woocommerce/woocommerce/releases/tag/4.4.0))
-2. using the [WooCommerce Beta Tester plugin](https://wordpress.org/plugins/woocommerce-beta-tester/), upgrade WooCommeerce to version 5.1
+2. Using the [WooCommerce Beta Tester plugin](https://wordpress.org/plugins/woocommerce-beta-tester/), upgrade WooCommerce to version 5.1
 3. Ensure you're able to click on the `Update WooCommerce database` button without errors and you're able to see the process started to run.
 4. After it is done, you should see another banner/notice `WooCommerce database update done`. When you see this open another browser or incognito mode and login as the same admin user so you have two concurrent sessions going.
 5. For the second user navigate to `WooCommerce > Home`. Ensure you also see the same banner/notice WooCommerce database update done.
