@@ -125,6 +125,11 @@ When using the testing instructions below, test only those cases presented in th
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/420.md)
 
 #### Blocks 4.1.0
+
+Can skip the following cases in the testing instructions below:
+- [add fallback screen reader styles](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md#add-fallback-screen-reader-styles)
+- [Hide elements that use 'hidden' attribute](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md#hide-elements-that-use-hidden-attribute)
+
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md)
 
 
