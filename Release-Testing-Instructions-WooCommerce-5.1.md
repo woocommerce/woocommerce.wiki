@@ -44,11 +44,11 @@ WooCommerce 5.1 includes:
 ### Add: new inbox message - Getting started in Ecommerce - watch this webinar. #6086
 
 - First you'll need to make sure you meet the criteria for the note:
-    1. obw is done
+    1. Onboarding (Setup Wizard) is done
     2. revenue is between 0-2500
-    3. do not check "setting up for client" in obw
+    3. do not check "setting up for client" during onboarding
     4. store should have no products
-- Next you need to install WP Crontrol, go to its list of cron events and click "run now" on "wc_admin_daily"
+- Next you need to install and activate [WP Crontrol](https://wordpress.org/plugins/wp-crontrol/) plugin, go to its list of cron events and click "run now" on "wc_admin_daily"
 - Confirm the new note is displayed and that the content matches that specified below:
     - Title: Getting Started in eCommerce - webinar
     - Copy: We want to make eCommerce and this process of getting started as easy as possible for you. Watch this webinar to get tips on how to have our store up and running in a breeze.
