@@ -8,7 +8,7 @@ WooCommerce 5.1 includes:
   - [Enhancement: Allowing users to create products by selecting a template](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#enhancement-allowing-users-to-create-products-by-selecting-a-template-5892)
   - [Update: Homescreen layout, moving Inbox panel for better interaction](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#update-homescreen-layout-moving-inbox-panel-for-better-interaction-6122)
   - [Enhancement: Use the new Paypal payments plugin for onboarding](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#enhancement-use-the-new-paypal-payments-plugin-for-onboarding-6261)
-- [WooCommerce Product Blocks Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1)
+- [WooCommerce Product Blocks Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#woocommerce-product-blocks-updates)
   - [Blocks 4.4.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#blocks-440)
   - [Blocks 4.2.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#blocks-420)
   - [Blocks 4.1.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#blocks-410)
