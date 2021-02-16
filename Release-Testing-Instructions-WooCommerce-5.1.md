@@ -115,11 +115,11 @@ Once everything is configured and enabled do a client test
 - The paypal pay window should pop up correctly without errors.
 
 ## WooCommerce Product Blocks Updates:
+
+When using the testing instructions below, test only those cases presented in the section called "Feature plugin and package inclusion in WooCommerce core". There is no need to test cases in the "Feature plugin only" section since they are not a part of WooCommerce Core. 
+
 #### Blocks 4.4.0 
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/440.md)
-
-#### Blocks 4.3.0
-- [Testing Instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/430.md)
 
 #### Blocks 4.2.0
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/420.md)
