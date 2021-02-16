@@ -18,6 +18,7 @@ WooCommerce 5.1 includes:
   - [Flush term cache when saving product and settings closes](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#flush-term-cache-when-saving-product-and-settings-closes-28974)
   - [Fix price filtering when there are variations](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#fix-price-filtering-when-there-are-variations-29043)
   - [Defer nonce creation until displayed by WC Admin](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.1#defer-nonce-creation-until-displayed-by-wc-admin-28500)
+  - [Test WooCommerce Core critical flows with WooCommerce Admin functionality disabled]()
 
 ## WooCommerce Admin Updates:
 
@@ -191,3 +192,7 @@ Feel free to skip the following cases in the testing instructions below: [add fa
 6. Go back to your first user session and now click on the `Thanks!` dismissal button.
 7. Ensure the banner goes away after clicking. If it doesn't work the first time, try one more time after refresh and it should now go away. You shouldn't have to reload the page more than twice for it to go away.
 8. Navigate to other WooCommerce pages and ensure that banner/notice does not reappear anywhere in either sessions
+
+#### Test WooCommerce Core critical flows with WooCommerce Admin functionality disabled
+
+1. 
