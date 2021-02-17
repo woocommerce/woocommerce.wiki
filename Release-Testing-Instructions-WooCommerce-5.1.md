@@ -119,6 +119,9 @@ Once everything is configured and enabled do a client test
 When using the testing instructions below, test only those cases presented in the section called "Feature plugin and package inclusion in WooCommerce core". There is no need to test cases in the "Feature plugin only" section since they are not a part of WooCommerce Core. 
 
 #### Blocks 4.4.0 
+
+Feel free to skip the following cases in the testing instructions below: [Set correct text color in BlockErrorBoundry notices. #3738](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/440.md#set-correct-text-color-in-blockerrorboundry-notices-3738). 
+
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/440.md)
 
 #### Blocks 4.2.0
