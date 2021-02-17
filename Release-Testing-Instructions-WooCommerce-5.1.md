@@ -129,7 +129,7 @@ Feel free to skip the following cases in the testing instructions below: [Set co
 
 #### Blocks 4.1.0
 
-Feel free to skip the following cases in the testing instructions below: [add fallback screen reader styles](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md#add-fallback-screen-reader-styles) and [Hide elements that use 'hidden' attribute](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md#hide-elements-that-use-hidden-attribute).
+Feel free to skip the following cases in the testing instructions below: [add fallback screen reader styles](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md#add-fallback-screen-reader-styles), [Hide elements that use 'hidden' attribute](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md#hide-elements-that-use-hidden-attribute) and [Fix select inputs when dark mode is enabled in Twenty Twenty-One](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md#fix-select-inputs-when-dark-mode-is-enabled-in-twenty-twenty-one).
 
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/410.md)
 
