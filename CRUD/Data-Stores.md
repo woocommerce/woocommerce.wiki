@@ -289,7 +289,7 @@ If your extension introduces a new database table, new custom post type, or some
 
 Your data store should still implement `WC_Object_Data_Store_Interface`  and provide the normal CRUD functions. Your data store should be the main point of entry for interacting with your data, so any other queries or operations should also have methods.
 
-The [shipping zone data store](https://github.com/woocommerce/woocommerce/blob/master/includes/data-stores/class-wc-shipping-zone-data-store.php) serves as a good example for a "simple" data store using a custom table. The coupons code is a good example for a data store using a custom post type.
+The [shipping zone data store](https://github.com/woocommerce/woocommerce/blob/trunk/includes/data-stores/class-wc-shipping-zone-data-store.php) serves as a good example for a "simple" data store using a custom table. The coupons code is a good example for a data store using a custom post type.
 
 All you need to do to register your data store is add it to the `woocommerce_data_stores` filter:
 

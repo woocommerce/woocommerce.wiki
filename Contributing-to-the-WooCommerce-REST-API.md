@@ -44,7 +44,7 @@ With this in mind:
 
 When a new version is added:
 
-* The old version is moved under a version-based directory so it can still be accessed. For example, [see v1 here](https://github.com/woocommerce/woocommerce/tree/master/includes/api/v1). 
+* The old version is moved under a version-based directory so it can still be accessed. For example, [see v1 here](https://github.com/woocommerce/woocommerce/tree/trunk/includes/api/v1). 
 * A new set of API docs are generated and the old ones are kept accessible.
 
 ## Adding new endpoints

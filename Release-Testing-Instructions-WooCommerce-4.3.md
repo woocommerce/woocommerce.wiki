@@ -47,7 +47,7 @@ For sites that are upgrading to 4.3 from a prior version of WooCommerce, the hom
 To complete this step, you will need to have a site that is already setup running WooCommerce 4.2, and you need to do the following items to "establish" the store as up and running:
 
 1. Install WooCommerce 4.2.
-2. Go through the onboarding wizard, and setup at least one product manually. These actions will install the Woo pages, and have at least one product setup [which is what WooCommerce uses to determine if a store is new or not](https://github.com/woocommerce/woocommerce/blob/master/includes/class-wc-install.php#L388). 
+2. Go through the onboarding wizard, and setup at least one product manually. These actions will install the Woo pages, and have at least one product setup [which is what WooCommerce uses to determine if a store is new or not](https://github.com/woocommerce/woocommerce/blob/trunk/includes/class-wc-install.php#L388). 
 3. On your WooCommerce 4.2 install, click on the WooCommerce menu item, note that it displays the **Analytics Dashboard**:
 
 ![](https://cldup.com/YpTnTa_UpC-3000x3000.png)

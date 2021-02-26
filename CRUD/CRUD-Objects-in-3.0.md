@@ -41,11 +41,11 @@ The data store handles the actual saving/reading from the database - the object 
 
 The `WC_Data` class is the basic implementation for CRUD objects - they should extend this. 
 
-https://github.com/woocommerce/woocommerce/blob/master/includes/abstracts/abstract-wc-data.php
+https://github.com/woocommerce/woocommerce/blob/trunk/includes/abstracts/abstract-wc-data.php
 
 The most important parts to note; `$data` is an array of props supported in each object, and `$id` is the object's ID.
 
-[The coupon object class](https://github.com/woocommerce/woocommerce/blob/master/includes/class-wc-coupon.php) is a good example of extending WC_Data and adding CRUD functions to all properties. 
+[The coupon object class](https://github.com/woocommerce/woocommerce/blob/trunk/includes/class-wc-coupon.php) is a good example of extending WC_Data and adding CRUD functions to all properties. 
 
 ### Data
 
