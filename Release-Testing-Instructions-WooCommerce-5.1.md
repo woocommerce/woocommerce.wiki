@@ -28,12 +28,16 @@ WooCommerce 5.1 includes:
 
 ### Correct the Klarna slug #6440
 
+Please download [WooCommerce Admin](https://wordpress.org/plugins/woocommerce-admin/) plugin v 2.0.2 in order to test this use case. If you are testing on the brand new site, upon activating WooCommerce, skip the onboarding, install and activate the WooCommerce Admin plugin and proceed with testing instructions below. 
+
 1. Set up a new store with a UK address so that Klarna available as a payment processor
 2. Go to the "Choose payment methods" task item
 3. Set up Klarna. The plugin will install.
 4. Click Continue. It should take you back to the payment methods page - previously it wasn't doing anything but a console error was displayed.
 
 ### Refactor panel with withFocusOutside #6233
+
+Please download [WooCommerce Admin](https://wordpress.org/plugins/woocommerce-admin/) plugin v 2.0.2 in order to test this use case. If you are testing on the brand new site, upon activating WooCommerce, skip the onboarding, install and activate the WooCommerce Admin plugin and proceed with testing instructions below. 
 
 - Go to WooCommerce home page
 - Click on Display and Help button back and forth, check that the popover and the panel close as expected.
