@@ -105,6 +105,8 @@ WooCommerce 5.1 includes:
 
 ### Enhancement: Use the new Paypal payments plugin for onboarding. #6261
 
+**Please note that the testing instructions below work only if you have access to LIVE PayPal credentials. If you don't, feel free to skip it.** 
+
 - Create new woo store, and finish the onboarding wizard
 - Go to the home screen, and click the **Set up payments** task. **Paypal Payments** option should be listed as an option, with a **Set up** button.
 - Click **Set up** on the Paypal plugin.
