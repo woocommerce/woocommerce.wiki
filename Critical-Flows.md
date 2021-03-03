@@ -10,7 +10,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Shopper   | Shop         | Add Simple Product to Cart (from shop page)                      |
 | Shopper   | Product      | Add Simple Product to Cart                                       |
 | Shopper   | Product      | Add Grouped Product to Cart                                      |
-| Shopper   | Product      | Variable Product info updates depending on varation              |
+| Shopper   | Product      | Variable Product info updates depending on variation              |
 | Shopper   | Product      | Add Variable Product to Cart                                     |
 | Shopper   | Cart         | Add to Cart redirects to Cart when enabled                       |
 | Shopper   | Cart         | View Cart                                                        |
@@ -60,9 +60,6 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Merchant  | Orders       | Can add new Order complex - multiple product types & tax classes |
 | Merchant  | Orders       | Search Orders                                                    |
 | Merchant  | Orders       | Filter Orders by order status                                    |
-| Merchant  | Email        | Merchant Order Emails (New Order, Payment Auth etc) Recieved     |
+| Merchant  | Email        | Merchant Order Emails (New Order, etc) Received                  |
 | Merchant  | Plugins      | Can update WooCommerce                                           |
 | Merchant  | Extensions   | Can initiate WooCommerce.com Connection                          |
-
-
-
