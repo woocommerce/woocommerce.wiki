@@ -1,0 +1,1 @@
+WooCommerce 5.2 includes the following:
