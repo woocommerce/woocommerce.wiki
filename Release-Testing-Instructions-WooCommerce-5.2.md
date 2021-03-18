@@ -19,7 +19,7 @@ WooCommerce 5.2 includes:
   - [Move capability checks to client #6365](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#move-capability-checks-to-client-6365)
   - [Add CES track settings tab on updating settings #6368](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#add-ces-track-settings-tab-on-updating-settings-6368)
   - [Add navigation intro modal #6367](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#add-navigation-intro-modal-6367)
-- [WooCommerce Pay Updates:]()
+- [WooCommerce Pay Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-pay-updates)
   - []()
 - [WooCommerce Product Blocks Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-product-blocks-updates)
   - [Blocks 4.6.0]()
