@@ -1,13 +1,16 @@
 WooCommerce 5.2 includes:
 
-- [WooCommerce Admin Updates:]()
+- [WooCommerce Admin Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-admin-updates)
+  - [Fix a bug where the JetPack connection flow would not activate #6521]()
+  - []()
+  - []()
   - []()
 - [WooCommerce Pay Updates:]()
   - []()
 - [WooCommerce Product Blocks Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-product-blocks-updates)
   - [Blocks 4.6.0]()
   - [Blocks 4.7.0]()
-- [WooCommerce Core Updates:]()
+- [WooCommerce Core Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-core-updates)
   - []()
 
 ## WooCommerce Admin Updates:
