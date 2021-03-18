@@ -288,6 +288,8 @@ localStorage.setItem( 'debug', 'wc-admin:tracks' );
 10. Note the welcome modal is shown and the navigation intro modal is not shown.
 11. Refresh the page and note the nav intro modal was dismissed and never shown.
 
+## WooCommerce Pay Updates:
+
 ## WooCommerce Product Blocks Updates:
 
 When using the testing instructions below, test only those cases presented in the section called "Feature plugin and package inclusion in WooCommerce core". There is no need to test cases in the "Feature plugin only" section since they are not a part of WooCommerce Core.
