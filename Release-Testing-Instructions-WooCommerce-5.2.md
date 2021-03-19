@@ -19,11 +19,9 @@ WooCommerce 5.2 includes:
   - [Move capability checks to client #6365](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#move-capability-checks-to-client-6365)
   - [Add CES track settings tab on updating settings #6368](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#add-ces-track-settings-tab-on-updating-settings-6368)
   - [Add navigation intro modal #6367](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#add-navigation-intro-modal-6367)
-- [WooCommerce Pay Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-pay-updates)
-  - []()
 - [WooCommerce Product Blocks Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-product-blocks-updates)
-  - [Blocks 4.6.0]()
-  - [Blocks 4.7.0]()
+  - [Blocks 4.6.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#blocks-460)
+  - [Blocks 4.7.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#blocks-470)
 - [WooCommerce Core Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-core-updates)
   - []()
 
@@ -287,8 +285,6 @@ localStorage.setItem( 'debug', 'wc-admin:tracks' );
 9. Navigate to the homescreen.
 10. Note the welcome modal is shown and the navigation intro modal is not shown.
 11. Refresh the page and note the nav intro modal was dismissed and never shown.
-
-## WooCommerce Pay Updates:
 
 ## WooCommerce Product Blocks Updates:
 
