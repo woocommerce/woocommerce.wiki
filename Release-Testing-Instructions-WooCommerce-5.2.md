@@ -24,6 +24,8 @@ WooCommerce 5.2 includes:
   - [Blocks 4.7.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#blocks-470)
 - [WooCommerce Core Updates:](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-core-updates)
   - []()
+- [WooCommerce API Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-api-updates)
+  - []()
 
 ## WooCommerce Admin Updates:
 
@@ -298,6 +300,305 @@ When using the testing instructions below, test only those cases presented in th
 
 ## WooCommerce Core Updates:
 
+#### Fix offsets not calculated correctly sometimes on select2 dropdowns [(29397)](https://github.com/woocommerce/woocommerce/pull/29397)
+
+1. Install/activate jQuery Migrate Plugin so you can easily switch the two different jQuery versions for testing.
+2. Add an attributes filter widget to your shop. Use `Dropdown` as display type.
+3. Go to the shop page and click on the Select2 dropdown and ensure the dropdown shows correctly aligned and that you can select any of the attributes listed. Select an attribute and let page reload.
+4. Click on the dropdown again and ensure it expands correctly and you are able to select other attributes as well.
+5. Do the same test with and without the admin toolbar visible. You can change this in your user settings.
+6. Also do the same tests (3 to 6) with the dropdown going upwards when not enough room to show on the bottom.
+7. Now do the same tests again (3 to 6) with using older jQuery version by changing the settings in jQuery Migrate plugin. Ensure all is looking nice.
+8. Also check that the dropdown is showing nicely in checkout page (country selection).
+
+#### Low stock threshold for variations[(29345)](https://github.com/woocommerce/woocommerce/pull/29345)
+
+1. Create a variation product (P1) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to NOT manage stock.
+2. Create a variation product (P2) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to manage stock.
+2. Apply branch.
+2. Set the P1.V1 low stock amount to X (different to store-wide setting A), leave the P1.V2 low stock amount to no value (so that it takes the default value from store-wide setting). Set the same for P2 variations, while also setting the product P2's low stock amount to value Z.
+3. Set the stock above the limits for these products.
+4. Submit orders for the different variations and see if you observe expected behavior.
+5. Check that the emails are being sent at the correct stock level for each variation.
+6. Export both products, import them back as new products and confirm that the low stock amounts are set correctly.
+7. Try to set the low stock amount for all variations via the Bulk Actions dropdown.
+
+#### Trigger country field change on address change click [(29282)](https://github.com/woocommerce/woocommerce/pull/29282)
+
+1. Add a product to the cart.
+2. Click `Calculate shipping` under `Cart totals` on the Cart page.
+3. Change country to Bahamas. ( This will hide the postcode field )
+4. Click `Update`
+5. Click on `Change address` and see that the postcode field does not render.
+
+#### Fix: Product categories widget item count not always showing the correct number [(29281)](https://github.com/woocommerce/woocommerce/pull/29281)
+
+1. Add the Product Categories widget to your site. Enable show counts option.
+2. Make sure to have a hand full of products that belong to a category that is listed in that widget.
+3. For couple of the products, set the stock level to out of stock and save the product.
+4. Go back to the frontend shop page and ensure the widget shows the product count correctly.
+5. Go to your woocommerce->settings->products->inventory and set `Hide out of stock items from the catalog` to enabled.
+6. Go back to the frontend shop page and ensure the widget shows the product count correctly. Should show less than in step 5 as now it suppose to hide the product from catalog if it is out of stock.
+7. Disable `Hide out of stock items from the catalog` setting and save.
+8. Go back to the frontend shop page and ensure the widget shows the product count correctly.
+9. Test the added filter by using the code snippet `add_filter( 'woocommerce_product_recount_terms', '__return_false' );`.
+10. Test steps 1 to 8 and observe that the count is no longer refreshed because the filter prevents the recount.
+
+#### Prevent displaying coupon form on checkout requiring login [(29151)](https://github.com/woocommerce/woocommerce/pull/29151)
+
+1. While logged in, add a product to your cart.
+2. Go to the checkout page. 
+    - On `master` and this branch you should see the coupon form displayed. https://d.pr/i/HWMJ5a
+3. Go to **WooCommerce > Settings > Accounts and Privacy.**
+4. Change your settings to match these https://d.pr/i/cvTYw2
+     - Disable _Allow customers to place orders without an account_ 
+     - Disable _Allow customers to create an account during checkout_
+5. Log out (or open your store in a new/private browser).
+6. Add a product to your cart.
+7. Go to the checkout page
+     - On `master` you'll see the coupon form, with no checkout fields. https://d.pr/i/w0JpkG
+     - On this branch, the coupon notice isn't displayed. https://d.pr/i/wnfrD8
+
+#### Add/28568 dashboard widget - setup [(29174)](https://github.com/woocommerce/woocommerce/pull/29174)
+
+![](https://user-images.githubusercontent.com/4723145/108432105-b6f0e200-71f8-11eb-8b02-6465e00bf854.jpg)
+
+1. Start with a fresh installation of WooCoommerce and don't start onboarding wizard yet.
+2. Navigate to WordPress Dashboard and confirm that you see a new widget with the title "WooCommerce Setup", but "WooCommece Status" widget is hidden. 
+3. Confirm that the widget shows "Step 0 of 5" (the total # of steps can be 6 if you have a payment plugin available)
+4. Start working on onboarding tasks one by one.
+5. As you finish onboarding tasks, check back and confirm that step # increases. 
+6. The "WooCommerce Setup" widget should not be displayed once you complete the onboarding tasks, but "WooCommerce Status" widget should be displayed again.
+
+#### Avoid/minimize wc-ajax requests when `geolocation_ajax` is enabled [(29182)](https://github.com/woocommerce/woocommerce/pull/29182)
+
+Start by checking out the problem:
+
+1. Checkout the latest production release to see how things currently behave.
+2. Open your browser's network tab, observe that with each new page load (while you move around the storefront), there is an extra `wc-ajax=get_customer_location` request.
+3. Enter the cart and checkout pages, notice that the `wc-ajax=get_customer_location` requests don't happen on these pages.
+
+Next:
+
+1. Checkout this branch.
+2. Repeat the above test; notice that the number of `wc-ajax=get_customer_location` requests has been reduced.
+3. Add one or more items and navigate to checkout (but, no need to _actually_ checkout).
+4. Change your billing country and then keep on shopping without checking out.
+5. Observe that the value of the `?v=` query var has changed accordingly.
+
+:movie_camera: Screencasts
+
+* [Current behaviour](https://d.pr/i/cyTixw) → pay attention to the large number of `wc-ajax=get_customer_location` requests.
+* [Revised behaviour](https://d.pr/i/xchl3q) → (also shared above) notice the number of `wc-ajax=get_customer_location` requests is massively reduced, but that the `?v=` query var still 'updates' if the billing country changes.
+
+#### Remove compatibility checks for major version [(29200)](https://github.com/woocommerce/woocommerce/pull/29200)
+
+1. Install one of the extensions that haven't declared compatibility with WC 5, e.g. Bookings
+2. Go to /wp-admin/plugins.php
+3. You should see Auto updates disabled on the right side of WC core.
+4. Set WC core version to something below 5.0 (e.g 4.9.0 in woocommerce.php comment at the top and in class-woocommerce.php).
+5. Go to /wp-admin/update-core.php, select WooCommerce in the list of plugins and hit update, you should see a warning as in the picture below.
+6. Apply this branch.
+7. Go to /wp-admin/plugins.php
+3. It should be possible to enable auto-updates for WC core.
+4. Go to /wp-admin/update-core.php, select WooCommerce in the list of plugins and hit update, no more warnings should stop you from updating. 
+
+![Screenshot 2021-02-23 at 13 22 08](https://user-images.githubusercontent.com/2207451/108844785-d616b780-75dc-11eb-9ee8-cdeec23dda9d.png)
+
+#### Validate variation ID while adding products to the cart  [(29208)](https://github.com/woocommerce/woocommerce/pull/29208)
+
+**Note** for this test you will need to get the variable product ID. To get this ID:
+* Open a variable product
+* In the Product data section, click on "Variations"
+* In the list, note the numbers (in this screenshot, there's 33, 26, 27, 28). These numbers are the `VARIABLE_PRODUCT_ID`
+![](https://d.pr/i/HfgEWY)
+
+1. Try add to a product to the cart with `?add-to-cart=VARIABLE_PRODUCT_ID&variation_id=VARIABLE_PRODUCT_ID` so the URL should look something like `https://mystore.com/?add-to-cart=10&variation_id=33`
+2. Now try `?add-to-cart=VARIABLE_PRODUCT_ID&variation_id=PRODUCT_ID`
+3. And finally `?add-to-cart=VARIABLE_PRODUCT_ID&variation_id=VARIATION_ID_FROM_ANOTHER_VARIABLE_PRODUCT`
+4. Apply this patch and try all steps again.
+
+#### Woocommerce dashboard status widget net sales link and logic [(29149)](https://github.com/woocommerce/woocommerce/pull/29149)
+
+
+1.  Pull down this branch and make sure Woo is enabled
+2. Navigate to the WP dashboard (**Dashboard > Home**) and scroll down to the **WooCommerce Status** widget
+3. Click on the first row (net sales this month), it should redirect to `wp-admin/admin.php?page=wc-admin&path=%2Fanalytics%2Frevenue&chart=net_revenue&orderby=net_revenue&period=month&compare=previous_period`
+4. Now add a product and a completed order with the product
+5. Make sure all the actions are completed in **WooCommerce > Status > Scheduled Actions**
+6. Go back to the dashboard WooCommerce status widget. The net sales should now show an updated number, and the little spark line on the right should match accordingly (have at-least one spike of the completed order).
+7. Click on the link again, and see if the displayed amount matches that of the **Analytics > Revenue** screen.
+8. Go back to the dashboard a second line should be present with the top performing product
+9. Click on the top seller product name, it should redirect to `wp-admin/admin.php?page=wc-admin&filter=single_product&products=PRODUCT_ID&path=%2Fanalytics%2Fproducts` where the product is selected under the `show` dropdown.
+10. Add `add_filter( 'woocommerce_admin_disabled', '__return_true' );` to your themes `functions.php` file.
+11. Load the WP dashboard again
+12. The above buttons should now be directing to the old **WooCommerce > Reports** screen, it should still show the correct number in the widget.
+
+#### Prevent local relative downloadable products to be treated as "absolute" [(28699)](https://github.com/woocommerce/woocommerce/pull/28699)
+
+1. Create a downloadable product, add files that refer to 
+  - absolute web address (e.g. https://via.placeholder.com/300/09f/fff.png)
+  - file picked from media library
+  - relative file (relative to plugin folder)
+  - file starting with two slashes // that is considered a remote absolute path
+  - file starting with 3 slashes that is considered a local absolute path
+2. Buy the product and try to download all the files, see which work and which don't.
+2. Update WC.
+3. Try to download all the files again. All should work, except for local file download via 3 slashes---that should not be possible.
+
+#### Checkout: phone number validation fix [(27242)](https://github.com/woocommerce/woocommerce/pull/27242)
+
+1. Add product to cart
+2. Go to checkout
+3. Fill an invalid phone number, for example insert: a123
+4. Submit
+5. The phone input is marked as invalid (red border)
+
+#### Fix invalid refund amount error when no decimals [(27277)](https://github.com/woocommerce/woocommerce/pull/27277)
+
+1. Go to WooCommerce Settings, set Number of Decimals to 0;
+2. Refund an order by setting the quantity to a number > 0 and the refund amount to 0;
+3. Shouldn't see a browser alert message "Invalid refund amount".
+
+#### Only add '(optional)' to the billing_address_2 placeholder [(29136)](https://github.com/woocommerce/woocommerce/pull/29136)
+
+1. Checkout current `master`
+2. Visit the checkout page and inspect the markup for Billing Address 2 field.
+3. Notice that `(optional)` is repeated (as part of the label text, and again within a span).
+4. Checkout this branch.
+5. Confirm that:
+    * The extra `(optional)` is removed from the _label._
+    * That the placeholder text still has `(optional)` at the end.
+    * That the label remains hidden.
 
 ## WooCommerce API Updates:
 
+#### Low stock threshold for variations[(29345)](https://github.com/woocommerce/woocommerce/pull/29345)
+
+1. Create a variation product (P1) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to NOT manage stock.
+2. Create a variation product (P2) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to manage stock.
+2. Apply branch.
+2. Set the P1.V1 low stock amount to X (different to store-wide setting A), leave the P1.V2 low stock amount to no value (so that it takes the default value from store-wide setting). Set the same for P2 variations, while also setting the product P2's low stock amount to value Z.
+3. Set the stock above the limits for these products.
+8. Check the REST API response for GET requests `http://one.wordpress.test/wp-json/wc/v2/products/P1/` and `http://one.wordpress.test/wp-json/wc/v2/products/P1/variations/V1` to see if the correct responses get returned.
+9. Try to update the product and variation low stock amounts using a POST request with request body such as `{ "low_stock_amount": 7 }`
+
+#### Fix for issue #27553 - REST API v3 not supporting settings type `order` and `class` for settings type on shipping zone methods [(29218)](https://github.com/woocommerce/woocommerce/pull/29218)
+
+1. From a fresh wp install, install WooCommerce
+2. Create a REST API consumer key and secret
+3. Add a shipping zone
+4. Add a flat rate shipping method under the newly added zone
+5. Add at least one shipping class
+6. Use the REST API v3 GET endpoint for shipping method zones to retrieve and check the current values (`wp-json/wc/v3/shipping/zones/*/method/*`).
+7. Use the REST API v3 PUT endpoint for shipping method zones to update the current values (`wp-json/wc/v3/shipping/zones/*/method/*`) using payload: ``` { "settings": { "type": "order" } }```. Supports `type` with value `order` or `class`
+8. Use the same retrieve endpoint from step 6 to verify the changes.
+
+#### Make the refunds creation REST API behave more as documented [(29099)](https://github.com/woocommerce/woocommerce/pull/29099)
+
+1. Temporarily add this at the ned of your `woocommerce.php` file, this way you won't have to bother about REST API authentication:
+
+```php
+add_filter('woocommerce_rest_check_permissions', function() {return true;}, 10, 0 );
+```
+
+(note that this will cause a bunch of unit tests to fail)
+
+2. As a shopper or in the admin area create an order for two different products, with at least two units of each. Make sure to include taxes and shipping costs.
+
+3. Get the line items and taxes ids for the order. The easiest way is to run this in the console:
+
+```bash
+curl localhost/wp-json/wc/v3/orders/<order number> | jq --sort-keys .
+```
+
+(The `jq` part is optional, it will just pretty-print the json; install with `apt-get install jq`)
+
+Take note of the line item ids (`line_items`,  `shipping_lines`) and the tax ids from the received json:
+
+```json
+{
+"line_items": [
+    {
+      "id": 111,
+      "taxes": [
+        {
+          "id": 222,
+        }
+      ]
+    }
+  ],
+"shipping_lines": [
+    {
+      "id": 333,
+      "taxes": [
+        {
+          "id": 444,
+        }
+      ]
+    }
+  ]
+}
+```
+
+4. Run the following to create a refund for one unit of each item, for a value of 1 on each case, including 1 for each tax (adjust the line item and tax ids as appropriate):
+
+```bash
+curl -X POST localhost/wp-json/wc/v3/orders/<order id>/refunds \
+    -H "Content-Type: application/json" \
+    -d '{
+"api_refund": false,
+"reason": "test",
+"line_items": [
+{
+    "id": "<line item 1 id>",
+    "quantity": 1,
+    "refund_total": 1,
+    "refund_tax": [
+         {
+        "id": "<tax of line item 1 id>",
+        "refund_total": 1
+        }  
+    ]
+},
+{
+    "id": "<line item 2 id>",
+    "quantity": 1,
+    "refund_total": 1,
+    "refund_tax": [
+         {
+        "id": "<tax of line item 2 id>",
+        "refund_total": 1
+         }  
+    ]
+},
+{
+    "id": "<shipping line item id>",
+    "quantity": 0,
+    "refund_total": 1,
+    "refund_tax": [
+         {
+        "id": "<tax of shipping line item id>",
+        "refund_total": 1
+        }  
+    ]
+}
+]}'
+```
+
+5. Verify that the response is a json with information about the newly created refund. Load the order in admin and verify that each line item got a refund of 1 item for a value of 1, and that each tax got a refund for a value of 1 as well; also verify that the total refunded amount is correct (if you had two line items, both with taxes, and the shipping had taxes too, the total amount refunded should be 6).
+
+#### Throw an error if a coupon item ID (readonly) is specified during an order update [(29146)](https://github.com/woocommerce/woocommerce/pull/29146)
+
+To see the problem using the [latest production code (5.0)](https://github.com/woocommerce/woocommerce/releases/tag/5.0.0) first of all:
+
+1. Generate an order with a coupon applied.
+2. Via a `PUT` request, try updating the order and apply another (or the same) coupon—be sure to include an `id` field for each coupon in the `coupon_lines` array.
+3. Notice a `200 OK` response comes back but that _all coupons have been removed (unexpected!)_ :grimacing: 
+
+Using this changeset:
+
+1. Repeat the above.
+2. Notice the response is a `400 Bad Request` and that the order itself is unchanged _(much clearer!)_ :slightly_smiling_face:
+
+#### 
