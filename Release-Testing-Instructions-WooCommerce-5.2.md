@@ -297,3 +297,7 @@ When using the testing instructions below, test only those cases presented in th
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/470.md)
 
 ## WooCommerce Core Updates:
+
+
+## WooCommerce API Updates:
+
