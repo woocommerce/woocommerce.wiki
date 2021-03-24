@@ -496,7 +496,7 @@ Next:
 2. Apply branch.
 2. Set the P1.V1 low stock amount to X (different to store-wide setting A), leave the P1.V2 low stock amount to no value (so that it takes the default value from store-wide setting). Set the same for P2 variations, while also setting the product P2's low stock amount to value Z.
 3. Set the stock above the limits for these products.
-8. Check the REST API response for GET requests `http://one.wordpress.test/wp-json/wc/v2/products/P1/` and `http://one.wordpress.test/wp-json/wc/v2/products/P1/variations/V1` to see if the correct responses get returned.
+8. Check the REST API response for GET requests `http://one.wordpress.test/wp-json/wc/v2/products/P1/` and `http://one.wordpress.test/wp-json/wc/v2/products/P1/variations/V1` to see if the correct responses get returned. For the `v2` API we should not expect to see any changes in the response. The `v3` API response should include the new fields.
 9. Try to update the product and variation low stock amounts using a POST request with request body such as `{ "low_stock_amount": 7 }`
 
 #### Fix for issue #27553 - REST API v3 not supporting settings type `order` and `class` for settings type on shipping zone methods [(29218)](https://github.com/woocommerce/woocommerce/pull/29218)
