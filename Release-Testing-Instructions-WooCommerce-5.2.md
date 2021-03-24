@@ -331,13 +331,13 @@ When using the testing instructions below, test only those cases presented in th
 
 1. Create a variation product (P1) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to NOT manage stock.
 2. Create a variation product (P2) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to manage stock.
-2. Apply branch.
-2. Set the P1.V1 low stock amount to X (different to store-wide setting A), leave the P1.V2 low stock amount to no value (so that it takes the default value from store-wide setting). Set the same for P2 variations, while also setting the product P2's low stock amount to value Z.
-3. Set the stock above the limits for these products.
-4. Submit orders for the different variations and see if you observe expected behavior.
-5. Check that the emails are being sent at the correct stock level for each variation.
-6. Export both products, import them back as new products and confirm that the low stock amounts are set correctly.
-7. Try to set the low stock amount for all variations via the Bulk Actions dropdown.
+3. Configure the store-wide low stock setting (or leave to the default 2) under `WooCommerce > Settings > Products > Inventory`.
+4. Set the P1.V1 low stock amount to X (different to store-wide setting A), leave the P1.V2 low stock amount to no value (so that it takes the default value from store-wide setting). Set the same for P2 variations, while also setting the product P2's low stock amount to value Z.
+5. Set the stock above the limits for these products.
+6. Submit orders for the different variations and see if you observe expected behavior.
+7. Check that the emails are being sent at the correct stock level for each variation.
+8. Export both products, import them back as new products and confirm that the low stock amounts are set correctly.
+9. Try to set the low stock amount for all variations via the Bulk Actions dropdown.
 
 #### Trigger country field change on address change click [(29282)](https://github.com/woocommerce/woocommerce/pull/29282)
 
@@ -493,12 +493,11 @@ Next:
 
 1. Create a variation product (P1) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to NOT manage stock.
 2. Create a variation product (P2) with at least 3 variations, set 2 variations to manage stock, one not to. Parent product set to manage stock.
-2. Apply branch.
-2. Set the P1.V1 low stock amount to X (different to store-wide setting A), leave the P1.V2 low stock amount to no value (so that it takes the default value from store-wide setting). Set the same for P2 variations, while also setting the product P2's low stock amount to value Z.
-3. Set the stock above the limits for these products.
-4. Check the REST API response for v2 GET requests `http://one.wordpress.test/wp-json/wc/v2/products/P1/` and `http://one.wordpress.test/wp-json/wc/v2/products/P1/variations/V1` to check there are no changes. 
-5. Check the REST API response for v3 GET requests `http://one.wordpress.test/wp-json/wc/v3/products/P1/` and `http://one.wordpress.test/wp-json/wc/v3/products/P1/variations/V1` and check if the correct responses get returned, including new data.
-6. Try to update the product and variation low stock amounts using a POST request with request body such as `{ "low_stock_amount": 7 }`
+3. Set the P1.V1 low stock amount to X (different to store-wide setting A), leave the P1.V2 low stock amount to no value (so that it takes the default value from store-wide setting). Set the same for P2 variations, while also setting the product P2's low stock amount to value Z.
+4. Set the stock above the limits for these products.
+5. Check the REST API response for v2 GET requests `http://one.wordpress.test/wp-json/wc/v2/products/P1/` and `http://one.wordpress.test/wp-json/wc/v2/products/P1/variations/V1` to check there are no changes. 
+6. Check the REST API response for v3 GET requests `http://one.wordpress.test/wp-json/wc/v3/products/P1/` and `http://one.wordpress.test/wp-json/wc/v3/products/P1/variations/V1` and check if the correct responses get returned, including new data.
+7. Try to update the product and variation low stock amounts using a POST request with request body such as `{ "low_stock_amount": 7 }`
 
 #### Fix for issue #27553 - REST API v3 not supporting settings type `order` and `class` for settings type on shipping zone methods [(29218)](https://github.com/woocommerce/woocommerce/pull/29218)
 
