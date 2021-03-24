@@ -150,9 +150,6 @@ INSERT INTO `wp_wc_admin_notes` (`name`, `type`, `locale`, `title`, `content`, `
 -   MailChimp should not be included.
 
 #### Email notes now are turned off by default #6324
-
--   Create a zip for testing with `npm run zip:test`.
--   Create a `jurassic.ninja` instance.
 -   Upload the plugin and activate it.
 -   Update the installation date (we need a 10-day old store). You can do it with an SQL statement like this (using the WP phpMyAdmin plugin):
 
@@ -205,14 +202,14 @@ wp db query 'SELECT status FROM wp_wc_admin_notes WHERE name = "wc-admin-add-fir
 
 #### Fixed associated Order Number for refunds #6428
 
-1. In a store with refunded orders.
+1. Prepare a store with refunded orders.
 2. Go to `Analytics` > `Orders`
 3. Set the `Date Range` filter in order to cover the refunded order date.
 4. Verify that now the associated order number and the related products are visible.
 
 #### Remove CES actions for adding and editing a product and editing an order #6355
 
-1. Add a product. The customer effort score survey should not appear.
+1. Add a product. The customer effort score survey should not appear (this is the toast message at the bottom left of the page).
 2. Edit a product. The customer effort score survey should not appear.
 3. Edit an order. The customer effort score survey should not appear.
 
@@ -230,15 +227,14 @@ wp db query 'SELECT status FROM wp_wc_admin_notes WHERE name = "wc-admin-add-fir
 #### Add a new note with a link to the downloadable product doc #6277
 
 1. Make sure your store does not have any download products.
-2. Install WP Crontrol plugin.
+2. Install [WP Crontrol plugin](https://wordpress.org/plugins/wp-crontrol/).
 3. Add a new download product.
 4. Navigate to Tools -> Cron Events and run `wc_admin_daily`
 5. Navigate to WooCommerce -> Home and confirm that the note has been added.
 
 #### Onboarding - Fixed "Business Details" error #6271
 
--   Check out this branch.
--   Go to the "Industry" step in the OBW and select `Food and drink`.
+-   Go to the "Industry" step in the Onboarding Wizard and select `Food and drink`.
 -   Go to the "Business Details" step and press `Free features`.
 -   Press `Continue`.
 -   It should work.
@@ -363,17 +359,13 @@ When using the testing instructions below, test only those cases presented in th
 #### Prevent displaying coupon form on checkout requiring login [(29151)](https://github.com/woocommerce/woocommerce/pull/29151)
 
 1. While logged in, add a product to your cart.
-2. Go to the checkout page. 
-    - On `master` and this branch you should see the coupon form displayed. https://d.pr/i/HWMJ5a
-3. Go to **WooCommerce > Settings > Accounts and Privacy.**
-4. Change your settings to match these https://d.pr/i/cvTYw2
+2. Go to **WooCommerce > Settings > Accounts and Privacy.**
+3. Change your settings to match these https://d.pr/i/cvTYw2
      - Disable _Allow customers to place orders without an account_ 
      - Disable _Allow customers to create an account during checkout_
-5. Log out (or open your store in a new/private browser).
-6. Add a product to your cart.
-7. Go to the checkout page
-     - On `master` you'll see the coupon form, with no checkout fields. https://d.pr/i/w0JpkG
-     - On this branch, the coupon notice isn't displayed. https://d.pr/i/wnfrD8
+4. Log out (or open your store in a new/private browser).
+5. Add a product to your cart.
+6. Go to the checkout page and note the coupon notice isn't displayed. https://d.pr/i/wnfrD8
 
 #### Add/28568 dashboard widget - setup [(29174)](https://github.com/woocommerce/woocommerce/pull/29174)
 
@@ -392,7 +384,7 @@ Begin by setting the `Default Customer Address` to "Geolocation (with Page Cachi
 
 Start by checking out the problem:
 
-1. Checkout the latest production release to see how things currently behave.
+1. Set your test environment to the current version of WooCommerce (5.0)
 2. Open your browser's network tab, observe that with each new page load (while you move around the storefront), there is an extra `wc-ajax=get_customer_location` request.
 3. Enter the cart and checkout pages, notice that the `wc-ajax=get_customer_location` requests don't happen on these pages.
 
@@ -429,6 +421,7 @@ Next:
 * Open a variable product
 * In the Product data section, click on "Variations"
 * In the list, note the numbers (in this screenshot, there's 33, 26, 27, 28). These numbers are the `VARIABLE_PRODUCT_ID`
+
 ![](https://d.pr/i/HfgEWY)
 
 1. Try add to a product to the cart with `?add-to-cart=VARIABLE_PRODUCT_ID&variation_id=VARIABLE_PRODUCT_ID` so the URL should look something like `https://mystore.com/?add-to-cart=10&variation_id=33`
@@ -438,8 +431,6 @@ Next:
 
 #### Woocommerce dashboard status widget net sales link and logic [(29149)](https://github.com/woocommerce/woocommerce/pull/29149)
 
-
-1.  Pull down this branch and make sure Woo is enabled
 2. Navigate to the WP dashboard (**Dashboard > Home**) and scroll down to the **WooCommerce Status** widget
 3. Click on the first row (net sales this month), it should redirect to `wp-admin/admin.php?page=wc-admin&path=%2Fanalytics%2Frevenue&chart=net_revenue&orderby=net_revenue&period=month&compare=previous_period`
 4. Now add a product and a completed order with the product
@@ -480,10 +471,10 @@ Next:
 
 #### Only add '(optional)' to the billing_address_2 placeholder [(29136)](https://github.com/woocommerce/woocommerce/pull/29136)
 
-1. Checkout current `master`
+1. Switch your test environment to the current WooCommerce version (5.0)
 2. Visit the checkout page and inspect the markup for Billing Address 2 field.
 3. Notice that `(optional)` is repeated (as part of the label text, and again within a span).
-4. Checkout this branch.
+4. Switch to WooCommerce 5.2 beta
 5. Confirm that:
     * The extra `(optional)` is removed from the _label._
     * That the placeholder text still has `(optional)` at the end.
