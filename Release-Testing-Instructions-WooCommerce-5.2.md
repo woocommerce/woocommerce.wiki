@@ -388,6 +388,8 @@ When using the testing instructions below, test only those cases presented in th
 
 #### Avoid/minimize wc-ajax requests when `geolocation_ajax` is enabled [(29182)](https://github.com/woocommerce/woocommerce/pull/29182)
 
+Begin by setting the `Default Customer Address` to "Geolocation (with Page Caching Support)" under `WooCommerce > Settings > General`
+
 Start by checking out the problem:
 
 1. Checkout the latest production release to see how things currently behave.
