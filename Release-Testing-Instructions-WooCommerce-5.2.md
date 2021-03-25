@@ -451,9 +451,11 @@ Next:
   - relative file (relative to plugin folder)
   - file starting with two slashes // that is considered a remote absolute path
   - file starting with 3 slashes that is considered a local absolute path
-2. Buy the product and try to download all the files, see which work and which don't.
-2. Update WC.
-3. Try to download all the files again. All should work, except for local file download via 3 slashes---that should not be possible.
+For example:
+
+![](https://user-images.githubusercontent.com/2207451/108001664-5e012e00-6fed-11eb-9a7c-7d5dcc4330eb.png)
+
+2. Try to download all the files again. All should work, except for local file download via 3 slashes.
 
 #### Checkout: phone number validation fix [(27242)](https://github.com/woocommerce/woocommerce/pull/27242)
 
