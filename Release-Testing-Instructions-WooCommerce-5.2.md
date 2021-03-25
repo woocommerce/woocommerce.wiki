@@ -384,7 +384,7 @@ Begin by setting the `Default Customer Address` to "Geolocation (with Page Cachi
 
 Start by checking out the problem:
 
-1. Set your test environment to the current version of WooCommerce (5.0)
+1. Set your test environment to the current version of WooCommerce (5.1)
 2. Open your browser's network tab, observe that with each new page load (while you move around the storefront), there is an extra `wc-ajax=get_customer_location` request.
 3. Enter the cart and checkout pages, notice that the `wc-ajax=get_customer_location` requests don't happen on these pages.
 
@@ -451,15 +451,18 @@ step 11: no warning is displayed
 
 #### Prevent local relative downloadable products to be treated as "absolute" [(28699)](https://github.com/woocommerce/woocommerce/pull/28699)
 
-1. Create a downloadable product, add files that refer to 
-  - absolute web address (e.g. https://via.placeholder.com/300/09f/fff.png)
+1. Create a downloadable product, add files that refer to:
+  - absolute web address (e.g. https://woocommerce.com/wp-content/uploads/2020/02/woocommerce-payments-transactions-082020.png)
   - file picked from media library
-  - relative file (relative to plugin folder)
+  - relative file (relative to the `plugin` folder within the WordPress install. For example, WooCommerce would be installed at `public/wp-content/plugins/woocommerce`)
   - file starting with two slashes // that is considered a remote absolute path
   - file starting with 3 slashes that is considered a local absolute path
-For example:
+
+For example, you can use paths to files that exist on the server for the WordPress and WooCommerce install, as shown in the screenshot below:
 
 ![](https://user-images.githubusercontent.com/2207451/108001664-5e012e00-6fed-11eb-9a7c-7d5dcc4330eb.png)
+
+Depending on the server install, these can generally be found in the `public` or `public_html` directory where WordPress is installed.
 
 2. Try to download all the files again. All should work, except for local file download via 3 slashes.
 
@@ -479,7 +482,7 @@ For example:
 
 #### Only add '(optional)' to the billing_address_2 placeholder [(29136)](https://github.com/woocommerce/woocommerce/pull/29136)
 
-1. Switch your test environment to the current WooCommerce version (5.0)
+1. Switch your test environment to the current WooCommerce version (5.1)
 2. Visit the checkout page and inspect the markup for Billing Address 2 field.
 3. Notice that `(optional)` is repeated (as part of the label text, and again within a span).
 4. Switch to WooCommerce 5.2 beta
