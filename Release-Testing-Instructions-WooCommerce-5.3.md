@@ -22,6 +22,25 @@ WooCommerce 5.3 includes:
 
 ## WooCommerce Admin Updates:
 
+- [Payments task: include Mercado Pago](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#payments-task-include-mercado-pago-6572)
+- [Update contrast and hover / active colors for analytics dropdown buttons](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#update-contrast-and-hover--active-colors-for-analytics-dropdown-buttons-6504)
+- [Add gross sales column to CSV export](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-gross-sales-column-to-csv-export-6567)
+- [Add customer name column to CSV export](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-customer-name-column-to-csv-export-6556)
+- [Refactor profile wizard benefits step and add tests](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#refactor-profile-wizard-benefits-step-and-add-tests-6583)
+- [Add filter to profile wizard steps](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-filter-to-profile-wizard-steps-6564)
+- [Improve WC Shipping & Tax logic](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#improve-wc-shipping--tax-logic-6547)
+- [Remove mobile activity panel toggle](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#remove-mobile-activity-panel-toggle-6539)
+- [Add preview site button on the appearance task](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-preview-site-button-on-the-appearance-task-6457)
+- [Store profiler - Added MailPoet to new Business Details step](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#store-profiler---added-mailpoet-to-new-business-details-step-6515)
+- [Store profiler - Added MailPoet to Business Details step](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#store-profiler---added-mailpoet-to-business-details-step-6503)
+- [Fix summary number style regression on analytics reports](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#fix-summary-number-style-regression-on-analytics-reports-5913)
+- [Update payment card style on mobile](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#update-payment-card-style-on-mobile-6413)
+- [Navigation: Correct error thrown when enabling](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#navigation-correct-error-thrown-when-enabling-6462)
+- [Deprecate Onboarding::has_woocommerce_support](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#deprecate-onboardinghas_woocommerce_support-6401)
+- [Set up tasks can now navigate back to the home screen](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#set-up-tasks-can-now-navigate-back-to-the-home-screen-6397)
+- [Add Ireland to Square payment method](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-ireland-to-square-payment-method-6559)
+- [Add paystack as payment option for African countries](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-paystack-as-payment-option-for-african-countries-6579)
+- [Update target audience of business feature step (Re-Test in 5.3)](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#update-target-audience-of-business-feature-step-6508)
 
 ***
 
@@ -32,8 +51,7 @@ When using the testing instructions below, test only those cases presented in th
 #### Blocks 4.9.0
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/490.md)
 
-#### Blocks 4.9.1
-- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/491.md)
+#### Blocks 4.9.1ç
   - You will need the Elementor Plugin
 
 ![](https://cldup.com/uOzLPPee2j.png)
