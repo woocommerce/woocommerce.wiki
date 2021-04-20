@@ -14,13 +14,17 @@ WooCommerce 5.3 includes:
 
 ## WooCommerce Product Blocks Updates:
 
-When using the testing instructions below, test only those cases presented in the section called "Feature plugin and package inclusion in WooCommerce core". There is no need to test cases in the "Feature plugin only" section since they are not a part of WooCommerce Core.
+When using the testing instructions below, test only those cases presented in the section called "Feature plugin and package inclusion in WooCommerce core". There is no need to test cases in the "Smoke Testing" or "Feature plugin only" section since they are not a part of WooCommerce Core.
 
 #### Blocks 4.9.0
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/490.md)
 
 #### Blocks 4.9.1
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/491.md)
+  - You will need the Elementor Plugin
+
+![](https://cldup.com/uOzLPPee2j.png)
+  
 
 
 ***
