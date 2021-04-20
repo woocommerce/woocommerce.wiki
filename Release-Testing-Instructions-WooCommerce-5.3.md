@@ -16,7 +16,7 @@ WooCommerce 5.3 includes:
   - [Remove duplicate notices from cart](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.3#remove-duplicate-notices-from-cart)
   - [Use AJAX for Page Configuration](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.3#use-ajax-for-page-configuration)
   - [Update the tax rate meta when recalculating and updating order tax items](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.3#update-the-tax-rate-meta-when-recalculating-and-updating-order-tax-items)
-  - [Update UID only for WooCommerce cookies]()
+  - [Update UID only for WooCommerce cookies](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.3#update-uid-only-for-woocommerce-cookies)
   - [Added parameter to function wc_downloadable_file_permission and filter hook woocommerce_downloadable_file_permission](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.3#added-parameter-to-function-wc_downloadable_file_permission-and-filter-hook-woocommerce_downloadable_file_permission)
 - [WooCommerce API Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#woocommerce-api-updates)
   - [Fix taxes endpoint not returning multiple postcodes/cities](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.3#fix-taxes-endpoint-not-returning-multiple-postcodescities)
