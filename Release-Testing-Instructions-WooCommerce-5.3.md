@@ -53,6 +53,8 @@ When using the testing instructions below, test only those cases presented in th
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/490.md)
 
 #### Blocks 4.9.1
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/491.md)
   - You will need the Elementor Plugin
 
 ![](https://cldup.com/uOzLPPee2j.png)
