@@ -41,7 +41,8 @@ WooCommerce 5.3 includes:
 - [Set up tasks can now navigate back to the home screen](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#set-up-tasks-can-now-navigate-back-to-the-home-screen-6397)
 - [Add Ireland to Square payment method](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-ireland-to-square-payment-method-6559)
 - [Add paystack as payment option for African countries](https://github.com/woocommerce/woocommerce-admin/blob/main/TESTING-INSTRUCTIONS.md#add-paystack-as-payment-option-for-african-countries-6579)
-- [Update target audience of business feature step (Re-Test in 5.3)](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#update-target-audience-of-business-feature-step-6508)
+- Update target audience of business feature step (UPDATED for 5.3 RC.2)
+  - [For 5.3 RC.2 this has been reverted]https://github.com/woocommerce/woocommerce-admin/pull/6901). See also:[Original Instructions are here, for Scenario 1 use a USA address, for Scenario 2 use one of the following countries: 'AU', 'CA', 'GB', 'IE', 'NZ'.](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.2#update-target-audience-of-business-feature-step-6508)
 
 ***
 
