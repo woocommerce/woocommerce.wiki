@@ -23,7 +23,7 @@
 
 ### Remove set_backorders logic from external products. Closes [#29696](https://github.com/woocommerce/woocommerce/issues/29696)
 
-PR: 
+PR: https://github.com/woocommerce/woocommerce/pull/29766
 
 To test:
 1. Create an Affiliated/External product.
