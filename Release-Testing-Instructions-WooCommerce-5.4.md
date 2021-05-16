@@ -35,7 +35,7 @@ To test:
 
 ### State and Country field labels on the Checkout page should be read by screen readers. Closes [#27317](https://github.com/woocommerce/woocommerce/issues/27317)
 
-PR: 
+PR: https://github.com/woocommerce/woocommerce/pull/29706
 
 To test:
 1. Add products to cart, go to checkout. 
