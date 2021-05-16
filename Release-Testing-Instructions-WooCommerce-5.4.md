@@ -54,4 +54,22 @@ To test:
 3. Now go to the product category page and delete the category you've created in step 1.
 4. Go back to the products page and ensure these products have the `Uncategorized` category assigned instead of nothing.
 
+### Make rounding more accurate when prices are entered more than 2dp. Closes [#24184](https://github.com/woocommerce/woocommerce/issues/24184) and [#28292](https://github.com/woocommerce/woocommerce/issues/28292).
+
+PR: https://github.com/woocommerce/woocommerce/pull/29318
+
+To test:
+#### Case1: From [24184 first comment](https://github.com/woocommerce/woocommerce/issues/24184#issue-469311323)
+1. Set the rounding to subtotal level, and price entered inclusive taxes from WooCommerce > Settings > Tax.
+2. Add a tax rate of 20%.
+3. Add a product for price 30.825. Add it to cart.
+4. Checkout the cart and check that prices are 36.99 with this patch. Without this patch they would be 37.
+
+#### Case 2:From #28292
+1. Set the rounding to subtotal level, and price entered exclusive taxes from WooCommerce > Settings > Tax.
+2. Add a tax rate of 23%.
+3. Set the decimals displayed to `0` from WooCommerce > Settings > General
+4. Add a product for 301.90909. Add it to cart.
+5. Checkout the cart and check that prices everywhere is 302. Without this patch they would be 301.
+
 
