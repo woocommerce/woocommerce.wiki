@@ -7,14 +7,14 @@
 
 ## WooCommerce Admin Updates
 
-TBD
+* [Release Testing Instructions WooCommerce Admin 2.3.0](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.3.0)
 
 
 ***
 
 ## WooCommerce Blocks Updates
 
-TBD
+- [Smoke testing of regular WC Blocks functionality](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/smoke-testing.md)
 
 
 ***
