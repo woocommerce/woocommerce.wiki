@@ -59,6 +59,7 @@ Please make sure to test it on Safari as well.
 1. Visit any page using element Table to see this update.
 2. For example, Products, Orders, Revenue under Analytics; or Transactions, Deposits under Payments.
 3. While loading, scrolling down to the bottom of the table to see the placeholder of TableSummary.
+![](https://user-images.githubusercontent.com/10045087/124448373-8fb43f00-ddac-11eb-94fd-5ef8dc5b3914.png)
 
 ### Sync the category lookup table when a new category gets created [#7290](https://github.com/woocommerce/woocommerce-admin/issues/7290)
 
@@ -81,6 +82,7 @@ Please make sure to test it on Safari as well.
 4. Go to WooCommerce->Home.
 5. Click on "Set up Tax" option on Task list.
 6. TOS should not blink.
+![](https://user-images.githubusercontent.com/4723145/123870682-8c6e0e80-d8e7-11eb-8c00-13d5db05b8a4.jpg)
 
 ### Use saved values if available when switching tabs [#7226](https://github.com/woocommerce/woocommerce-admin/issues/7226)
 
