@@ -22,6 +22,7 @@ Please make sure to test it on Safari as well.
 1. Navigate to WooCommerce -> Home
 2. Click [ Dismiss ] button
 3. Confirm that the links are clickable
+![](https://camo.githubusercontent.com/509ad7e130991437ff6720c30ddf164980f8f0cb1e94d6de2fb254b146d24eb7/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343331362f3163774f5446)
 
 ### Fix undefined method error when setting up WC Tax [#7344](https://github.com/woocommerce/woocommerce-admin/issues/7344)
 
