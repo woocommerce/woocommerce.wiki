@@ -244,7 +244,7 @@ When using the testing instructions below, test only those cases presented in th
 3. Go to WooCommerce - Settings - Products - Advanced.
 4. Check the "Enable table usage" option and save changes.
 ![](https://user-images.githubusercontent.com/937723/124109557-90c13580-da67-11eb-8d17-50fd348455eb.png)
-5. Create/delete/modify products and variations as follows
+5. Create/delete/modify products and variations as follows and verify that everything continues working.
 * A new product is created
 * A new variation is added to a product
 * A product or variation that had been trashed previously is untrashed
