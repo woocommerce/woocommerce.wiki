@@ -254,7 +254,7 @@ When using the testing instructions below, test only those cases presented in th
   * Terms are added or removed from the attribute definition for a product
   * The attribute changes between "used for variations" and not
   * The attributes for a variation change
-6. Delete the lookup table (from the tools page)
+6. Delete the lookup table (from the WooCommerce > Status > Tools page)
 
 ### Fixing batch export limitations #29749
 
