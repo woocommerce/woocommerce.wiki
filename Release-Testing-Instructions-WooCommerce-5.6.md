@@ -103,7 +103,9 @@ Please make sure to test it on Safari as well.
 
 **Confirm the new filter is working**
 
-1. Add this code to the `woocommerce-admin.php` file
+
+1. Install and activate [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin.
+2. Add a new snippet with the following code:
 
 ```php
 add_filter( 'woocommerce_admin_export_id', function ($export_id) {
