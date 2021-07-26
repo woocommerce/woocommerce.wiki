@@ -34,24 +34,24 @@ Please make sure to test it on Safari as well.
 ### Fix missing translation strings for CES [#7270](https://github.com/woocommerce/woocommerce-admin/issues/7270)
 
 1. Navigate to Settings -> General and change the site language to a non-English (I've used Espanol for testing purposes).
-2. You might need to update the language file if it's your first time using the selected language. Update the language file from Dashboard -> Updates
+2. You might need to update the language file if it's your first time using the selected language. Update the language file from Dashboard -> Updates ([see here for more help with changing language](https://globalstepp2.wordpress.com/how-to-translate-woocommerce-into-another-language/))
 3. Go to WooCommerce -> Settings
 4. Click the [ Save Changes ] button to trigger the CES modal.
 5. Confirm the modal has correct translations (Refer to the screenshots)
+![](https://user-images.githubusercontent.com/4723145/123875421-7d3e8f00-d8ee-11eb-85f5-165b01892386.jpg)
 
 ### Add missing translation strings in the business features section [#7268](https://github.com/woocommerce/woocommerce-admin/issues/7268)
 
 1. Checkout this branch and run `npm start`
 2. Navigate to Settings -> General and change the site language to non-English (I've used Espanol for testing purposes)
-3. You might need to download the new language in Dashboard -> Updates
+3. You might need to download the new language in Dashboard -> Updates ([see here for more help with changing language](https://globalstepp2.wordpress.com/how-to-translate-woocommerce-into-another-language/))
 4. Navigate to wp-admin/admin.php?page=wc-admin&path=%2Fsetup-wizard&step=business-features and confirm the translation is working as expected.
 
 ### Fix inbox note dismiss dropdown not closing on Safari [#7278](https://github.com/woocommerce/woocommerce-admin/issues/7278)
 
-1. Checkout this branch and run npm start
-2. Navigate to WooCommerce -> Home
-3. Click "Dismiss" on a note. Confirm the position of the popover is correct.
-4. Click anywhere outside of the popover content and confirm the popover is closed.
+1. Navigate to WooCommerce -> Home
+2. Click "Dismiss" on a note. Confirm the position of the popover is correct.
+3. Click anywhere outside of the popover content and confirm the popover is closed.
 
 ### Add TableSummaryPlaceholder to support skeleton loading [#7294](https://github.com/woocommerce/woocommerce-admin/issues/7294)
 
