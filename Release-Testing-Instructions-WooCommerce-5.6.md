@@ -299,7 +299,13 @@ add_action('woocommerce_init', function() {
 #### Check fix
 1. Use a test site with 700+ Products
 2. Install and activate [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin.
-3. Add a new snippet with the following line of code:
+3. Add a new snippet with the following code:
+
+```php
+add_filter( 'woocommerce_product_export_batch_limit', function () {
+	return 150;
+} );
+```
 4. Export Products from WooCommerce Admin
 5. The created file should have the CSV column titles in the first row
 
