@@ -3,6 +3,7 @@ WooCommerce 5.6 includes:
 - [WooCommerce Admin Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.6#woocommerce-admin-updates)
 - [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.6#woocommerce-blocks-updates)
 - [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.6#woocommerce-core-updates)
+-[WooCommerce API Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.6#woocommerce-api-updates)
 
 ## WooCommerce Admin Updates:
 
@@ -223,6 +224,8 @@ Individual payment gateway plugins dictate the settings and connection flow. For
 2. Make sure the connection flow is shown.
 
 
+***
+
 ## WooCommerce Blocks Updates:
 
 When using the testing instructions below, test only those cases presented in the section called "Feature plugin and package inclusion in WooCommerce core". There is no need to test cases in the "Smoke Testing" or "Feature plugin only" section since they are not a part of WooCommerce Core.
@@ -233,6 +236,8 @@ When using the testing instructions below, test only those cases presented in th
 #### Blocks 5.5.0
 
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/550.md)
+
+***
 
 ## WooCommerce Core Updates:
 
@@ -357,3 +362,16 @@ add_filter( 'woocommerce_product_export_batch_limit', function () {
 
 1. Ensure you're not getting any JS errors in console from loading up a product.
 2. Make sure any JS related actions work such as changing variations, zooming, clicking on variation thumbnails.
+
+
+***
+
+## WooCommerce API Updates:
+
+### Refunds add api_restock param to restock items [#30179](https://github.com/woocommerce/woocommerce/pull/30179)
+
+1. Create an order with a product whose stock is managed.
+1. Refund the order using the API. Do not specify the `api_restock` parameter. Verify that the stock is restored.
+`POST /wp-json/wc/v3/orders/<id>/refunds`
+1. Create another order with a product whose stock is managed.
+1. Refund the order using the API, this time specifying the `api_restock` parameter with a `false` value. Verify that the stock is not restored.
