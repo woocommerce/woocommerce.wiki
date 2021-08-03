@@ -7,6 +7,14 @@ WooCommerce 5.6 includes:
 
 ## WooCommerce Admin Updates:
 
+### Skip category creation on WC install [#7401](https://github.com/woocommerce/woocommerce-admin/issues/7401)
+
+1. Set up multi-site
+1. Install WooCommerce and network activate it
+1. Go to Network Admin > Sites and click Add New
+1. Fill out the details and click Add Site, notice how a success notice shows up at the top with View Dashboard link
+1. Click on the View dashboard as quickly as possible and confirm there are no errors
+
 
 ### Fix WC Home crash when the Analytics is disabled.
 
