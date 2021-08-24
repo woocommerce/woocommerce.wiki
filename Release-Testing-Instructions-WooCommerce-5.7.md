@@ -14,10 +14,17 @@ WooCommerce 5.7 includes:
 1. Click the Download button.
 1. Open the downloaded file and confirm the status values match the table.
 
-
-
 ## WooCommerce Blocks Updates:
 
+When using the testing instructions below, test only those cases presented in the section called "Feature plugin and package inclusion in WooCommerce core". There is no need to test cases in the "Smoke Testing" or "Feature plugin only" section since they are not a part of WooCommerce Core.
+
+### Blocks 5.6.0
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/560.md)
+
+### Blocks 5.7.0
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/570.md)
 
 ## WooCommerce Core Updates:
 
