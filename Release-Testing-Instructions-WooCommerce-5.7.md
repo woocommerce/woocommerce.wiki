@@ -32,8 +32,9 @@ WooCommerce 5.7 includes:
 1. Go back to _WooCommerce > Settings > Advanced tab_ and verify that the 'My Account page' is still unset.
 
 ###  Fix: product attribute permalinks not working for non-ASCII characters [#30443](https://github.com/woocommerce/woocommerce/pull/30443)
-1. Go to 'Products > Attributes' page
-2. In the 'Add new attribute' form, enter the following values:
+1. Go to 'Products > Attributes' page.
+1. In the 'Add new attribute' form, check the "Enable Archives?" option.
+2. Enter the following values:
     - **Name:** Color
     - **Slug:** 色
 3. Click on 'Add attribute' button
