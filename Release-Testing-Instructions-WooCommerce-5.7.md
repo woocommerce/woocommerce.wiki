@@ -33,10 +33,10 @@ WooCommerce 5.7 includes:
 
 ###  Fix: product attribute permalinks not working for non-ASCII characters [#30443](https://github.com/woocommerce/woocommerce/pull/30443)
 1. Go to 'Products > Attributes' page.
-1. In the 'Add new attribute' form, check the "Enable Archives?" option.
-2. Enter the following values:
+1. In the 'Add new attribute' form, enter the following values:
     - **Name:** Color
     - **Slug:** 色
+1. Check the "Enable Archives?" option.
 3. Click on 'Add attribute' button
 4. Click 'Configure terms' link in the table on the right.
 5. You should see an 'Add new Color' form. Enter the following details:
