@@ -82,4 +82,8 @@ WooCommerce 5.7 includes:
 2. Click on quick edit on one of the products and choose visibility hidden and update.
 3. Click on quick edit on any different product and make sure visibility is not stuck on hidden. They should show as was saved.
 
+###  Update locale-info.php [#30216](https://github.com/woocommerce/woocommerce/pull/30216)
+1. While onboarding, select `Aruba` as your country, and finish onboarding. If you have already finished onboarding, you can go to **WooCommerce > Orders**, then on the above tab drawer, choose **Help > Setup Wizard**, then click on the **Setup Wizard** button to re-access the onboarding workflow.
+2. After you finish onboarding, go to `WooCommerce > Settings > General` and on the Currency select, you should see `Aruban florin (Afl.)` as the selected currency for that store.
+
 ## WooCommerce Marketplace Updates:
