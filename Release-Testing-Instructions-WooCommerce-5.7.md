@@ -54,6 +54,7 @@ WooCommerce 5.7 includes:
 16. Click 'Publish'
 17. Navigate to your store's homepage, and append the attribute slug `/色/red`
 18. You should be taken to the product page of that shirt successfully, instead of getting a 'Page not found' screen.
+1. Try repeating the test using other non-ASCII characters as the slug. For example, this series of Greek letters: `επεξεργαστής`.
 
 ###  Fix variations menu order not applying correctly when manually set closes [#30423](https://github.com/woocommerce/woocommerce/pull/30423)
 1. Create a variable product.
