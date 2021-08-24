@@ -96,7 +96,7 @@ When using the testing instructions below, test only those cases presented in th
 ## WooCommerce Marketplace Updates:
 
 ### Split the Extensions page in WP Admin and add respective menu items [#30380](https://github.com/woocommerce/woocommerce/pull/30380) 
-2. Go to WP Admin and notice the WooCommerce > Extensions menu item has been replaced by WooCommerce > Marketplace and WooCommerce > My Subscriptions.
+1. Go to WP Admin and notice the WooCommerce > Extensions menu item has been replaced by WooCommerce > Marketplace and WooCommerce > My Subscriptions.
 3. Open each of these pages and make sure they load correctly and have all styles in place. Please disregard the "Extensions" title in the breadcrumb on these two pages. It has already been corrected in the test build.
 4. Make sure the correct menu item is highlighted when you open each page.
 
@@ -135,17 +135,16 @@ Please test in all viewports:
     <img width="500" src="https://d.pr/i/SmQ9nr+">
 6. Verify that the menu should open and close on hover events.
     
-
 ###  Marketplace mobile layout fixes [#30498](https://github.com/woocommerce/woocommerce/pull/30498)
 1. Go to WooCommerce > Marketplace
-3. Switch to mobile view and make sure product cards look good on all resolutions.
-4. Test the dropdown menu and make sure it's fully functional on all screen sizes, and that the current item is always highlighted.
-
-    ####
-    <img width="500" src="https://d.pr/i/SmQ9nr+">
-
-    ####
-    <img width="500" src="https://d.pr/i/BsktKA+">
-
+3. Switch to mobile view and make sure product cards look good on all resolutions. This is how the cards should look like in mobile view:
     ####
     <img width="250" src="https://d.pr/i/GYpOv8+">
+4. Test the dropdown menu and make sure it's fully functional on all screen sizes, and that the current item is always highlighted.
+
+
+###  Add product card styling. [#30410](https://github.com/woocommerce/woocommerce/pull/30410)
+1. Navigate to one of marketplace category pages, i.e. `wp-admin/admin.php?page=wc-addons&section=payment-gateways`.
+3. Check product card and make sure it looks good on all screen sizes.
+    ####
+    <img width="500" src="https://camo.githubusercontent.com/b7d9e8826293679250ec00d648d5f338a5f3bf6ce4708dbc6dd5fd2adfe48204/68747470733a2f2f642e70722f692f376f7a5147662b">
