@@ -301,10 +301,10 @@ Please test in all viewports:
 
 ###  In-app marketplace style tweaks [#30497](https://github.com/woocommerce/woocommerce/pull/30497)
 1. Make sure your store is set to a US location in `/wp-admin/admin.php?page=wc-settings`, and WooCommerce Payments is not active in your plugins.
-3. Go to `wp-admin/admin.php?page=wc-addons&section=payment-gateways`. Check that the WCPay promo looks as illustrated in the screenshot below.
+3. Go to `wp-admin/admin.php?page=wc-addons&section=payment-gateways`. Check that the WCPay promo looks as illustrated in the screenshot below. _(Please disregard the wide horizontal nav menu bar. It's been replaced by the "Browse categories" menu)._
     ####
     <img width="500" alt="image" src="https://user-images.githubusercontent.com/1647564/129334088-7e2e5359-e28a-43da-b088-f69cd5be05b3.png">
 4. Do a search in the search input on the Marketplace page, or go to `wp-admin/admin.php?search=shipping&page=wc-addons&section=_all`.
-5. Check that the `Search results for` label matches the designs:
+5. Check that the `Search results for` label matches the designs _(Please disregard the wide horizontal nav menu bar. It's been replaced by the "Browse categories" menu)_:
     ####
     <img width="500" alt="image" src="https://user-images.githubusercontent.com/1647564/129334192-2a6aa736-1cad-46c3-968e-18cadee5fce2.png">
