@@ -14,7 +14,7 @@ WooCommerce 5.7 includes:
 1. Click the Download button.
 1. Open the downloaded file and confirm the status values match the table.
 
-The following tests are taken from the [WooCommerce Admin Smoke Test Checklist](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist). In each of these tests, we need to make sure that no existing functionalities got broken in this release.
+The following tests are taken from the [WooCommerce Admin Smoke Test Checklist](https://github.com/woocommerce/woocommerce-admin/wiki/Smoke-Test-Checklist). In each of these tests, we need to make sure that these existing functionalities still work as expected in this release.
 
 ### Regression test: Onboarding Profile Wizard Flows
 
