@@ -254,7 +254,7 @@ When using the testing instructions below, test only those cases presented in th
     <img width="500" src="https://user-images.githubusercontent.com/1647564/129351097-5f61c74d-171a-4361-a0a8-869ae0cb8396.png">
 
     #### My Subscriptions:
-    <img width="500" src="https://camo.githubusercontent.com/7c3ade32be6e07b185e8d35edf0f60931527047d55c8b622869f8b22672175ae/68747470733a2f2f642e70722f692f35356a3351622b">
+    <img width="500" src="https://cdn-std.droplr.net/files/acc_1170925/3oJvmo">
 
 ###  In-app marketplace redesign phase 1 [#30391](https://github.com/woocommerce/woocommerce/pull/30391)
 Please test in all viewports:
