@@ -176,6 +176,10 @@ When using the testing instructions below, test only those cases presented in th
 
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/570.md)
 
+### Blocks 5.7.1
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/571.md)
+
 ## WooCommerce Core Updates:
 
 ### Fix pages were being re-created even though not set during a db migration [#30540](https://github.com/woocommerce/woocommerce/pull/30540)
