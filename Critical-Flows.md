@@ -63,3 +63,5 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Merchant  | Email        | Merchant Order Emails (New Order, etc) Received                  |
 | Merchant  | Plugins      | Can update WooCommerce                                           |
 | Merchant  | Extensions   | Can initiate WooCommerce.com Connection                          |
+| Merchant  | Pages        | Can create a new page                                            |
+| Merchant  | Posts        | Can create a new post                                            |
