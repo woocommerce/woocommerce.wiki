@@ -5,6 +5,7 @@
 - [Naming conventions](https://github.com/woocommerce/woocommerce/wiki/Naming-conventions)
 - [CSS SASS coding guidelines and naming conventions](CSS-SASS-coding-guidelines-and-naming-conventions)
 - [Critical Flows](https://github.com/woocommerce/woocommerce/wiki/Critical-Flows)
+- [API Critical Flows](https://github.com/woocommerce/woocommerce/wiki/API-Critical-Flows)
 - [String localisation guidelines](String-localisation-guidelines)
 - [Translating WooCommerce](Translating-WooCommerce)
 - [Deprecation in core](Deprecation-in-core)
