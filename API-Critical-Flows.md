@@ -21,6 +21,7 @@ These flows will continually evolve as the platform evolves with flows updated, 
 | Orders           | Can add new Order complex – multiple product types & tax classes |
 | Refunds          | Can refund an order                                              |
 | Coupons          | Can create a coupon                                              |
+| Coupons          | Can update a coupon                                              |
 | Coupons          | Can delete a coupon                                              |
 | Coupons          | Can add a coupon to order                                        |
 | Shipping zones   | Can add shipping zones                                           |
