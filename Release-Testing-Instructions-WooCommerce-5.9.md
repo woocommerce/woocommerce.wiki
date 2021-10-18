@@ -173,19 +173,13 @@ add_action('woocommerce_init', function() {
 
 1. Setup a variable product with taxes:
 
-Done:
-
 ![1](https://user-images.githubusercontent.com/19143190/71412335-2eeb6880-2645-11ea-9aed-2cb077657e6c.jpg)
 
 2. Set prices in the store to show including taxes:
 
-Done:
-
 ![2](https://user-images.githubusercontent.com/19143190/71412393-62c68e00-2645-11ea-8cd3-6cc8f30c3152.jpg)
 
 3. Set up taxes for the site, it's the easiest to reproduce with just one tax rate for every location:
-
-Done:
 
 ![tax](https://user-images.githubusercontent.com/19143190/71412888-8985c400-2647-11ea-8937-9f337f9ac8b8.jpg)
 
