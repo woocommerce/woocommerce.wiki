@@ -12,12 +12,12 @@ WooCommerce 5.9 includes:
 
 ### [Add status param support for dismissing all notes #7743](https://github.com/woocommerce/woocommerce-admin/pull/7743)
 
-- On a fresh WC installation finish the Onboarding flow, make sure you install all the free extensions (important).
-- Go to **WooCommerce > Home** and scroll down to the notes
-- Click on **Dismiss** of one of the notes and click **Dismiss all messages**
-- Click **Yes, I'm sure**
-- Note that all notes should be removed and the empty inbox message should show up (see GIF as well)
-- Click **undo** on the little notice that pops up in the bottom left, and make sure all the notes appeared again.
+1. On a fresh WC installation finish the Onboarding flow, make sure you install all the free extensions (important).
+1. Go to **WooCommerce > Home** and scroll down to the notes
+1. Click on **Dismiss** of one of the notes and click **Dismiss all messages**
+1. Click **Yes, I'm sure**
+1. Note that all notes should be removed and the empty inbox message should show up (see GIF as well)
+1. Click **undo** on the little notice that pops up in the bottom left, and make sure all the notes appeared again.
 ![dismiss-all-notes](https://user-images.githubusercontent.com/2240960/135876276-0a1844e2-128f-4cc4-814a-5a4eb032bf4e.gif)
 
 ### [Allow already installed marketing extensions to be activated #7740](https://github.com/woocommerce/woocommerce-admin/pull/7740)
