@@ -3,10 +3,10 @@ WooCommerce 5.9 includes:
 - [WooCommerce Admin Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#woocommerce-admin-updates)
 - [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#woocommerce-blocks-updates)
 - [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#woocommerce-core-updates)
-
+--- 
 ## WooCommerce Admin Updates:
 
-
+--- 
 ## WooCommerce Blocks Updates:
 
 ### Blocks 6.0.0
@@ -16,6 +16,75 @@ WooCommerce 5.9 includes:
 ### Blocks 6.1.0
 
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/610.md#feature-plugin-and-package-inclusion-in-woocommerce)
-
+--- 
 ## WooCommerce Core Updates:
 
+### [Fix undefined variable notice when adding a product that doesn't exist in order #30739](https://github.com/woocommerce/woocommerce/pull/307399)
+
+1. Make sure Query Monitor is installed.
+1. Go to orders screen and add new order. `wp-admin/edit.php?post_type=shop_order`
+1. Click on Add items. Then Add products.
+1. Don't type anything in the search box and click on Add.
+1. Ensure there are no PHP notices generated from that process.
+
+### [Use proper location for taxes when adding products via admin #30692](https://github.com/woocommerce/woocommerce/pull/30692)
+
+1. Install and activate [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin.
+2. Add a new snippet with the following code: `add_filter( 'woocommerce_adjust_non_base_location_prices', '__return_false' );`
+2. Make sure that you have the "Prices entered with tax" option set as "Yes, I will enter prices inclusive of tax" (_WooCommerce - Settings - Tax - Tax options_).
+3. Let A be the country where your currently logged in user is based. Create an user based on a different country B.
+4. Go to _WooCommerce - Settings - Tax - Standard rates_ and set 20% for country A and 10% for country B.
+5. Create a simple product, taxable with standard rates, with a price of 110.
+6. Create an order from admin area, set U as the customer.
+7. Add the product you just created to the order.
+
+Without the fix, the price that will appear in the line item is 91,67 (110 minus 20% of taxes). With the fix, the price will be 100 (10% of taxes subtracted this time).
+
+
+### [Replace usage of "information_schema.tables" with "SHOW TABLES LIKE" #30745](https://github.com/woocommerce/woocommerce/pull/30745)
+
+
+#### Setup the product attributes lookup table feature (prerequisite for testing)
+
+1. Add the following snippet [using the code snippets plugin](https://wordpress.org/plugins/code-snippets/):
+
+```php
+add_action('woocommerce_init', function() {
+    wc_get_container()
+    ->get(\Automattic\WooCommerce\Internal\ProductAttributesLookup\LookupDataStore::class)
+    ->show_feature();
+});
+
+```
+
+2. Go to the _WooCommerce - Status - Tools_ page. You will see a new tool with the title "Create and fill product attributes lookup table":
+
+![](https://user-images.githubusercontent.com/937723/116562476-794cbb80-a903-11eb-9f77-1acb0a788793.png)
+
+3. Click the "Create" button. After the page reloads you'll see that the button is disabled and shows a number corresponding to the number of products processed so far (the table is filled in increments using scheduled actions):
+
+![](https://user-images.githubusercontent.com/937723/116562758-bc0e9380-a903-11eb-8663-ba1f07e1c28b.png)
+
+4. Remove the `&action=regenerate_product_attributes_lookup_table` part from the page URL and reload it until the button changes to "Regenerate" and is enabled again. At this point the table is ready for use.
+
+![](https://user-images.githubusercontent.com/937723/125607277-b5a9d837-0779-423c-b276-0e1429518f2a.png)
+
+5. Go to _WooCommerce - Settings - Products - Advanced_. Mark the "Use the product attributes lookup table for filtering" option and save.
+
+![](https://user-images.githubusercontent.com/937723/124109557-90c13580-da67-11eb-8d17-50fd348455eb.png)
+
+#### Sync the product attributes lookup table on product creation/change/deletion 
+ 
+1. Setup some additional products, use this csv file https://raw.githubusercontent.com/woocommerce/woocommerce/dbac025535e29f5f67bdd96ba256ca4531662b4e/DATA_FOR_POC/FilterByAttributeUsingLookup_Products.csv
+2. Trash a variable product
+3. Create/delete/modify products and variations as follows and verify that everything continues working.
+* A new product is created
+* A new variation is added to a product
+* A product or variation that had been trashed previously is untrashed
+* The product visibility changes to "search" or "hidden"
+* The attributes for a product change, this includes:
+  * New attributes are added or deleted for a product
+  * Terms are added or removed from the attribute definition for a product
+  * The attribute changes between "used for variations" and not
+  * The attributes for a variation change
+4. Delete the lookup table (from the WooCommerce > Status > Tools page)
