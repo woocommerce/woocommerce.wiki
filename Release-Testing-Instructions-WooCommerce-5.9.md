@@ -6,6 +6,42 @@ WooCommerce 5.9 includes:
 --- 
 ## WooCommerce Admin Updates:
 
+### [Add country validation to subscription inclusion #7777](https://github.com/woocommerce/woocommerce-admin/pull/7777)
+
+[Testing Instructions here](https://github.com/woocommerce/woocommerce-admin/wiki/Release-Testing-Instructions-WooCommerce-Admin-2.8.0#store-profiler-and-product-task---include-subscriptions-7734)
+
+### [Add status param support for dismissing all notes #7743](https://github.com/woocommerce/woocommerce-admin/pull/7743)
+
+- On a fresh WC installation finish the Onboarding flow, make sure you install all the free extensions (important).
+- Go to **WooCommerce > Home** and scroll down to the notes
+- Click on **Dismiss** of one of the notes and click **Dismiss all messages**
+- Click **Yes, I'm sure**
+- Note that all notes should be removed and the empty inbox message should show up (see GIF as well)
+- Click **undo** on the little notice that pops up in the bottom left, and make sure all the notes appeared again.
+![dismiss-all-notes](https://user-images.githubusercontent.com/2240960/135876276-0a1844e2-128f-4cc4-814a-5a4eb032bf4e.gif)
+
+### [Allow already installed marketing extensions to be activated #7740](https://github.com/woocommerce/woocommerce-admin/pull/7740)
+
+1. Install one of the marketing extensions, but don't activate it.
+2. Navigate to the marketing task in the task list.
+3. Attempt to activate the plugin.
+4. Note the successful activation.
+
+### [Assign parent order status as children order status if refund order #7253](https://github.com/woocommerce/woocommerce-admin/pull/7253)
+1. Complete the onboarding setup wizard.
+1. Add some products.
+1. Go to Shop page and purchase some products.
+1. Go to WooCommerce->Orders.
+1. Make a Refund for some orders.
+1. Now go to Analytics->Revenue screen.
+1. Note that Return amount is displayed.
+1. Go to Analytics->Settings.
+1. Select "Completed" for Excluded Statuses.
+1. Click on Save settings.
+1. Go to Analytics->Revenue and refresh the page.
+1. Observe that "Return" amount is displayed as "Zero".
+
+
 --- 
 ## WooCommerce Blocks Updates:
 
