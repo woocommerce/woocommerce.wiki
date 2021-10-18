@@ -168,3 +168,56 @@ add_action('woocommerce_init', function() {
 1. In WP-Admin visit `WooCommerce -> Marketplace` and verify products are still shown
 1. Now navigate to the Payments category in `WooCommerce -> Marketplace` and verify the WC Payments banner is displayed above the products, if you have WC Payments installed it should not show so test with the plugin activated and deactivated.
 1. Now navigate to the Shipping category in `WooCommerce -> Marketplace` and verify the WC Services banner is displayed above the products, if you have WC Services installed already it should not show so test with the plugin activated and deactivated.
+
+### [Include Customer VAT Exemption Status in Variable Product Price Cache Key #30889](https://github.com/woocommerce/woocommerce/pull/30889)
+
+1. Setup a variable product with taxes:
+
+Done:
+
+![1](https://user-images.githubusercontent.com/19143190/71412335-2eeb6880-2645-11ea-9aed-2cb077657e6c.jpg)
+
+2. Set prices in the store to show including taxes:
+
+Done:
+
+![2](https://user-images.githubusercontent.com/19143190/71412393-62c68e00-2645-11ea-8cd3-6cc8f30c3152.jpg)
+
+3. Set up taxes for the site, it's the easiest to reproduce with just one tax rate for every location:
+
+Done:
+
+![tax](https://user-images.githubusercontent.com/19143190/71412888-8985c400-2647-11ea-8937-9f337f9ac8b8.jpg)
+
+4. Use one logged in user and save a location as well as a matching VAT number in their account:
+
+- Installed EU VAT Number extension;
+- Use one of the test VAT Numbers from the [EU VAT Number Test Data](https://www.braemoor.co.uk/software/vattest.php). e.g. a valid Austrian VAT Number `ATU66889218`;
+- Place order using this VAT number so the address and VAT number will be saved for the user and also to see if the VAT number is valid indeed:
+
+
+![4](https://user-images.githubusercontent.com/19143190/71412952-f13c0f00-2647-11ea-8f11-3ae4945c4ec1.jpg)
+
+Order placed:
+
+![5](https://user-images.githubusercontent.com/19143190/71412998-29435200-2648-11ea-8419-55727bd52fa6.jpg)
+
+5. View the shop page and you should now see the variable product with no tax (user is tax exempt):
+
+
+![6](https://user-images.githubusercontent.com/19143190/71413112-9951d800-2648-11ea-8be3-bdfd11970348.jpg)
+
+6. In an incognito window view the same shop page and verify that the variable product is shown with taxes
+
+![](https://cldup.com/nKhiIANT9Z.png)
+
+7. Clear the transients in WooCommerce > Status > Tools:
+
+
+![10](https://user-images.githubusercontent.com/19143190/71413392-e5514c80-2649-11ea-9270-dd5bd8c0a30d.jpg)
+
+8. Refresh the incognito window and see the variable product including taxes
+
+9. Now refresh the shop page again for the logged in user and verify the variable product still shows without taxes
+
+
