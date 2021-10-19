@@ -3,6 +3,7 @@ WooCommerce 5.9 includes:
 - [WooCommerce Admin Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#woocommerce-admin-updates)
 - [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#woocommerce-blocks-updates)
 - [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#woocommerce-core-updates)
+- [WooCommerce Marketplace Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#woocommerce-marketplace-updates)
 --- 
 ## WooCommerce Admin Updates:
 
