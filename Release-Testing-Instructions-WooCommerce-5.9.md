@@ -142,7 +142,7 @@ add_action('woocommerce_init', function() {
 
 4. Use one logged in user and save a location as well as a matching VAT number in their account:
 
-- Installed EU VAT Number extension;
+- Install EU VAT Number extension;
 - Use one of the test VAT Numbers from the [EU VAT Number Test Data](https://www.braemoor.co.uk/software/vattest.php). e.g. a valid Austrian VAT Number `ATU66889218`;
 - Place order using this VAT number so the address and VAT number will be saved for the user and also to see if the VAT number is valid indeed:
 
