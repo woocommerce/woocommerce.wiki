@@ -40,7 +40,7 @@ WooCommerce 5.9 includes:
 1. Select "Completed" for Excluded Statuses.
 1. Click on Save settings.
 1. Go to Analytics->Revenue and refresh the page.
-1. Observe that "Return" amount is displayed as "Zero".
+1. "Returns" amount should get updated on the Revenue report screen
 
 
 --- 
