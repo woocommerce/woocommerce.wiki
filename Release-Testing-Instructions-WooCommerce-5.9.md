@@ -42,6 +42,22 @@ WooCommerce 5.9 includes:
 1. Go to Analytics->Revenue and refresh the page.
 1. "Returns" amount should get updated on the Revenue report screen
 
+### [Check if onboarding is defined before finding themes
+#7818](https://github.com/woocommerce/woocommerce-admin/issues/7834)
+
+1. On a new site install [WooCommerce 5.8.0](https://downloads.wordpress.org/plugin/woocommerce.5.8.0.zip)
+1. Don't complete or start the OBW wizard
+1. Switch to the latest version of WooCommerce 5.9.0 being tested.
+1. Navigate to WooCommerce > Home
+1. Make sure the page loads with task list, isn't blank, and there no JavaScript errors in the browser console.
+
+### [Parse low_stock_amount to int if it exists #7817](Parse low_stock_amount to int if it exists #7817)
+1. Load WooCommerce and finish the onboarding
+1. Create some products
+1. Edit one of you products and go to Inventory tab and enable the Manage stock?, and set the Low stock threshold to 10, make sure Stock quantity is lower than the threshold
+1. Go to WooCommerce > Home and hide the task list
+1. Expand the Stock activity panel, the item should load correctly.
+![](https://user-images.githubusercontent.com/2240960/137776133-fd62ec8a-bd4e-4953-af1c-d1c25318a3e6.png)
 
 --- 
 ## WooCommerce Blocks Updates:
@@ -65,18 +81,19 @@ WooCommerce 5.9 includes:
 1. Ensure there are no PHP notices generated from that process.
 
 ### [Use proper location for taxes when adding products via admin #30692](https://github.com/woocommerce/woocommerce/pull/30692)
+** Instructions updated with those from [the fix in #31015](https://github.com/woocommerce/woocommerce/pull/31015)**
 
 1. Install and activate [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin.
-2. Add a new snippet with the following code: `add_filter( 'woocommerce_adjust_non_base_location_prices', '__return_false' );`
-2. Make sure that you have the "Prices entered with tax" option set as "Yes, I will enter prices inclusive of tax" (_WooCommerce - Settings - Tax - Tax options_).
-3. Let A be the country where your currently logged in user is based. Create an user based on a different country B.
-4. Go to _WooCommerce - Settings - Tax - Standard rates_ and set 20% for country A and 10% for country B.
-5. Create a simple product, taxable with standard rates, with a price of 110.
-6. Create an order from admin area, set U as the customer.
-7. Add the product you just created to the order.
-
-Without the fix, the price that will appear in the line item is 91,67 (110 minus 20% of taxes). With the fix, the price will be 100 (10% of taxes subtracted this time).
-
+1. Add a new snippet with the following code: `add_filter( 'woocommerce_adjust_non_base_location_prices', '__return_false' );`
+1. Make sure that you have the "Prices entered with tax" option set as "Yes, I will enter prices inclusive of tax" (_WooCommerce - Settings - Tax - Tax options_).
+1. Let A be the country where your currently logged in user is based, and B the country where the shop is based. Create an user U based on a different country C.
+1. Go to _WooCommerce - Settings - Tax - Standard rates_ and set 30% for country A, 20% for country B and 10% for country C.
+1. Create a simple product, taxable with standard rates, with a price of 110.
+1. Create an order from admin area, don't set any customer for it and save it ("Create" button in "Order actions").
+1. Add the product you just created to the order. You should see that the price that will appear in the line item is 91,67 (110 minus 20% of taxes), and if you click "Recalculate", the tax for country B is added and the final order price is 110.
+1. Remove the line item from the order
+1. Set U as the order customer and save the order ("Update" button in "Order actions").
+1. Add the same product to the order again. This time the price that will appear in the line item is 100 (110 minus 10% of taxes), and if you click "Recalculate", the tax for country C is added and the final order price is again 110.
 
 ### [Replace usage of "information_schema.tables" with "SHOW TABLES LIKE" #30745](https://github.com/woocommerce/woocommerce/pull/30745)
 
@@ -218,3 +235,21 @@ Order placed:
 1. Now navigate to the Payments category in `WooCommerce -> Marketplace` and verify the WC Payments banner is displayed above the products, if you have WC Payments installed it should not show so test with the plugin activated and deactivated.
 1. Now navigate to the Shipping category in `WooCommerce -> Marketplace` and verify the WC Services banner is displayed above the products, if you have WC Services installed already it should not show so test with the plugin activated and deactivated.
 
+### [Change name of transient for the new version of the in-app marketplace featured content #31002](https://github.com/woocommerce/woocommerce/pull/31002)
+
+1. On a new site install [WooCommerce 5.8.0](https://downloads.wordpress.org/plugin/woocommerce.5.8.0.zip)
+1. Go to WooCommerce > Marketplace.
+1. Notice the layout of the items on the page.
+![](https://user-images.githubusercontent.com/1647564/138150948-4f5408cc-ce75-45fe-a2c4-3cf5c40dc65b.png)
+1. Switch to the latest version of WooCommerce 5.9.0 being tested.
+1. Refresh the Marketplace page.
+1. Note this loads the new layout of the page.
+![](https://user-images.githubusercontent.com/1647564/138151576-1285b21a-4ef2-46b6-a4b7-145fa889fcda.png)
+
+### [Add promoted card to in-App marketplace page #30861](https://github.com/woocommerce/woocommerce/pull/30861)
+
+1. View the Featured page of WooCommerce > Marketplace on your WooCommerce site `wp-admin/admin.php?page=wc-addons&section=_featured`.
+1. In the `Discover our favorites` group you should see the two new styles of card shown in this screenshot:
+![](https://user-images.githubusercontent.com/1647564/137333981-1ee3a9e4-0069-4920-8b35-a988568382d5.png)
+1. View a category page like `wp-admin/admin.php?page=wc-addons&section=marketing-extensions` or search results page. You should see the two styles of card shown here at the top:
+![](https://user-images.githubusercontent.com/1647564/137336982-35aa77a8-ccfa-4519-84f1-87a1411a8623.png)
