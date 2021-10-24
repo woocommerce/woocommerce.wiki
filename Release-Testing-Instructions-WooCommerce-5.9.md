@@ -42,8 +42,7 @@ WooCommerce 5.9 includes:
 1. Go to Analytics->Revenue and refresh the page.
 1. "Returns" amount should get updated on the Revenue report screen
 
-### [Check if onboarding is defined before finding themes
-#7818](https://github.com/woocommerce/woocommerce-admin/issues/7834)
+### [Check if onboarding is defined before finding themes #7818](https://github.com/woocommerce/woocommerce-admin/pull/7818)
 
 1. On a new site install [WooCommerce 5.8.0](https://downloads.wordpress.org/plugin/woocommerce.5.8.0.zip)
 1. Don't complete or start the OBW wizard
@@ -51,7 +50,7 @@ WooCommerce 5.9 includes:
 1. Navigate to WooCommerce > Home
 1. Make sure the page loads with task list, isn't blank, and there no JavaScript errors in the browser console.
 
-### [Parse low_stock_amount to int if it exists #7817](Parse low_stock_amount to int if it exists #7817)
+### [Parse low_stock_amount to int if it exists #7817](https://github.com/woocommerce/woocommerce-admin/pull/7817)
 1. Load WooCommerce and finish the onboarding
 1. Create some products
 1. Edit one of you products and go to Inventory tab and enable the Manage stock?, and set the Low stock threshold to 10, make sure Stock quantity is lower than the threshold
