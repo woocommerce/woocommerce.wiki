@@ -3,7 +3,7 @@ WooCommerce 6.0 includes:
 - [WooCommerce Admin Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.0#woocommerce-admin-updates)
 - [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.0#woocommerce-blocks-updates)
 - [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.0#woocommerce-core-updates)
-- [WooCommerce Marketplace Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.0#woocommerce-marketplace-updates)
+
 --- 
 ## WooCommerce Admin Updates:
 
@@ -183,9 +183,6 @@ add_filter( 'http_request_args', function( $args ) {
 1. Continue creating the order.
 1. Verify that the address was saved correctly in the order.
 
---- 
-## WooCommerce Marketplace Updates:
 
-### TODO
 
 
