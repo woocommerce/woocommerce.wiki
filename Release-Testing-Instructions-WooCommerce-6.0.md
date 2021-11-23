@@ -80,7 +80,108 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 --- 
 ## WooCommerce Core Updates:
 
-### TODO
+###  Remove the need to invoke `LookupDataStore->show_feature()` to use the product attributes lookup table [#31228](https://github.com/woocommerce/woocommerce/pull/31228)
+
+1. Go to the _WooCommerce - Status - Tools_ page. Verify that **without** adding the snippet mentioned [here](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-5.9#setup-the-product-attributes-lookup-table-feature-prerequisite-for-testing), you will see a new tool with the title "Create and fill product attributes lookup table":
+   
+![](https://user-images.githubusercontent.com/937723/116562476-794cbb80-a903-11eb-9f77-1acb0a788793.png)
+
+2. Click the "Create" button. After the page reloads you'll see that the button is disabled and shows a number corresponding to the number of products processed so far (the table is filled in increments using scheduled actions):
+
+![](https://user-images.githubusercontent.com/937723/116562758-bc0e9380-a903-11eb-8663-ba1f07e1c28b.png)
+
+3. Remove the `&action=regenerate_product_attributes_lookup_table` part from the page URL and reload it until the button changes to "Regenerate" and is enabled again. At this point the table is ready for use.
+
+![](https://user-images.githubusercontent.com/937723/125607277-b5a9d837-0779-423c-b276-0e1429518f2a.png)
+
+5. Go to _WooCommerce - Settings - Products - Advanced_. Mark the "Use the product attributes lookup table for filtering" option and save.
+
+![](https://user-images.githubusercontent.com/937723/124109557-90c13580-da67-11eb-8d17-50fd348455eb.png)
+
+#### Sync the product attributes lookup table on product creation/change/deletion 
+ 
+1. Setup some additional products, use this csv file https://raw.githubusercontent.com/woocommerce/woocommerce/dbac025535e29f5f67bdd96ba256ca4531662b4e/DATA_FOR_POC/FilterByAttributeUsingLookup_Products.csv
+2. Trash a variable product
+3. Create/delete/modify products and variations as follows and verify that everything continues working.
+* A new product is created
+* A new variation is added to a product
+* A product or variation that had been trashed previously is untrashed
+* The product visibility changes to "search" or "hidden"
+* The attributes for a product change, this includes:
+  * New attributes are added or deleted for a product
+  * Terms are added or removed from the attribute definition for a product
+  * The attribute changes between "used for variations" and not
+  * The attributes for a variation change
+4. Delete the lookup table (from the WooCommerce > Status > Tools page) 
+
+###  Set autocomplete off in cart quantity input field to show actual value. [#31196](https://github.com/woocommerce/woocommerce/pull/31196)
+
+Please test using Firefox.
+
+1. Add a product to your cart. There must be at least 2 of these products available.
+2. Visit the cart page and modify the quantity of the item. Update the cart and confirm the quantity has been updated and that the item is still in your cart.
+3. In a separate tab, visit the product page and add the product to your cart again. This must be the same product (and, if applicable, the same variation) you previously modified.
+4. Refresh the original tab. The cart should now have updated totals reflecting the action taken in step 3. The quantity input will also be correct if this patch is applied. Without this patch, you will still see the old quantity value.
+
+### Add Product Reviews filter for `review` comment type. [#31004](https://github.com/woocommerce/woocommerce/pull/31004)
+
+1. Add several reviews to several products.
+1. View the WordPress comments page
+1. See filter for Product Reviews
+1. Filter to just reviews.
+
+###  Store WC_Rate_Limit Entries in a Custom Table [#30960](https://github.com/woocommerce/woocommerce/pull/30960)
+
+1. Go to the My Account page
+1. Add a payment method
+1. Immediately attempt to add another payment method
+1. Verify the error that you "tried too soon"
+
+###  Fixes #30400 by multiplying refund values by -1 [#30957](https://github.com/woocommerce/woocommerce/pull/30957)
+
+1. Go to Products > Add New, and create any type of product but with a negative price, ex: -0.00
+1. Go to Orders > Add Order, and create a new order with the previous negative-priced product
+1. Once the Order is generated, go to the Order and attempt to refund it
+1. See how the refund appears as 0 (previously would show as "- -0"
+
+###  Fix Description Length Preventing REST API Key Creation [#30901](https://github.com/woocommerce/woocommerce/pull/30901)
+
+If your test store uses a self-signed SSL certificate, add this filter:
+
+```php
+add_filter( 'http_request_args', function( $args ) {
+        $args['sslverify'] = false;
+        return $args;
+} );
+```
+
+1. Go to the following URL for your store: `http://[STORE_DOMAIN]/wc-auth/v1/authorize?app_name=[APP_NAME]&scope=read_write&user_id=1&return_url=[STORE_DOMAIN]&callback_url=[STORE_DOMAIN]` (where [STORE_DOMAIN] is your test store, and [APP_NAME] is at least 200 characters long)
+2. Follow the "approve" link
+3. Verify that the key is created and the description contains the truncated `app_name`, the text ` - API`, and the current datetime.
+4. Go to WooCommerce > Settings > Advanced > REST API
+5. Click "Add key"
+6. Attempt to enter a description longer than 200 characters (paste in)
+7. Click "Generate API key"
+8. Verify the key was created and the description truncated at 200 chars
+9. Go to WooCommerce > Settings > Advanced > REST API
+10. Click "Add key"
+11. Use the developer tools to inspect the description field and remove the `maxlength` attribute
+12. Paste in a description longer than 200 characters
+13. Click "Generate API key"
+14. Verify an error message is shown
+
+### Update chile regions [#30875](https://github.com/woocommerce/woocommerce/pull/30875)
+
+1. As a shopper, add an item to the cart and proceed to the Checkout page.
+1. In the Checkout page, select "Chile" as the country.
+1. Verify that the "Regions" dropdown menu lists all regions in Chile. Refer to https://en.wikipedia.org/wiki/ISO_3166-2:CL for the full list of regions.
+1. Select any of the listed regions.
+1. Proceed with the checkout and payment until you get to the Order Summary page.
+1. Verify that Chile and the selected region were saved correctly in the Order Summary page, and in other pages where it is shown.
+1. As an admin, create a new order using Chile as country.
+1. Verify that the "State/County" menu also shows all regions in Chile.
+1. Continue creating the order.
+1. Verify that the address was saved correctly in the order.
 
 --- 
 ## WooCommerce Marketplace Updates:
