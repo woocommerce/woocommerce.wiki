@@ -198,10 +198,10 @@ add_filter( 'http_request_args', function( $args ) {
 4. Make sure you can navigate to the My Subscriptions page and back again.
 5. Try the links under `Browse Categories`. They should show different lists of extensions.
 6. Try the page on a mobile device. 
-  i. It should look like the screenshot at bottom.
-  ii. The My Subscriptions link should take you to the subscriptions page.
-  iii. The Browse Extensions tab on that page should return you to the WooCommerce Marketplace page.
-  iv. The Browse Categories dropdown list should continue to work.
+   1. It should look like the screenshot at bottom.
+   1. The My Subscriptions link should take you to the subscriptions page.
+   1. The Browse Extensions tab on that page should return you to the WooCommerce Marketplace page.
+   1. The Browse Categories dropdown list should continue to work.
 
 ### Screenshots
 
