@@ -191,3 +191,29 @@ add_filter( 'http_request_args', function( $args ) {
 1. Navigate to _WooCommerce > Extensions > Browse Extensions_ page.
 1. Verify that the "per year" suffix still appears on certain cards.
 
+### [Combine My Subscriptions and Marketplace back into one Extensions page #31085](https://github.com/woocommerce/woocommerce/pull/31085#)
+1. Check out this branch on your local environment.
+2. Go to WP Admin and observe the My Subscriptons and Marketplace items have been replaced with an Extensions menu item. If any of your WooCommerce extensions happen to need updating, the menu item should show an update count bubble – please see the screenshot for example. Otherwise you won't see the bubble.
+3. View the Extensions page.  (The My Subscriptions tab will also show an update count bubble, if any extensions are due for an update. But if not, you won't see one.)
+4. Make sure you can navigate to the My Subscriptions page and back again.
+5. Try the links under `Browse Categories`. They should show different lists of extensions.
+6. Try the page on a mobile device. 
+  i. It should look like the screenshot at bottom.
+  ii. The My Subscriptions link should take you to the subscriptions page.
+  iii. The Browse Extensions tab on that page should return you to the WooCommerce Marketplace page.
+  iv. The Browse Categories dropdown list should continue to work.
+
+### Screenshots
+
+#### Before
+
+<img width="500" src="https://user-images.githubusercontent.com/1647564/141128534-5d7d0190-8f4f-4c15-b862-e8c911f47b02.png">
+
+#### After
+
+<img width="500" src="https://user-images.githubusercontent.com/1647564/141116962-cca0db70-3cc8-49bf-97a3-2e4bcdffeeee.png">
+
+#### Mobile
+
+<img width="350" src="https://user-images.githubusercontent.com/1647564/142998135-9373d354-451b-4647-ab68-312727e373ab.png">
+
