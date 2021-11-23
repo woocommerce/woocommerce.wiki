@@ -170,7 +170,7 @@ add_filter( 'http_request_args', function( $args ) {
 13. Click "Generate API key"
 14. Verify an error message is shown
 
-### Update chile regions [#30875](https://github.com/woocommerce/woocommerce/pull/30875)
+### Update Chile regions [#30875](https://github.com/woocommerce/woocommerce/pull/30875)
 
 1. As a shopper, add an item to the cart and proceed to the Checkout page.
 1. In the Checkout page, select "Chile" as the country.
