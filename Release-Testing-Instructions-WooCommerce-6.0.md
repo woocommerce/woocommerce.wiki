@@ -78,6 +78,9 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 ### Blocks 6.3.2
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/632.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
+### Blocks 6.3.3
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/633.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
 --- 
 ## WooCommerce Core Updates:
 
