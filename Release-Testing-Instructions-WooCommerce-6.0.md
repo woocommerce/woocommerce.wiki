@@ -194,6 +194,22 @@ add_filter( 'http_request_args', function( $args ) {
 1. Continue creating the order.
 1. Verify that the address was saved correctly in the order.
 
+### [Send set password link instead of the actual password to new users #31257](https://github.com/woocommerce/woocommerce/pull/31257)
+
+1. Go to Woo > Settings > Accounts & Privacy and enable `Allow customers to create an account during checkout`
+and `Allow customers to create an account on the "My account" page` while letting WC generate username and password.
+1. Add a product and enable one payment gw.
+1. Go through the checkout and enable the checkbox to create a new user account.
+1. Verify the email receives a link to set a new password instead of the password itself. 
+1. Check that you can set the password and log in with it.
+1. Try to register/create the user account from My Account page. 
+1. Repeat steps 5 & 6
+1. Go to Woo > Settings > Accounts & Privacy and disable creating of the new password automatically.
+1. Create a new user account through checkout. 
+1. Check that the email doesn't contain the link to set a new password.
+1. Create a new user account through My Account page.
+1. Check that the email doesn't contain the link to set a new password. 
+
 ## WooCommerce Marketplace Updates
 
 ### [Support dynamic `price_suffix` in in-app marketplace #31026](https://github.com/woocommerce/woocommerce/pull/31026)
