@@ -87,6 +87,8 @@ Fatal error: Allowed memory size of 134217728 bytes exhausted (tried to allocate
 
 _If this happens, increase the `memory_limit` setting in your php.ini configuration file and re-run `npm run build`._
 
+_Alternatively, you might encounter 'Maximum function nesting level reached' error from xDebug. In that case, disable xDebug in your PHP installation temporarily._
+
 To automatically rebuild the assets whenever a JS or SCSS file is modified run:
 
 ```
