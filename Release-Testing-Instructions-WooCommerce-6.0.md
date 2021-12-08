@@ -66,6 +66,12 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 3. Install the WC Avalara plugin
 4. Check that the task is now marked complete
 
+### [Fix: Fix shipping task not offering step 3. #7985](https://github.com/woocommerce/woocommerce-admin/pull/7985)
+1. Complete the onboarding wizard without installing the recommended plugins.
+2. Navigate to WooCommerce -> Home and click Set up Shipping
+3. Click Proceed button on step 2
+4. You should be offered to finish step 3.
+
 --- 
 ## WooCommerce Blocks Updates:
 
