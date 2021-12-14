@@ -72,6 +72,32 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 3. Click Proceed button on step 2
 4. You should be offered to finish step 3.
 
+### [Fix: Fix shipping task completion status #8031](https://github.com/woocommerce/woocommerce/pull/31431)
+
+**Task completion**
+
+1. Delete any shipping rates & shipping zones so the shipping task is not marked complete.
+2. Delete WooCommerce Shipping & Tax plugin if active so that the plugins step appears.
+2. Navigate to the shipping task.
+3. On the plugin installation step, click "No thanks"
+4. Note that you are redirected to the homescreen and the task is marked complete.
+
+**Connection step**
+
+1. Delete any shipping rates & shipping zones so the shipping task is not marked complete.
+2. Delete WooCommerce Shipping & Tax plugin if active so that the plugins step appears.
+2. Navigate to the shipping task.
+3. Continue installing the plugin.
+4. Note that you land on the Connect step
+
+**Task abandonment**
+
+1. Delete any shipping rates & shipping zones so the shipping task is not marked complete.
+2. Navigate to the shipping task.
+3. Complete the rates step.
+4. Use the back button next to the page title to navigate back to the homescreen.
+5. Note that the task is marked complete since rates are complete.
+
 --- 
 ## WooCommerce Blocks Updates:
 
