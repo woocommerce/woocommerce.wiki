@@ -78,6 +78,7 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 
 1. Delete any shipping rates & shipping zones so the shipping task is not marked complete.
 2. Delete WooCommerce Shipping & Tax plugin if active so that the plugins step appears.
+2. During onboarding, do not connect your store through Jetpack.
 2. Navigate to the shipping task.
 3. On the plugin installation step, click "No thanks"
 4. Note that you are redirected to the homescreen and the task is marked complete.
@@ -86,6 +87,7 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 
 1. Delete any shipping rates & shipping zones so the shipping task is not marked complete.
 2. Delete WooCommerce Shipping & Tax plugin if active so that the plugins step appears.
+2. During onboarding, do not connect your store through Jetpack.
 2. Navigate to the shipping task.
 3. Continue installing the plugin.
 4. Note that you land on the Connect step
