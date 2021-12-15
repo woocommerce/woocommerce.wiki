@@ -100,7 +100,7 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 
 ### [Fix: Correctly match payment gateways by id #7994](https://github.com/woocommerce/woocommerce-admin/pull/7994)
 1. Use fresh site, and ensure you select a country that is WCPay supported (USA)
-2. Go through Onboarding wizard and select "WooCommerce Payments" in the free features (deselect everything else)
+2. Go through Onboarding wizard don't install any plugins in Business Details step
 3. Click the "Setup payments" task (NOT the WCPay specific task)
 4. Click "Get Started" button on the WCPay card.
 5. Notice how the `Set up` button is now present on step 2
