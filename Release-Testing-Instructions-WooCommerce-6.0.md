@@ -106,6 +106,8 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 5. Notice how the `Set up` button is now present on step 2
 6. Try the same thing for the Paypal or Stripe gateways, step 2 should not be blank.
 
+<img width="720" alt="Screen Shot 2021-12-02 at 11 08 17 AM" src="https://user-images.githubusercontent.com/2240960/144448364-dfbca891-e1c8-4454-95c0-a58ea29a63be.png">
+
 --- 
 ## WooCommerce Blocks Updates:
 
