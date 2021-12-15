@@ -105,7 +105,7 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 2. Go through Onboarding wizard don't install any plugins in Business Details step
 3. Click the "Setup payments" task (NOT the WCPay specific task)
 4. Click "Get Started" button on the WCPay card.
-5. Notice how the `Connect` button is now present on step 2
+5. Notice how the `Connect` button is now present on step 2. Without this fix, the "Configure your WooCommerce Payments account" step would be empty.
 6. Try the same thing for the Paypal or Stripe gateways, step 2 should not be blank and should show the `Set up` button.
 
 <img width="720" alt="Screen Shot 2021-12-02 at 11 08 17 AM" src="https://user-images.githubusercontent.com/2240960/144448364-dfbca891-e1c8-4454-95c0-a58ea29a63be.png">
