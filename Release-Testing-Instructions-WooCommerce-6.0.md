@@ -98,6 +98,14 @@ Note that this release contains an ExPlat Experiment on the Task List. You may r
 4. Use the back button next to the page title to navigate back to the homescreen.
 5. Note that the task is marked complete since rates are complete.
 
+### [Fix: Correctly match payment gateways by id #7994](https://github.com/woocommerce/woocommerce-admin/pull/7994)
+1. Use fresh site, and ensure you select a country that is WCPay supported (USA)
+2. Go through Onboarding wizard and select "WooCommerce Payments" in the free features (deselect everything else)
+3. Click the "Setup payments" task (NOT the WCPay specific task)
+4. Click "Get Started" button on the WCPay card.
+5. Notice how the `Set up` button is now present on step 2
+6. Try the same thing for the Paypal or Stripe gateways, step 2 should not be blank.
+
 --- 
 ## WooCommerce Blocks Updates:
 
