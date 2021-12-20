@@ -83,3 +83,8 @@ Make sure the `debug` level is selected to be able to see the messages:
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/650.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
 ## WooCommerce Core Updates:
+
+###  Make the setting's name for default customer location more accurately reflect the effect of it. [#31383](https://github.com/woocommerce/woocommerce/pull/31383/files)
+
+1. Go to WooCommerce > Settings and check the new string is present in the `Default customer location` section in the General settings section. Previously it was `Shop base address` in the dropdown, now it should be `Shop country/region`.
+2. Check that there is no change in the Tax section under `Calculate tax based on` dropdown (it should still say `Shop base address`.
