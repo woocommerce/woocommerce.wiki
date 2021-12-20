@@ -88,3 +88,12 @@ Make sure the `debug` level is selected to be able to see the messages:
 
 1. Go to WooCommerce > Settings and check the new string is present in the `Default customer location` section in the General settings section. Previously it was `Shop base address` in the dropdown, now it should be `Shop country/region`.
 2. Check that there is no change in the Tax section under `Calculate tax based on` dropdown (it should still say `Shop base address`.
+
+###  Fix errant stock adjustment when saving partially refunded orders. [#31172](https://github.com/woocommerce/woocommerce/pull/31172) 
+
+1. Create an order for 2 products with set stock levels (products with manage stock enabled and an inventory quantity)
+2. Refund one of the products on the order and select the "restock refunded items" option.
+3. Notice the note is added confirming the stock has been restored.
+4. Update the order (click "update").
+5. Verify there is not a new note indicating the stock level has been reduced again.
+6. Verify the product inventory levels have not changed (beyond the restocking) by checking the product edit screen.
