@@ -83,6 +83,10 @@ Make sure the `debug` level is selected to be able to see the messages:
 ### Blocks 6.5.0
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/650.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
+### Blocks 6.6.0
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/9550f2a4b54bb2467956729ad55f436f8b552f6d/docs/testing/releases/651.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
 ## WooCommerce Core Updates:
 
 ###  Make the setting's name for default customer location more accurately reflect the effect of it. [#31383](https://github.com/woocommerce/woocommerce/pull/31383/files)
