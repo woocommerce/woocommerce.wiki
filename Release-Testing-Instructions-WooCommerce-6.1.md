@@ -89,12 +89,12 @@ Make sure the `debug` level is selected to be able to see the messages:
 
 ## WooCommerce Core Updates:
 
-###  Make the setting's name for default customer location more accurately reflect the effect of it. [#31383](https://github.com/woocommerce/woocommerce/pull/31383/files)
+### Make the setting's name for default customer location more accurately reflect the effect of it. [#31383](https://github.com/woocommerce/woocommerce/pull/31383/files)
 
 1. Go to WooCommerce > Settings and check the new string is present in the `Default customer location` section in the General settings section. Previously it was `Shop base address` in the dropdown, now it should be `Shop country/region`.
 2. Check that there is no change in the Tax section under `Calculate tax based on` dropdown (it should still say `Shop base address`.
 
-###  Fix errant stock adjustment when saving partially refunded orders. [#31172](https://github.com/woocommerce/woocommerce/pull/31172) 
+### Fix errant stock adjustment when saving partially refunded orders. [#31172](https://github.com/woocommerce/woocommerce/pull/31172) 
 
 1. Create an order for 2 products with set stock levels (products with manage stock enabled and an inventory quantity)
 2. Refund one of the products on the order and select the "restock refunded items" option.
@@ -103,9 +103,20 @@ Make sure the `debug` level is selected to be able to see the messages:
 5. Verify there is not a new note indicating the stock level has been reduced again.
 6. Verify the product inventory levels have not changed (beyond the restocking) by checking the product edit screen.
 
+### Add support for Gutenberg 12.1.0 block template naming convention [#31522](https://github.com/woocommerce/woocommerce/pull/31522)
+
+Starting on WordPress 5.8:
+
+1. Install Gutenberg plugin and a block theme which is using the old template directory names such as TT1 Blocks.
+2. Check that the WC block templates render/are available in the Site Editor (under Appearance), and on the frontend.
+3. Activate a block theme which is using the new template directory names such as the latest version of [Tove](https://wordpress.org/themes/tove/))
+4. Check that the WC block templates still render/are available in the Site Editor (under Appearance), and on the frontend.
+
+Update to WordPress 5.9 and replicate the steps above with the Gutenberg plugin deactivated. 
+
 ## WooCommerce API Updates:
 
-###  Fix taxes endpoint returning incorrect X-WP-Total and X-WP-TotalPages headers [#30890](https://github.com/woocommerce/woocommerce/pull/30890)
+### Fix taxes endpoint returning incorrect X-WP-Total and X-WP-TotalPages headers [#30890](https://github.com/woocommerce/woocommerce/pull/30890)
 
 1. On a previous version of WooCommerce, such as 6.0, create more than 10 tax rates
 2. Make an API call to list the existing tax rates: `GET {base_url}/wp-json/wc/v3/taxes`
@@ -113,7 +124,7 @@ Make sure the `debug` level is selected to be able to see the messages:
 4. Update to WooCommerce 6.1 and make the same API request
 5. Note that the headers `x-wp-total` now returns the number of tax rates you created and `x-wp-totalpages` always returns the number of pages based on the number of tax rates (10 per page)
 
-###  Consistently Store Coupon Data in Order Item Meta [#31338](https://github.com/woocommerce/woocommerce/pull/31338)
+### Consistently Store Coupon Data in Order Item Meta [#31338](https://github.com/woocommerce/woocommerce/pull/31338)
 
 1. Ensure you have a coupon you can apply to a new order
 2. Ensure you have a product you can add to the order
