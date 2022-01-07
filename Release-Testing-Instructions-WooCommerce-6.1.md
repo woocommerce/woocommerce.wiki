@@ -84,6 +84,13 @@ Make sure the `debug` level is selected to be able to see the messages:
 
 6. Verify that the event `wcadmin_storeprofiler_store_business_details_continue_variant` is recorded with the property `number_employees` after pressing `Continue`.
 
+### The activity panel is not visible after hiding the setup task list [#8109](https://github.com/woocommerce/woocommerce-admin/issues/8109)
+
+1. Add a product.
+2. Create an order with the status: `processing`.
+3. Hide the setup task list.
+4. The activity panel should still be visible.
+
 ## WooCommerce Blocks Updates:
 
 ### Blocks 6.4.0
