@@ -137,7 +137,7 @@ $products = wc_get_products( $args );
 
 **limit**
 
-Accepts an integer: Maximum number of results to retrieve or `-1` for unlimited. By default, this will be the value of the global `posts_per_page` option.
+Accepts an integer: Maximum number of results to retrieve or `-1` for unlimited. If not specified, this will default to the value of the global `posts_per_page` option.
 
 ```
 // Get latest 3 products.
