@@ -7,12 +7,21 @@ WooCommerce 6.1 includes:
 
 ## WooCommerce Admin Updates:
 
-**Smoke testing**
+**Smoke testing task list**
 
 1. Make sure the task lists and all tasks are returned as expected
 2. Go to Products->Help (tab)->Setup Wizard
 3. Attempt to Disable/Enable the task lists and make sure these actions work as expected
 4. Smoke test the task list, viewing, snoozing, dismissing, and undoing those actions
+
+**Smoke testing Payment Methods**
+
+1. Set up a store where WC Pay is not supported (ex: Brazil).
+2. Go to WooCommerce > Settings > Payments the payment method table should be displayed correctly without any blank rows
+3. Set your store address to a supported WC Pay country (Canada or USA)
+4. Go to the payment settings page and see if the promotion shows up now
+5. Add this filter to your theme or a test plugin add_filter( 'woocommerce_allow_marketplace_suggestions', '__return_false' );
+6. Go to WooCommerce > Settings > Payments and notice how the WooCommerce Payment promotion is not displayed.
 
 ### Inbox - Read notes
 
