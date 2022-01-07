@@ -20,7 +20,7 @@ WooCommerce 6.1 includes:
 2. Go to WooCommerce > Settings > Payments the payment method table should be displayed correctly without any blank rows
 3. Set your store address to a supported WC Pay country (Canada or USA)
 4. Go to the payment settings page and see if the promotion shows up now
-5. Add this filter to your theme or a test plugin add_filter( 'woocommerce_allow_marketplace_suggestions', '__return_false' );
+5. Add this filter to your theme or a test plugin, or using the [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin: `add_filter( 'woocommerce_allow_marketplace_suggestions', '__return_false' );`
 6. Go to WooCommerce > Settings > Payments and notice how the WooCommerce Payment promotion is not displayed.
 
 ### Inbox - Read notes
