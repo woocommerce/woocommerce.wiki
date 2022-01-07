@@ -9,6 +9,7 @@
 - [String localisation guidelines](String-localisation-guidelines)
 - [Translating WooCommerce](Translating-WooCommerce)
 - [Deprecation in core](Deprecation-in-core)
+- [Adding Actions and Filters](Adding-Actions-and-Filters)
 
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
