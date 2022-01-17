@@ -9,6 +9,9 @@ WooCommerce 6.2 includes:
 
 ## WooCommerce Blocks Updates:
 
+### Blocks 6.7.0
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/670.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
 ## WooCommerce Core Updates:
 
 ## WooCommerce API Updates:
