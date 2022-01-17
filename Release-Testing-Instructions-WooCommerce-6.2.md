@@ -144,13 +144,12 @@ On a new site, with English language settings:
 1. Add a review to this product.
 1. As a customer, navigate to this product's page.
 1. Verify that font sizes in single product tabs area and review form styling are correct. The expected styles can be found [here](https://github.com/woocommerce/woocommerce/pull/31632/files).
-   
-   #### Tabs Area:
+   **Tabs Area:**
    | Before | After |
    |--------|-------|
    | ![Screen Shot 2022-01-12 at 4 24 06 PM](https://user-images.githubusercontent.com/63922/149238955-1444e0a5-e3de-4bca-9c8c-1029c550212b.png) | ![Screen Shot 2022-01-12 at 4 20 09 PM](https://user-images.githubusercontent.com/63922/149238997-81d30e37-889d-4f66-85f6-631026e28e77.png) |
 
-   #### Review form:
+   **Review form:**
    | Before | After |
    |--------|-------|
    | ![Screen Shot 2022-01-12 at 4 24 17 PM](https://user-images.githubusercontent.com/63922/149239077-34484629-f022-46e4-8e27-eac8cee28ea5.png) | ![Screen Shot 2022-01-12 at 4 19 55 PM](https://user-images.githubusercontent.com/63922/149239050-7eccc47d-779d-434c-98bd-2b41a88931ff.png) |
