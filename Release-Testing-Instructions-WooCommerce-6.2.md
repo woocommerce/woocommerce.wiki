@@ -121,7 +121,7 @@ On a new site, with English language settings:
 1. Shorten the width of your browser's viewport. 
 1. Verify that the order details table width is not too short
 
-### Modify background color for <mark> elements [#31631 ](https://github.com/woocommerce/woocommerce/pull/31631)
+### Modify background color for <mark> elements [#31631](https://github.com/woocommerce/woocommerce/pull/31631)
 1. Switch to WP 5.9 beta.
 1. Switch to 2022 theme.
 1. As a customer, create a new order.
@@ -138,12 +138,13 @@ On a new site, with English language settings:
 1. Click "Track".
 1. Verify that text highlights have the same salmon color.
 
-### 2002 Theme: Fix font sizes in single product tabs area, review form styling. [#31632 ](https://github.com/woocommerce/woocommerce/pull/31632) - me to add testing instructions
+### 2002 Theme: Fix font sizes in single product tabs area, review form styling. [#31632](https://github.com/woocommerce/woocommerce/pull/31632)
 1. Create a simple physical product that has weight and dimensions.
 1. Also make sure that reviews are enabled in this product.
 1. Add a review to this product.
 1. As a customer, navigate to this product's page.
 1. Verify that font sizes in single product tabs area and review form styling are correct. The expected styles can be found [here](https://github.com/woocommerce/woocommerce/pull/31632/files).
+   
    #### Tabs Area:
    | Before | After |
    |--------|-------|
