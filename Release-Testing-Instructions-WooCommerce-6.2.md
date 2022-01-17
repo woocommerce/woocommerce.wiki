@@ -153,6 +153,7 @@ On a new site, with English language settings:
    | Before | After |
    |--------|-------|
    | ![Screen Shot 2022-01-12 at 4 24 17 PM](https://user-images.githubusercontent.com/63922/149239077-34484629-f022-46e4-8e27-eac8cee28ea5.png) | ![Screen Shot 2022-01-12 at 4 19 55 PM](https://user-images.githubusercontent.com/63922/149239050-7eccc47d-779d-434c-98bd-2b41a88931ff.png) |
+
    :point_up: <strong>After</strong> vertical alignment of right column fixed, (applies) prices in bold, "sold by" alignment and text decoration fixed to match cart **(Note: the vertical lines on the left of the after was a cropping mistake)**
 
 ## WooCommerce API Updates:
