@@ -121,6 +121,23 @@ On a new site, with English language settings:
 1. Shorten the width of your browser's viewport. 
 1. Verify that the order details table width is not too short
 
+### Modify background color for <mark> elements [#31631 ](https://github.com/woocommerce/woocommerce/pull/31631)
+1. Switch to WP 5.9 beta.
+1. Switch to 2022 theme.
+1. As a customer, create a new order.
+1. Navigate to My Account > Orders > open the order.
+1. Verify that text highlights have a salmon color taken from the TT2 Styles sheet.
+   <img width="636" alt="salmon-highlighting-for-marks" src="https://user-images.githubusercontent.com/3594411/149235413-84ac5e3f-5cf9-4c45-99a9-70bfb3689c52.png">
+1. Take note of the Order ID.
+1. Login to WP Admin.
+1. Navigate to Pages > Add New.
+1. Add a "Shortcode" block in the page.
+1. Enter the shortcode `[woocommerce_order_tracking]` and publish the page.
+1. View that page.
+1. Enter the order ID and the email address in the order.
+1. Click "Track".
+1. Verify that text highlights have the same salmon color.
+
 ## WooCommerce API Updates:
 
 ### Add status field in the Coupons API
