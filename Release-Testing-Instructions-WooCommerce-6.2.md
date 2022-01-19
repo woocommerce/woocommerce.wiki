@@ -91,12 +91,18 @@ On a new site, with English language settings:
 1. Log out and view login form.
 1. Verify that the styling of these pages are consistent with the expected designs for the TT2 Theme.
 
-### Checkout tweaks for 2022 compatibility [#31619](https://github.com/woocommerce/woocommerce/pull/31619)
+### Checkout tweaks for 2022 compatibility [#31619](https://github.com/woocommerce/woocommerce/pull/31619) and Some 2022 Checkout Form Tweaks [#31630](https://github.com/woocommerce/woocommerce/pull/31630) 
 1. Switch to WP 5.9 beta.
 1. Switch to 2022 theme.
 1. Go to the checkout page after adding a few products in the cart.
 2. Make sure shipping and payment-related information is displayed properly.
 3. Submit an empty form and make sure error messages are displayed properly.
+
+   | Before | After |
+   |--------|-------|
+   | ![Screen Shot 2022-01-12 at 3 00 44 PM](https://user-images.githubusercontent.com/63922/149230106-ad6dc74d-630c-4975-8440-4207f190977c.png) | ![Screen Shot 2022-01-12 at 2 56 52 PM](https://user-images.githubusercontent.com/63922/149230012-527a9a73-90d3-4519-87e0-fa4e578b6822.png) |
+
+   :point_up: <strong>After</strong> vertical alignment of right column fixed, (applies) prices in bold, "sold by" alignment and text decoration fixed to match cart **(Note: the vertical lines on the left of the after was a cropping mistake)**
 
 ### Basis of overlay used when processing Twenty Twenty-Two checkout. [#31633](https://github.com/woocommerce/woocommerce/pull/31633)
 1. Switch to WP 5.9 beta.
