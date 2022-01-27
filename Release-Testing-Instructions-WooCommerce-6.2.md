@@ -80,21 +80,15 @@ On a new site, with English language settings:
 1. Verify that tapping close does not trigger the menu toggle
 
 ###  2022 theme stylings for product and shop pages. [#31536](https://github.com/woocommerce/woocommerce/pull/31536)
-1. Switch to WP 5.9 beta.
-2. Switch to 2022 theme.
-3. View shop and individual product page.
+1. View shop and individual product page.
 4. Verify that the styling of these pages are consistent with the expected designs for the TT2 Theme.
 
 ### Style My Account Pages for 2022 Theme [#31575](https://github.com/woocommerce/woocommerce/pull/31575)
-1. Switch to WP 5.9 beta.
-1. Switch to 2022 theme.
 1. View all my account pages (with and without placing orders and having downloads)
 1. Log out and view login form.
 1. Verify that the styling of these pages are consistent with the expected designs for the TT2 Theme.
 
 ### Checkout tweaks for 2022 compatibility [#31619](https://github.com/woocommerce/woocommerce/pull/31619) and Some 2022 Checkout Form Tweaks [#31630](https://github.com/woocommerce/woocommerce/pull/31630) 
-1. Switch to WP 5.9 beta.
-1. Switch to 2022 theme.
 1. Go to the checkout page after adding a few products in the cart.
 2. Make sure shipping and payment-related information is displayed properly.
 3. Submit an empty form and make sure error messages are displayed properly.
@@ -106,8 +100,6 @@ On a new site, with English language settings:
    :point_up: <strong>After</strong> vertical alignment of right column fixed, (applies) prices in bold, "sold by" alignment and text decoration fixed to match cart **(Note: the vertical lines on the left of the after was a cropping mistake)**
 
 ### Basis of overlay used when processing Twenty Twenty-Two checkout. [#31633](https://github.com/woocommerce/woocommerce/pull/31633)
-1. Switch to WP 5.9 beta.
-1. Switch to 2022 theme.
 1. Add products to the cart and proceed to the Checkout page.
 1. In the Checkout page, enter valid details to the Checkout form.
 1. Pay for the order.
@@ -115,8 +107,6 @@ On a new site, with English language settings:
 1. Verify that the blocked UI overlay appears in other places as well.
 
 ### Fix order details table width on narrow viewports. [#31634](https://github.com/woocommerce/woocommerce/pull/31634)
-1. Switch to WP 5.9 beta.
-1. Switch to 2022 theme.
 1. As a customer, add products to your cart and proceed to the Checkout page.
 1. Fill the Checkout form and submit. You should be taken to the Order Details page.
 1. Shorten the width of your browser's viewport. 
@@ -129,8 +119,6 @@ On a new site, with English language settings:
 1. Verify that the order details table width is not too short
 
 ### Modify background color for <mark> elements [#31631](https://github.com/woocommerce/woocommerce/pull/31631)
-1. Switch to WP 5.9 beta.
-1. Switch to 2022 theme.
 1. As a customer, create a new order.
 1. Navigate to My Account > Orders > open the order.
 1. Verify that text highlights have a salmon color taken from the TT2 Styles sheet.
@@ -146,8 +134,6 @@ On a new site, with English language settings:
 1. Verify that text highlights have the same salmon color.
 
 ### 2002 Theme: Fix font sizes in single product tabs area, review form styling. [#31632](https://github.com/woocommerce/woocommerce/pull/31632)
-1. Switch to WP 5.9 beta.
-1. Switch to 2022 theme.
 1. Create a simple physical product that has weight and dimensions.
 1. Also make sure that reviews are enabled in this product.
 1. Add a review to this product.
@@ -166,8 +152,6 @@ On a new site, with English language settings:
    :point_up: <strong>After</strong> vertical alignment of right column fixed, (applies) prices in bold, "sold by" alignment and text decoration fixed to match cart **(Note: the vertical lines on the left of the after was a cropping mistake)**
 
 ###  Center product cards (2022 Theme) [#31626](https://github.com/woocommerce/woocommerce/pull/31626)
-1. Switch to WP 5.9 beta.
-1. Switch to 2022 theme.
 1. Verify the product cards in various places in the store, like in the Products and Product Category pages. Their alignment is now centered, font family is now sans-serif for the product titles as shown in the screenshot below:
 
    <strong>After</strong> → centered, product title is sans-serif, color is primary accent color.
