@@ -61,6 +61,12 @@ On a new site, with English language settings:
 
 ## WooCommerce Blocks Updates:
 
+### Blocks 6.7.3
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/f7cff09f1d60bf129cdd2e2942127c7734f90e13/docs/testing/releases/673.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+### Blocks 6.7.2
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/d73b47b741a199e21279a656905154c4130b6926/docs/testing/releases/672.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
 ### Blocks 6.7.0
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/670.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
