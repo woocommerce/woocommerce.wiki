@@ -187,7 +187,7 @@ On a new site, with English language settings:
 | ![Screen Shot 2022-01-18 at 4 51 39 PM](https://user-images.githubusercontent.com/63922/150037615-689f75d6-f058-4d60-823e-69d8f23755c3.png) | ![Screen Shot 2022-01-18 at 4 39 15 PM](https://user-images.githubusercontent.com/63922/150037639-e696469f-19ac-4bd1-8ae9-ee42f1148fc6.png) |
 | ![Screen Shot 2022-01-18 at 4 51 19 PM](https://user-images.githubusercontent.com/63922/150037690-6b3c7d69-8996-4a1e-b6c0-09f20d2f9502.png) | ![Screen Shot 2022-01-18 at 4 49 34 PM](https://user-images.githubusercontent.com/63922/150037711-72b3cf4e-83e4-4208-8795-90fad6e7e6dd.png) | 
 
-###  2022 Theme: Fix Search Blocks [#31687] https://github.com/woocommerce/woocommerce/pull/31687)
+###  2022 Theme: Fix Search Blocks [#31687](https://github.com/woocommerce/woocommerce/pull/31687)
 
 1. Set up a WooCommerce test site using WP 5.9 and the Twenty Twenty-Two theme.
 2. Navigate to the Shop page.
