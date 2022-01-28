@@ -174,8 +174,12 @@ On a new site, with English language settings:
 ###  2022 Theme: Fix Search Blocks [#31687](https://github.com/woocommerce/woocommerce/pull/31687)
 
 1. Set up a WooCommerce test site using WP 5.9 and the Twenty Twenty-Two theme.
-2. Navigate to the Shop page.
-3. Verify how the Search box looks like.
+2. In either a new or existing page, add the WP "Search" block.
+3. Verify how the WP Search box looks like.
+4. In either a new or existing page, add the WP "Product Search" block.
+5. Verify how the WP "Product Search" box looks like.
+6. In the Shop page, click on one of the products.
+7. Verify that the "search" icon at the top right of the product image is as expected (see screenshot below).
 
 | **Before** | **After** |
 |-----|-----|
