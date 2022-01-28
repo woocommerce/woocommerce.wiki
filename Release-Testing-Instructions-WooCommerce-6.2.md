@@ -179,7 +179,7 @@ On a new site, with English language settings:
 4. In either a new or existing page, add the WP "Product Search" block.
 5. Verify how the WP "Product Search" box looks like.
 6. In the Shop page, click on one of the products.
-7. Verify that the "search" icon at the top right of the product image is as expected (see screenshot below).
+7. Verify that the "magnifier" icon at the top right of the product image is as expected (see screenshot below).
 
 | **Before** | **After** |
 |-----|-----|
