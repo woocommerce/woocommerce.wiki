@@ -103,9 +103,10 @@ This shows that the API will return an array of file objects, and each object ha
 
 ## Deprecation of older versions
 
-API Versions are kept around for 2 years after being replaced and removed in the next **major** version after the date passes.
+API Versions are kept around for 2 years after being replaced and they can be removed at any point after the timeline indicated below.
 
-- WC Rest API v1 will be removed after April 2019.
-- The Legacy REST API v3 will be removed after June 2018.
-- The Legacy REST API v2 will be removed after August 2017.
-- The Legacy REST API v1 will be removed after September 2016.
+- WC Rest API v2 is deprecated and can be removed at any point after October 2020.
+- WC Rest API v1 is deprecated and can be removed at any point after April 2019.
+- The Legacy REST API v3 is deprecated and can be removed at any point after June 2018.
+- The Legacy REST API v2 is deprecated and can be removed at any point after August 2017.
+- The Legacy REST API v1 is deprecated and can be removed at any point after September 2016.
