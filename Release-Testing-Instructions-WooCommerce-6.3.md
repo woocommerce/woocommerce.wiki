@@ -285,7 +285,7 @@ Install the [Stripe Payment Method Extension](https://github.com/woocommerce/woo
 
 1. Start with a site running WooCommerce 6.2.0 or older.
 2. Upgrade the site to 6.3.0
-3. Confirm you get a database upgrade notice and run the upgrade.
+3. Go to your WooCommerce admin area, you'll see a "Database update required" banner, click the "Update database" button. Wait until the database update finishes.
 4. Go to _WooCommerce - Settings - Products - Advanced_. Confirm the "Use the product attributes lookup table for filtering" option is ticked
 ![](https://user-images.githubusercontent.com/937723/124109557-90c13580-da67-11eb-8d17-50fd348455eb.png)
 5. Setup some additional products, use this csv file https://raw.githubusercontent.com/woocommerce/woocommerce/dbac025535e29f5f67bdd96ba256ca4531662b4e/DATA_FOR_POC/FilterByAttributeUsingLookup_Products.csv
