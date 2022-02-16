@@ -180,14 +180,6 @@ You should test `Single Product Page`.
 
 
 
-### Store API and Cart block now support defining a quantity stepper and a minimum quantity. ([5406](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5406))
-
-1. Smoke test adding items to cart and changing quantity, either via the + and - buttons, or directly via the input.
-2. Edit a product and make it "sold individually"
-3. Confirm that no quantity box shows on the cart page for this product
-4. Edit a product and set stock to 6, no backorders.
-5. Confirm that you can only have 6 maximum for this product.
-
 ### Added controls to product grid blocks for filtering by stock levels. ([4943](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/4943))
 
 1. Create a new post.
@@ -209,19 +201,7 @@ You should test `Single Product Page`.
 9. Go to Appearance > Customize > WooCommerce > Product Images and set a custom aspect ratio (for example, 16:9).
 10. Visit the all products page again. All product images should be rendered with this new aspect ratio.
 
-### Fixed a styling issue in the Checkout block when an order has multiple shipping packages. ([5529](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5529))
 
-1. Install `Woo Subscriptions`.
-2. Add Simple subscription product with a subscription price and a signup fee.
-3. Go to the front-end and add the subscription price to the cart.
-4. Go to the `Checkout` block and look at the shipping options, notice that there is a gap between the two shipping options.
-
-### Fixed a visual bug (#5152) with the points and rewards plugin. ([5430](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5430))
-
-1. Install `WooCommerce Points and Rewards`, go to WooCommerce > Points and Rewards and add points to your user.
-2. Go to WooCommerce > Points and Rewards > Settings and enable "Allow partial redemption"
-3. Go to Cart and see the input to redeem points is showing
-4. The text input should be inline with the "Apply Discount" button
 
 ### Filter Products By Price block: Don't allow to insert negative values on inputs. ([5123](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5123))
 
@@ -234,15 +214,6 @@ Check that:
 -   the user can't insert in both inputs a negative number.
 -   the user can't insert on input left a number that is greater than input on the right.
 -   if the user inserts on the input on the right a number that is lower than input on the left, the component sets to 0 the minimum price.
-
-### Remove Stripe Payment Method Integration (which is now part of the Stripe Payment Method extension itself). ([5449](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5449))
-
-Install the [Stripe Payment Method Extension](https://github.com/woocommerce/woocommerce-gateway-stripe/), activate it, enable it and test it works by:
-
-1. Adding items to your cart.
-2. Go to checkout.
-3. Select Stripe Credit Card extension and make a payment. Do so while logged in and save the card to your account.
-4. Repeat checkout with a saved card.
 
 ### FSE: Revert "Allow LegacyTemplate block to be reinserted, only on WooCommerce block templates.". ([5643](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5643))
 
