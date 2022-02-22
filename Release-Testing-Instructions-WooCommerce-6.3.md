@@ -192,6 +192,13 @@ Check that:
 --- 
 ## WooCommerce Core Updates:
 
+### Create and fill the product attributes lookup table during a clean install of WooCommerce [31911](https://github.com/woocommerce/woocommerce/pull/31911)
+
+1. Perform a clean new install of WooCommerce 6.3 on a new WordPress instance.
+2. Verify that the tools page shows a "**Regenerate the product attributes lookup table**" entry.
+3. Verify that Settings - Products has an "Advanced" section that allows controlling the feature.
+4. Verify that the "Use the product attributes lookup table for catalog filtering" option in the above settings section is checked.
+
 ### Create and activate product attributes lookup table in data migration [31256](https://github.com/woocommerce/woocommerce/pull/31256)
 
 1. Start with a site running WooCommerce 6.2.0 or older.
