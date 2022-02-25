@@ -6,6 +6,16 @@
 --- 
 ## WooCommerce Admin Updates:
 
+### Make $customer_id public again [#8371](https://github.com/woocommerce/woocommerce-admin/pull/8371)
+
+1. Download and install [WooCommerce Square plugin](https://wordpress.org/plugins/woocommerce-square/)
+1. Go to Plugins > WooCommerce Square > Configure
+1. Enable sandbox mode and setup sandbox account with Square
+1. Go to WooCommerce > Settings > Payments and enable Square payments
+1. Create a test product
+1. Attempt to purchase the product via customer facing UI using WooCommerce Square payments. You can use the test credit cards here
+1. Make sure purchase is successful
+
 ### WooCommerce Payments task in new task list experiment [#8321](https://github.com/woocommerce/woocommerce-admin/pull/8321)
 
 1. On a new WooCommerce site finish the onboarding flow and make sure to select WooCommerce Payments under the free features in the **Business Details** step.
