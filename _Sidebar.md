@@ -13,6 +13,7 @@
 
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
+  - [6.4](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.4)
   - [6.3](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.3)
   - [6.2](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.2)
   - [6.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.1)
