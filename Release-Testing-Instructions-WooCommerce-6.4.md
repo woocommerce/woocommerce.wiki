@@ -146,15 +146,8 @@ Single Product | _no change_
 4. Clicking the Reset button should remove the custom media.
 5. The original product image should show again.
 
-
-### Featured Product block: Add the ability to reset to a previously set custom background image ([5886](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/5886))
-
-1. Add a Featured Product block to a page, post, or template. Select a product that has a product image.
-2. In the block toolbar, click Replace and add custom background media.
-3. The button to Reset the image should become available in the block toolbar.
-4. Clicking the Reset button should remove the custom media.
-5. The original product image should show again.
-
+### Blocks 7.2.0
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/720.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
 ---
 ## WooCommerce Core Updates
