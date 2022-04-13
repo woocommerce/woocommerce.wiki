@@ -288,5 +288,5 @@ While developing, we recommend adding support to your editor for the following (
 ## Additional resources
 
 1. [Running unit tests](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/tests/README.md)
-2. [Running e2e tests](End-to-end-Testing)
+2. [Running e2e tests](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/tests/e2e/README.md)
 3. [Extra VVV configurations](Extra-VVV-Configurations)
