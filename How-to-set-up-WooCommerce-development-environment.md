@@ -9,7 +9,7 @@ This page will guide you through the process of setting up WooCommerce developme
 - [Configure a local WordPress instance with WP-ENV](#configure-a-local-wordpress-instance-with-wp-env)
 - [Clone WooCommerce repository](#clone-woocommerce-repository)
 - [Install dependencies and generate assets](#install-dependencies-and-generate-assets)
-- [Admin Interface Development](#admin-interface-development)
+- [WooCommerce Admin Development](#wooCommerce-admin-development)
 - [Debugging](#debugging)
 - [IDE integrations](#ide-integrations)
 - [Additional resources](#additional-resources)
@@ -215,7 +215,7 @@ To trigger a one-time rebuild, run
 pnpm nx build woocommerce-legacy-assets
 ```
 
-## Admin Interface Development
+## WooCommerce Admin Development
 
 WooCommerce Admin is a dependency of WooCommerce, so when you build woocommerce via nx, it will automatically build the WooCommerce Admin.
 
