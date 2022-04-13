@@ -10,6 +10,7 @@
 - [Translating WooCommerce](Translating-WooCommerce)
 - [Deprecation in core](Deprecation-in-core)
 - [Adding Actions and Filters](Adding-Actions-and-Filters)
+- [Common Issues](https://github.com/woocommerce/woocommerce/wiki/Common-Issues)
 
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
