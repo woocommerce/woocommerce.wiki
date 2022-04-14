@@ -42,7 +42,7 @@ Testing instructions for WooCommerce 6.5
 
 ### Product Downloads > Approved Download Directories > New Installations
 
-When testing this, you may wish to refer to [the documentation here](https://woocommerce.com/document/approved-download-directories/).
+*When testing this, you may wish to refer to [the documentation here](https://woocommerce.com/document/approved-download-directories/).*
 
 - Start with a brand new WordPress installation. Install and activate WooCommerce.
 - Give a bit of time for any related scheduled actions to run (wait until there are no more pending `woocommerce_download_dir_sync` actions listed in **Tools ▸ Scheduled Actions**, or manually trigger a few times until no pending actions remain).
