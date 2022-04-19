@@ -215,3 +215,16 @@ We've been including WooCommerce Admin in WooCommerce since WooCommerce 4.0. We 
 6. Now the Pinterest extension should be visible under `Installed marketing extensions`.
 7. Verify that the button `Manage` is working correctly.
 8. Verify that a link to the [Pinterest documentation](https://woocommerce.com/products/pinterest-for-woocommerce/) is now visible in the Help panel.
+
+### Adding Products screens to those that will not show tasks reminder bar [#32526](https://github.com/woocommerce/woocommerce/pull/32526)
+1. Start with a fresh site.
+3. Complete the onboarding wizard (this will complete the first task).
+4. Navigate to Homescreen
+5. Click on "Add my products" task.
+6. Click on "start with template," and click and template option
+7. Ensure reminder bar isn't displayed
+8. Go back and click on "Add my products" task again.
+9. Click on "Add manually"
+10. Ensure no reminder bar is displayed.
+11. Navigate to WooCommerce -> Orders
+12. Ensure the reminder bar _does_ display
