@@ -229,7 +229,7 @@ We've been including WooCommerce Admin in WooCommerce since WooCommerce 4.0. We 
 11. Navigate to WooCommerce -> Orders
 12. Ensure the reminder bar _does_ display
 
-### WCPayments task is not visible after installing the plugin [#32506](https://github.com/woocommerce/woocommerce/pull/32506)
+### WCPayments task is not visible after installing the plugin [#32506](https://github.com/woocommerce/woocommerce/pull/32506) and Fix WooCommerce Payments task not showing up in some supported countries [#32496](https://github.com/woocommerce/woocommerce/pull/32496)
 1. Create a brand new store (e.g.: using JN).
-3. In the OBW, during the Business Details, install WCPayments.
+1. Start the Onboarding flow and make sure to set the country to Portugal
 4. After finishing the OBW the task `Get paid with WooCommerce Payments` should appear instead of the `Set up payments` task.
