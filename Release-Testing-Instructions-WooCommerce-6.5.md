@@ -205,3 +205,13 @@ We've been including WooCommerce Admin in WooCommerce since WooCommerce 4.0. We 
 2. For one of the variations, add, remove, or modify any text field (sale price, for example) without leaving the field.
 3. Confirm the "Save changes" button is enabled. Without the fix, the button remains disabled.
 4. Confirm that the "Save changes" button remains enabled when the textfield loses focus.
+
+### Add Pinterest extension to marketing task [#32527](https://github.com/woocommerce/woocommerce/pull/32527)
+1. Deactivate and delete the `Pinterest for WooCommerce` plugin if it's installed.
+2. Click on the marketing task.
+3. Verify that the extension `Pinterest for WooCommerce` is visible under `Recommended marketing extensions`.
+4. Click `Get started`.
+5. Go back to the marketing task.
+6. Now the Pinterest extension should be visible under `Installed marketing extensions`.
+7. Verify that the button `Manage` is working correctly.
+8. Verify that a link to the [Pinterest documentation](https://woocommerce.com/products/pinterest-for-woocommerce/) is now visible in the Help panel.
