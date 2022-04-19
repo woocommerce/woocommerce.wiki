@@ -154,14 +154,14 @@ We have merged WooCommerce Admin install logic to WooCommerce. There are no visu
 3. Go to `WooCommerce -> Status` and scroll down to the `Database` table.
 4. Make sure the following tables exist.
 
-wc_order_stats
-wc_order_product_lookup
-wc_order_tax_lookup
-wc_order_coupon_lookup
-wc_admin_notes
-wc_admin_note_actions
-wc_customer_lookup
-wc_category_lookup
+  - `wc_order_stats`
+  - `wc_order_product_lookup`
+  - `wc_order_tax_lookup`
+  - `wc_order_coupon_lookup`
+  - `wc_admin_notes`
+  - `wc_admin_note_actions`
+  - `wc_customer_lookup`
+  - `wc_category_lookup`
 
 **Deactivation & Activation**
 
@@ -188,3 +188,13 @@ We've been including WooCommerce Admin in WooCommerce since WooCommerce 4.0. We 
 - Upgrade from WooComemrce 5.6.0 to WooCommerce 6.5
 - Upgrade from WooComemrce 6.0.0 to WooCommerce 6.5
 - Upgrade from WooComemrce 6.3..0 to WooCommerce 6.5
+
+### Update payment method link to the internal extensions marketplace [#32620](https://github.com/woocommerce/woocommerce/pull/32620)
+
+1. Go to "Set up payments" task
+3. Click on "Other payment gateways"
+4. Click "See more" button" 
+5. Should open WooCommerce > Extensions page in a new tab
+6. Go to WooCommerce > Settings > Payments
+7. Click "Other payment methods" button
+8. Should open WooCommerce > Extensions page in a new tab
