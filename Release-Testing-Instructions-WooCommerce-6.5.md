@@ -1,4 +1,22 @@
-Testing instructions for WooCommerce 6.5
+WooCommerce 6.5 includes:
+
+- [WooCommerce Blocks Updates](#woocommerce-blocks-updates)
+- [WooCommerce Core Updates](#woocommerce-core-updates)
+
+---
+## WooCommerce Blocks Updates
+
+### Blocks 7.3.0
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/730.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+### Blocks 7.4.0
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/740.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+### Blocks 7.4.1
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/18c88b17fa83a886ac0cab47e3ace097826c69e5/docs/testing/releases/741.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
 ---
 ## WooCommerce Core Updates
