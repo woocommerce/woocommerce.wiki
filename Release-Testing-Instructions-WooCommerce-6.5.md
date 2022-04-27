@@ -186,13 +186,15 @@ We have merged WooCommerce Admin install logic to WooCommerce. There are no visu
 
 We've been including WooCommerce Admin in WooCommerce since WooCommerce 4.0. We should confirm no errors occur when upgrading from the following situation
 
-- Upgrade from WooComemrce 4.0 to WooCommerce 6.5
-- Upgrade from WooComemrce 4.4.0 to WooCommerce 6.5
-- Upgrade from WooComemrce 4.5.0 to WooCommerce 6.5
-- Upgrade from WooComemrce 5.0.0 to WooCommerce 6.5
-- Upgrade from WooComemrce 5.6.0 to WooCommerce 6.5
-- Upgrade from WooComemrce 6.0.0 to WooCommerce 6.5
-- Upgrade from WooComemrce 6.3..0 to WooCommerce 6.5
+- Upgrade from WooCommerce 4.0 to WooCommerce 6.5
+- Upgrade from WooCommerce 4.4.0 to WooCommerce 6.5
+- Upgrade from WooCommerce 4.5.0 to WooCommerce 6.5
+- Upgrade from WooCommerce 5.0.0 to WooCommerce 6.5
+- Upgrade from WooCommerce 5.6.0 to WooCommerce 6.5
+- Upgrade from WooCommerce 6.0.0 to WooCommerce 6.5
+- Upgrade from WooCommerce 6.3.0 to WooCommerce 6.5
+- Upgrade from WooComemrce 6.4.0 to WooCommerce 6.5
+- Upgrade from WooCommerce 6.4.0 to WooCommerce 6.5 while WooCommerce Admin 3.3.2 standalone plugin is installed
 
 ### Update payment method link to the internal extensions marketplace [#32620](https://github.com/woocommerce/woocommerce/pull/32620)
 
