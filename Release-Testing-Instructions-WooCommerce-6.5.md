@@ -18,6 +18,14 @@ WooCommerce 6.5 includes:
 
 - [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/18c88b17fa83a886ac0cab47e3ace097826c69e5/docs/testing/releases/741.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
+### Blocks 7.4.2
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/9f1d2341b4c50bee59bb9a6046ffb4f83edcd60c/docs/testing/releases/742.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+### Blocks 7.4.3
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/63abd07733ae4e4c12e05eb6d3828f9ab3ff4667/docs/testing/releases/743.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
 ---
 ## WooCommerce Core Updates
 
