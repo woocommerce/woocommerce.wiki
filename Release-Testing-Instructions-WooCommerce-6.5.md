@@ -156,6 +156,16 @@ WooCommerce 6.5 includes:
     - This work happens via scheduled actions: so there could be a considerable delay.
     - If necessary, run the relevant actions manually: to do this, visit **Tools ▸ Scheduled Actions** and look for an action named `woocommerce_download_dir_sync` then run it. Usually, once this completes, a new action of the same name will be generated, so you will need to repeat this step until no further `woocommerce_download_dir_sync` actions are created.
 
+### Protect against inappropriate use of saved download links [#32771](https://github.com/woocommerce/woocommerce/pull/32771)
+1. As an administrator, visit **WooCommerce ▸ Settings ▸ Products ▸ Approved Download Directories** and ensure the feature is enabled (you should see a `Stop Enforcing Rules` button if it is enabled ... if you do not, click on the `Start Enforcing Rules` button).
+2. Please also visit **WooCommerce ▸ Settings ▸ Products ▸ Product Downloads** and ensure the file download method is "Force Downloads" (this fix does not apply to sites operating in redirect mode).
+3. Create a downloadable product and add some downloadable files. In this case, for ease of testing, it probably makes most sense to use real files/URLs.
+4. As a customer, purchase the above product. As admin, set the order to "completed".
+5. As the customer, visit **My Account ▸ Downloads**. You should see the expected download links, which should function as expected. Capture the download link URLs.
+6. As admin, disable one or more approved download directory rules relating to those downloadable files.
+7. As customer, you should see that the expected range of downloadable files are no longer present in **My Account ▸ Downloads** (this was already the case, but let's confirm it continues to work as expected).
+8. Still acting as customer, try using the download links you captured earlier to by-pass this feature. They should not work (you should instead see an "Invalid download link. [Go to shop](https://example.com/shop/)" error).
+
 ### Merge WCA install logic to the core ([#32513](https://github.com/woocommerce/woocommerce/pull/32513))
 
 We have merged WooCommerce Admin install logic to WooCommerce. There are no visual changes involved, but it would be nice to run a few tests to make sure everything stays the same.
