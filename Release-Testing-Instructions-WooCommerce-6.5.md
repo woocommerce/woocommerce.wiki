@@ -309,7 +309,7 @@ We've been including WooCommerce Admin in WooCommerce since WooCommerce 4.0. We 
 4. Install and activate WooCommerce Admin
 5. Upgrade to WooCommerce 6.5.
 6. Observe no fatal error.
-1. Notice that the WooCommece Admin feature plugin was automatically disabled.
+1. Notice that the WooCommerce Admin feature plugin was automatically deactivated.
 
 #### Testing new activation
 1. Install and activate WooCommerce Admin
