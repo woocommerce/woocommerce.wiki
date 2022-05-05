@@ -307,8 +307,9 @@ We've been including WooCommerce Admin in WooCommerce since WooCommerce 4.0. We 
 #### Testing on existing activated plugin
 1. In a JN, install the latest stable WooCommerce
 4. Install and activate WooCommerce Admin
-5. Build the plugin in your local and upload it to the JN instance
-6. Observe no fatal error
+5. Upgrade to WooCommerce 6.5.
+6. Observe no fatal error.
+1. Notice that the WooCommece Admin feature plugin was automatically disabled.
 
 #### Testing new activation
 1. Install and activate WooCommerce Admin
