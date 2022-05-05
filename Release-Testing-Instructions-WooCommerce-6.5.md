@@ -32,7 +32,7 @@ WooCommerce 6.5 includes:
 ### Bump WooCommerce minimum required PHP version to 7.2 [#32112](https://github.com/woocommerce/woocommerce/pull/32112)
 1. Verify that you cannot do a fresh install of WooCommerce 6.5 on a site with PHP lower than 7.2.
 1. Verify that you cannot update WooCommerce to 6.5 if the site's PHP version is lower than 7.2.
-1. Verify that you can still downgrade WooCommerce from 6.5 to a lower version.
+1. Verify that you can do a fresh install, upgrade to, and downgrade from WooCommerce 6.5 on a site with PHP 7.2, 7.3, 7.4, 8.0, and 8.1.
 
 ### Sectioned Task List experiment ([#32302](https://github.com/woocommerce/woocommerce/pull/32302))
 
