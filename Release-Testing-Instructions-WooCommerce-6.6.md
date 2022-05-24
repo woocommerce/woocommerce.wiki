@@ -96,3 +96,34 @@ WooCommerce 6.6 includes:
 6. Install `WooCommerce Payments` via `Plugins > Add New`
 7. Go to `Woocommerce > Home`
 8. Observe that `Get paid with WooCommerce Payments` task is **NOT** displayed
+
+### Product Task experiment ([#32941](https://github.com/woocommerce/woocommerce/pull/32941), [#32960](https://github.com/woocommerce/woocommerce/pull/32960), [#32973](https://github.com/woocommerce/woocommerce/pull/32973), [#32801](https://github.com/woocommerce/woocommerce/pull/32801), [#32779](https://github.com/woocommerce/woocommerce/pull/32779))
+
+*Prerequisite*
+1. Start with a fresh install of WooCommerce
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.1)
+1. Skip OBW
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task', 'experimental-import-products-task' and 'experimental-fashion-sample-products' to treatment
+1. Make sure your site has woocommerce_allow_tracking option set to yes
+
+
+**Testing control**
+1. Navigate to WooCommerce > Home
+2. Go to "Add products" task
+3. Observe the old products task is displayed
+
+**Testing card layout**
+1. Install `WooCommerce Admin Test Helper`
+5. Go to `Tools > WCA Test Helper > Experiments`
+2. Enable treatment for `woocommerce_products_task_layout_card`
+1. Navigate to WooCommerce > Home
+2. Go to "Add products" task
+3. Observe new products task with card layout
+
+**Testing stacked layout**
+1. Install `WooCommerce Admin Test Helper`
+4. Go to `Tools > WCA Test Helper > Experiments`
+2. Enable treatment for `woocommerce_products_task_layout_stacked` and disable `woocommerce_products_task_layout_card` if required
+1. Navigate to WooCommerce > Home
+2. Go to "Add products" task
+3. Observe new products task with stacked layout
