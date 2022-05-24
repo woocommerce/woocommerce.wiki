@@ -65,3 +65,34 @@ WooCommerce 6.6 includes:
 1. Install and activate the WooCommerce Payments plugin directly using the WordPress plugin screen. Complete the setup for WooCommerce Payments ([Developer mode information here](https://github.com/Automattic/woocommerce-payments/wiki/Resources-for-testing-WC-Payments))
 1. Go back to WooCommerce > Settings > Payments tab.
 1. WCPay eligible and WCPay installed and setup completed and assigned to 'treatment' -> Should not see the banner
+
+### Change wcpay task display logic [#32923](https://github.com/woocommerce/woocommerce/pull/32923)
+
+
+**Display the wcpay task when WooCommerce Payments is installed during the OBW**
+
+1.  Use a fresh site
+2. Choose a supported country like US in the `Store Details` step
+3. Install WooCommerce Payments in the Business Details / Free Features step.
+4. Go to `Woocommerce > Home`
+5. Observe that `Get paid with WooCommerce Payments` task is displayed
+
+**Display the wcpay task when WooCommerce Payments is installed via Plugins > Add New**
+
+1.  Use a fresh site
+2. Choose a supported country like US in the `Store Details` step
+3. **Uncheck** WooCommerce Payments in the Business Details / Free Features step.
+4. Install `WooCommerce Payments` via `Plugins > Add New`
+5. Go to `Woocommerce > Home`
+6. Observe that `Get paid with WooCommerce Payments` task is displayed
+
+**Do not display the wcpay task when task list has been completed**
+
+1.  Use a fresh site
+2. Choose a supported country like US in the `Store Details` step
+3. **Uncheck** WooCommerce Payments in the Business Details / Free Features step.
+4. Go to `Woocommerce > Home`
+5. Complete all tasks
+6. Install `WooCommerce Payments` via `Plugins > Add New`
+7. Go to `Woocommerce > Home`
+8. Observe that `Get paid with WooCommerce Payments` task is **NOT** displayed
