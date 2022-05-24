@@ -133,3 +133,56 @@ WooCommerce 6.6 includes:
 1. Observe new products task with stacked layout
 ![](https://user-images.githubusercontent.com/4344253/165283701-c382e9da-4fbf-415b-a85b-0e616d35165b.png)
 1. Add a new product from the available templates Physical product, Digital product, Variable product, Grouped product, External product.
+
+### Add experimental import products task ([#32835](https://github.com/woocommerce/woocommerce/pull/32835), [#33047](https://github.com/woocommerce/woocommerce/pull/33047))
+
+1. Start with a fresh install of WooCommerce
+1. Install and activate the latest [WooCommerce Test Helper plugin]
+(https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.1)
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task', 'experimental-import-products-task' and 'experimental-fashion-sample-products' to treatment
+1. Make sure your site has woocommerce_allow_tracking option set to yes
+1. Start OBW.
+1. Choose Yes, on another platform in the Business Details step.
+1. Navigate to WoocCommerce -> Home and click Add my products
+1. You should see the new Import your products
+![](https://user-images.githubusercontent.com/4723145/166078939-a5883048-ad4b-47da-94a4-fa319ac0a259.jpg)
+1. Check the options work ok
+
+### Add experimental sample products task ([#32960](https://github.com/woocommerce/woocommerce/pull/32960), [#32977](https://github.com/woocommerce/woocommerce/pull/32977), [#32815](https://github.com/woocommerce/woocommerce/pull/32815))
+
+
+*Prerequisite*
+1. Start with a fresh install of WooCommerce
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.1)
+1. Skip OBW
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task'and 'experimental-import-products-task' to treatment
+1. Make sure your site has woocommerce_allow_tracking option set to yes
+
+
+**Testing old import if not treatment**
+1. Install `WooCommerce Admin Test Helper`
+4. Go to `Tools > WCA Test Helper > Experiments`
+2. Disable both `woocommerce_products_task_layout_stacked` and `woocommerce_products_task_layout_card` for both frontend and backend experiment
+3. Make sure there are no products in store (if there are in trash, empty them)
+1. Go to appearance task `/wp-admin/admin.php?page=wc-admin&task=appearance`
+2. Click on "Import products" button
+4. Go to Products page
+6. Observe 18 products are imported
+
+**Testing import under treatment**
+1. Go to `Tools > WCA Test Helper > Experiments`
+1. Enable treatment for either `woocommerce_products_task_layout_stacked` or `woocommerce_products_task_layout_card` **for backend and frontend**
+1. Trash all products & empty trash
+2. Go to Products task
+3. Click on "Load sample products"
+4. Observe 9 products are imported
+
+
+**Testing import under treatment**
+1. Go to `Tools > WCA Test Helper > Experiments`
+1. Enable treatment for either `woocommerce_products_task_layout_stacked` or `woocommerce_products_task_layout_card` **for backend and frontend**
+1. Enable `experimental-fashion-sample-products`
+1. Trash all products & empty trash
+2. Go to Products task
+3. Click on "Load sample products"
+4. Observe 9 products are imported
