@@ -309,4 +309,20 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 13. Observe that the subscriptions product type is hidden.
 
 
+-------
+
+### Add TikTok marketing task [#32850](https://github.com/woocommerce/woocommerce/pull/32850)
+
+1. Start with a fresh install of WooCommerce
+1. Skip OBW
+1. Navigate to WooCommerce > Settings > Advanced > woocommerce.com.
+1. Disable (untick) Enable tracking and Show Suggestions.
+1. Navigate to WooCommerce > Home and begin the Set up marketing tools task.
+1. Confirm the TikTok plugin is listed under GROW YOUR STORE
+1. Go back to OBW and change the store country to that is not one of in the [list](https://github.com/woocommerce/woocommerce/pull/32850/files#diff-f508723b8f4a18b29a46152942aa4b58d21a5ddf06866e1238a734bd458f4eb6R473). for example Brunei.
+1. Go back to the marketing task and confirm the plugin is no longer visible.
+1. Go back to OBW and change the store country back.
+1. Go back to the marketing task and click GET STARTED for the TikTok plugin. Make sure the plugin gets installed without any errors.
+
+-----
 
