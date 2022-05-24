@@ -378,3 +378,65 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 
 ------
 
+### Remove WCAdmin deactivation note [#33028](https://github.com/woocommerce/woocommerce/pull/33028)
+
+
+1. In a fresh site, install & activate [WooCommerce 6.4.1](https://downloads.wordpress.org/plugin/woocommerce.6.4.1.zip)
+2. Install & activate [WooCommerce Admin 3.2.1](https://github.com/woocommerce/woocommerce-admin/releases/download/v3.2.1/woocommerce-admin.zip)
+3. Go to Home > WooCommerce
+4. Observe the note "Deactivate old WooCommerce Admin version" exists
+![](https://user-images.githubusercontent.com/3747241/168200994-264f8d03-5572-47d5-9fb3-ccd33c975de2.png)
+5. Upgrade to WooCommerce 6.6
+7. Observe the note is removed after upgrade and WooCommerce Admin has been deactivated
+
+-----
+
+### Fix get_options function deprecation notice in WC 6.5 RC [#32891](https://github.com/woocommerce/woocommerce/pull/32891)
+
+4. Go to **WooCommerce > Settings**
+5. Confirm no deprecation notice in the PHP error log - `The Automattic\WooCommerce\Admin\API\Options::get_options function is deprecated since version 3.1`
+
+-----
+
+### Use the price decimal separator to format product weight and dimensions [#32746](https://github.com/woocommerce/woocommerce/pull/32746)
+
+
+1. Set your thousand separator as a dot (.) and decimal separator as a comma (,):
+ ![image](https://user-images.githubusercontent.com/38109855/164837691-b1f9cff5-59c8-467d-8b20-0013d678f0c3.png)
+2. Edit a product or create a new, and try to add a dot as decimal in the weight and any of dimensions fields (you shouldn't be able to):
+ ![image](https://user-images.githubusercontent.com/38109855/164838082-db66793c-40c4-46c2-95c7-5ed67056951d.png)
+3. Save your changes and check if they're still using the comma as separator:
+ ![image](https://user-images.githubusercontent.com/38109855/164838064-b321cb09-0f1d-473b-bdbc-b88f6b257ce6.png)
+4. Set your thousand separator as a comma (,) and decimal separator as a dot (.) and check if the weight and dimensions values follows your new settings:
+ ![image](https://user-images.githubusercontent.com/38109855/164838139-4971b5a5-130e-4fff-9542-1de3896c2909.png)
+5. Now, the warning will appear if you try to use a comma instead:
+ ![image](https://user-images.githubusercontent.com/38109855/164838342-2122aab1-5ffd-4abc-bda1-f3492b23960b.png)
+
+-----
+
+### Fix progress header title [#32786](https://github.com/woocommerce/woocommerce/pull/32786)
+
+1. Start with a fresh install
+2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.1)
+3. Navigate to **Tools > WCA Test Helper > Experiments** and toggle `woocommerce_tasklist_setup_experiment_2_2022_*` to treatment.
+4. Navigate to **WooCommerce > Home**, start the onboarding wizard, and press skip.
+5. The progress header should show up with a `Welcome to <site name>` above the task list.
+6. Now start and finish the OBW.
+7. The progress header should stay the same,
+8. Finish another task.
+9. Now the progress header should say `Let's get you started :rocket:`.
+10. Finish all the tasks.
+11. Now the progress header should show: `Welcome to <site name>`.
+
+------
+
+### Add Preview store button to Home screen [#32739](https://github.com/woocommerce/woocommerce/pull/32739)
+
+
+2. Go to the Home screen and verify the `Preview store` button is visible in the Activity panel. 
+![](https://user-images.githubusercontent.com/79307566/155334635-61f5e507-6d9a-49c0-8caa-1ea6b3163e34.png)
+3. Press the button.
+4. The store's URL should be opened in a new tab.
+
+----
+
