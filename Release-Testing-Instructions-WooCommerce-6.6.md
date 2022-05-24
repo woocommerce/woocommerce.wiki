@@ -3,6 +3,8 @@ WooCommerce 6.6 includes:
 - [WooCommerce Core Updates](#woocommerce-core-updates)
 
 ---
+---
+
 
 
 ## WooCommerce Core Updates
@@ -97,6 +99,7 @@ WooCommerce 6.6 includes:
 6. Install `WooCommerce Payments` via `Plugins > Add New`
 7. Go to `Woocommerce > Home`
 8. Observe that `Get paid with WooCommerce Payments` task is **NOT** displayed
+---
 
 ### Product Task experiment ([#32941](https://github.com/woocommerce/woocommerce/pull/32941), [#32973](https://github.com/woocommerce/woocommerce/pull/32973), [#32801](https://github.com/woocommerce/woocommerce/pull/32801), [#32779](https://github.com/woocommerce/woocommerce/pull/32779))
 
@@ -187,6 +190,7 @@ WooCommerce 6.6 includes:
 2. Go to Products task
 3. Click on "Load sample products"
 4. Observe 9 fashion products are imported
+---
 
 ### Add WooCommerce > Subscriptions admin menu item and empty state offer screen [#32957](https://github.com/woocommerce/woocommerce/pull/32957)
 
@@ -283,5 +287,26 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
      3. Create subscriptions
 4. Click the "Get started" button.
 5. The WooCommerce Payments plugin will be installed & activated and you will be redirected to the WCPay onboarding flow.
+
+---
+
+### Update add product task to only show "subscriptions" product type for stores in the US [#33068](https://github.com/woocommerce/woocommerce/pull/33068)
+
+
+1. Start with a fresh install of WooCommerce
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.1)
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_products_task_layout_stacked' to treatment
+1. Make sure your site has `woocommerce_allow_tracking` option set to `yes`
+4. Go to OBW
+5. Set `Country` to the US
+6. Select "Subscriptions" in the `Product Types` step.
+7. Navigate to `WooCommerce > Home`
+8. Go to "Add products" task
+9. Observe that the subscriptions product type is shown
+10. Go to `woocommmerce > Settings`
+11. Change `Country / State` to another country.
+12. Go back to "Add products" task
+13. Observe that the subscriptions product type is hidden.
+
 
 
