@@ -44,8 +44,21 @@ WooCommerce 6.6 includes:
 1. WCPay eligible and WCPay installed but setup incomplete and assigned to 'treatment' -> Should see the banner
 ![](https://user-images.githubusercontent.com/27843274/164361604-0bb67e2a-b1fc-44bb-9f69-bfd1591e5d46.png)
 
+**Scenario 5 WCPay eligible and WCPay installed but setup incomplete and assigned to 'treatment' -> Should see the banner -> Skip payment welcome screen**
+1. Navigate to WooCommerce > Settings and Set the store country to an eligible WooCommerce Payments country, such as United States. (List of eligible countries here https://woocommerce.com/document/payments/countries/#section-1).
+1. Navigate to WooCommerce > Settings and click Payments tab to trigger the experiment check and populate it into our helper plugin.
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_payments_settings_banner_2022_*' to treatment
+1. Install and activate the WooCommerce Payments plugin directly using the WordPress plugin screen.
+1. Go back to WooCommerce > Settings > Payments tab.
+1. WCPay eligible and WCPay installed but setup incomplete and assigned to 'treatment' -> Should see the banner
+1. Click WCPay "Get Started" button in the banner
+1. Confirm the button redirects you to the WC Pay connect page.
+1. Go back and Click WCPay "Get Started" button in the payments table
+1. Confirm the button also redirects you to the WC Pay connect page.
+![](https://user-images.githubusercontent.com/4344253/168941758-75efa180-5d6d-48bb-8b56-2b69b111f18b.png)
 
-**Scenario 5 WCPay eligible and WCPay installed and setup completed and assigned to 'treatment' -> Should not see the banner**
+
+**Scenario 6 WCPay eligible and WCPay installed and setup completed and assigned to 'treatment' -> Should not see the banner**
 1. Navigate to WooCommerce > Settings and Set the store country to an eligible WooCommerce Payments country, such as United States. (List of eligible countries here https://woocommerce.com/document/payments/countries/#section-1).
 1. Navigate to WooCommerce > Settings and click Payments tab to trigger the experiment check and populate it into our helper plugin.
 1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_payments_settings_banner_2022_*' to treatment
