@@ -159,7 +159,7 @@ WooCommerce 6.6 includes:
 1. Make sure your site has woocommerce_allow_tracking option set to yes
 
 
-**Testing old import if not treatment**
+**Testing old sample import if not treatment**
 1. Install `WooCommerce Admin Test Helper`
 4. Go to `Tools > WCA Test Helper > Experiments`
 2. Disable both `woocommerce_products_task_layout_stacked` and `woocommerce_products_task_layout_card` for both frontend and backend experiment
@@ -169,7 +169,7 @@ WooCommerce 6.6 includes:
 4. Go to Products page
 6. Observe 18 products are imported
 
-**Testing import under treatment**
+**Testing sample import under treatment**
 1. Go to `Tools > WCA Test Helper > Experiments`
 1. Enable treatment for either `woocommerce_products_task_layout_stacked` or `woocommerce_products_task_layout_card` **for backend and frontend**
 1. Trash all products & empty trash
@@ -178,11 +178,11 @@ WooCommerce 6.6 includes:
 4. Observe 9 products are imported
 
 
-**Testing import under treatment**
+**Testing fashion sample import under treatment**
 1. Go to `Tools > WCA Test Helper > Experiments`
 1. Enable treatment for either `woocommerce_products_task_layout_stacked` or `woocommerce_products_task_layout_card` **for backend and frontend**
 1. Enable `experimental-fashion-sample-products`
 1. Trash all products & empty trash
 2. Go to Products task
 3. Click on "Load sample products"
-4. Observe 9 products are imported
+4. Observe 9 fashion products are imported
