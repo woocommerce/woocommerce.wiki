@@ -3,3 +3,52 @@ WooCommerce 6.6 includes:
 - [WooCommerce Core Updates](#woocommerce-core-updates)
 
 ---
+
+## WooCommerce Core Updates
+
+###  Payments Banner in Settings experiment ([#32662](https://github.com/woocommerce/woocommerce/pull/32662), [#32697](https://github.com/woocommerce/woocommerce/pull/32697))
+
+1. Start with a fresh install of WooCommerce
+2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.1)
+
+**Scenario 1 WCPay eligible and WCPay not installed -> Should not see the banner**
+1. Navigate to WooCommerce > Settings and Set the store country to an eligible WooCommerce Payments country, such as United States. (List of eligible countries here https://woocommerce.com/document/payments/countries/#section-1).
+1. Navigate to WooCommerce > Settings and click Payments tab to trigger the experiment check and populate it into our helper plugin.
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_payments_settings_banner_2022_*' to control
+1. Go back to WooCommerce > Settings > Payments tab.
+1. WCPay eligible and WCPay not installed -> Should not see the banner
+![](https://user-images.githubusercontent.com/27843274/164360930-dc67b527-6ae7-4a1f-9bc7-f1b773da7518.png)
+
+
+**Scenario 2 WCPay ineligible and/or WCPay not installed -> Should not see the banner**
+1. Navigate to WooCommerce > Settings and Set the store country to an ineligible WooCommerce Payments country, such as Norway. (List of eligible countries here [https://woocommerce.com/document/payments/countries/#section-1](https://woocommerce.com/document/payments/countries/#section-1)).
+1. Navigate to WooCommerce > Settings and click Payments tab to trigger the experiment check and populate it into our helper plugin.
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_payments_settings_banner_2022_*' to control
+1. Go back to WooCommerce > Settings > Payments tab.
+1. WCPay ineligible and/or WCPay not installed -> Should not see the banner
+
+**Scenario 3 WCPay eligible and WCPay installed but setup incomplete and assigned to 'control' -> Should not see the banner**
+1. Navigate to WooCommerce > Settings and Set the store country to an eligible WooCommerce Payments country, such as United States. (List of eligible countries here https://woocommerce.com/document/payments/countries/#section-1).
+1. Navigate to WooCommerce > Settings and click Payments tab to trigger the experiment check and populate it into our helper plugin.
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_payments_settings_banner_2022_*' to control
+1. Install and activate the WooCommerce Payments plugin directly using the WordPress plugin screen.
+1. Go back to WooCommerce > Settings > Payments tab.
+1. WCPay eligible and WCPay installed but setup incomplete and assigned to 'control' -> Should not see the banner
+
+**Scenario 4 WCPay eligible and WCPay installed but setup incomplete and assigned to 'treatment' -> Should see the banner**
+1. Navigate to WooCommerce > Settings and Set the store country to an eligible WooCommerce Payments country, such as United States. (List of eligible countries here https://woocommerce.com/document/payments/countries/#section-1).
+1. Navigate to WooCommerce > Settings and click Payments tab to trigger the experiment check and populate it into our helper plugin.
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_payments_settings_banner_2022_*' to treatment
+1. Install and activate the WooCommerce Payments plugin directly using the WordPress plugin screen.
+1. Go back to WooCommerce > Settings > Payments tab.
+1. WCPay eligible and WCPay installed but setup incomplete and assigned to 'treatment' -> Should see the banner
+![](https://user-images.githubusercontent.com/27843274/164361604-0bb67e2a-b1fc-44bb-9f69-bfd1591e5d46.png)
+
+
+**Scenario 5 WCPay eligible and WCPay installed and setup completed and assigned to 'treatment' -> Should not see the banner**
+1. Navigate to WooCommerce > Settings and Set the store country to an eligible WooCommerce Payments country, such as United States. (List of eligible countries here https://woocommerce.com/document/payments/countries/#section-1).
+1. Navigate to WooCommerce > Settings and click Payments tab to trigger the experiment check and populate it into our helper plugin.
+1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_payments_settings_banner_2022_*' to treatment
+1. Install and activate the WooCommerce Payments plugin directly using the WordPress plugin screen. Complete the setup for WooCommerce Payments
+1. Go back to WooCommerce > Settings > Payments tab.
+1. WCPay eligible and WCPay installed and setup completed and assigned to 'treatment' -> Should not see the banner
