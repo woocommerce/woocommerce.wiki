@@ -330,14 +330,6 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 ### Adding badge to legacy admin menu to indicate remaining onboarding tasks [#32611](https://github.com/woocommerce/woocommerce/pull/32611)
 
 
-
-
-
-Closes #32160  .
-
-### How to test the changes in this Pull Request:
-
-
 1. Start with a fresh install of WooCommerce
 3. Notice that no badge is displayed before completing any tasks (Unless one is auto-completed, which is true for at least one of the experiments)
 4. Complete the setup wizard, and notice that the badge is now displayed indicated remaining tasks
@@ -348,6 +340,41 @@ Closes #32160  .
 8. Notice badge reappears
 9. Complete the setup task list.
 10. Notice the badge now disappears again.
+
+------
+
+### Update react-dates to 21.8.0 [#32954](https://github.com/woocommerce/woocommerce/pull/32954)
+
+1. Navigate to Analytics -> Overview
+1. Click Date range: and make sure the date range works as expected.
+
+-----
+
+### Remove memoize-one from woo admin & update it to ^6.0.0 for woo components [#32936](https://github.com/woocommerce/woocommerce/pull/32936)
+
+1. Go to Analytics > Overview
+1. Confirm that all charts should be rendered without errors.
+
+-----
+
+### Allow removal of all zone regions from a shipping zone [#32828](https://github.com/woocommerce/woocommerce/pull/32630)
+
+1. Go to WC > Settings > Shipping.
+1. Give it a name and choose a region.
+1. Save changes.
+1. Remove all the zone regions and click "Save Changes" again.
+1. Confirm that changes are saved correctly.
+
+------
+
+### Mark marketing task as complete when an extension is installed [#32630](https://github.com/woocommerce/woocommerce/pull/32630)
+
+
+1. In a brand new store, go through the OBW, and in step 4 (Business Details), go to `Free features` and install the `MailPoet` extension.
+2. Finish the OBW.
+3. Go to the `Home` screen and verify that the marketing task is marked as completed.
+4. Delete the `MailPoet` extension.
+5. Verify that the marketing task is not marked as completed now.
 
 ------
 
