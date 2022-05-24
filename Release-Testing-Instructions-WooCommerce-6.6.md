@@ -97,7 +97,7 @@ WooCommerce 6.6 includes:
 7. Go to `Woocommerce > Home`
 8. Observe that `Get paid with WooCommerce Payments` task is **NOT** displayed
 
-### Product Task experiment ([#32941](https://github.com/woocommerce/woocommerce/pull/32941), [#32960](https://github.com/woocommerce/woocommerce/pull/32960), [#32973](https://github.com/woocommerce/woocommerce/pull/32973), [#32801](https://github.com/woocommerce/woocommerce/pull/32801), [#32779](https://github.com/woocommerce/woocommerce/pull/32779))
+### Product Task experiment ([#32941](https://github.com/woocommerce/woocommerce/pull/32941), [#32973](https://github.com/woocommerce/woocommerce/pull/32973), [#32801](https://github.com/woocommerce/woocommerce/pull/32801), [#32779](https://github.com/woocommerce/woocommerce/pull/32779))
 
 *Prerequisite*
 1. Start with a fresh install of WooCommerce
@@ -106,6 +106,10 @@ WooCommerce 6.6 includes:
 1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task', 'experimental-import-products-task' and 'experimental-fashion-sample-products' to treatment
 1. Make sure your site has woocommerce_allow_tracking option set to yes
 
+**Test no notice on the empty Products page**
+1. Make sure debug is enabled or use query monitor
+1. Go to the Products page
+1. Observe No error/warning notices
 
 **Testing control**
 1. Navigate to WooCommerce > Home
@@ -113,17 +117,19 @@ WooCommerce 6.6 includes:
 3. Observe the old products task is displayed
 
 **Testing card layout**
-1. Install `WooCommerce Admin Test Helper`
-5. Go to `Tools > WCA Test Helper > Experiments`
-2. Enable treatment for `woocommerce_products_task_layout_card`
+1. Go to `Tools > WCA Test Helper > Experiments`
+1. Enable treatment for `woocommerce_products_task_layout_card`
 1. Navigate to WooCommerce > Home
-2. Go to "Add products" task
-3. Observe new products task with card layout
+1. Go to "Add products" task
+1. Observe new products task with card layout
+![](https://user-images.githubusercontent.com/4344253/165481629-7f831851-a25f-41dc-a70d-45f6751df924.png)
+1. Add a new product from the available templates Physical product, Digital product, Variable product, Grouped product, External product.
 
 **Testing stacked layout**
-1. Install `WooCommerce Admin Test Helper`
-4. Go to `Tools > WCA Test Helper > Experiments`
-2. Enable treatment for `woocommerce_products_task_layout_stacked` and disable `woocommerce_products_task_layout_card` if required
+1. Go to `Tools > WCA Test Helper > Experiments`
+1. Enable treatment for `woocommerce_products_task_layout_stacked` and disable `woocommerce_products_task_layout_card` if required
 1. Navigate to WooCommerce > Home
-2. Go to "Add products" task
-3. Observe new products task with stacked layout
+1. Go to "Add products" task
+1. Observe new products task with stacked layout
+![](https://user-images.githubusercontent.com/4344253/165283701-c382e9da-4fbf-415b-a85b-0e616d35165b.png)
+1. Add a new product from the available templates Physical product, Digital product, Variable product, Grouped product, External product.
