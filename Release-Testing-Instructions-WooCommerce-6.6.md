@@ -140,8 +140,7 @@ WooCommerce 6.6 includes:
 ### Add experimental import products task ([#32835](https://github.com/woocommerce/woocommerce/pull/32835), [#33047](https://github.com/woocommerce/woocommerce/pull/33047))
 
 1. Start with a fresh install of WooCommerce
-1. Install and activate the latest [WooCommerce Test Helper plugin]
-(https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
 1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task', 'experimental-import-products-task' and 'experimental-fashion-sample-products' to treatment
 1. Make sure your site has woocommerce_allow_tracking option set to yes
 1. Start OBW.
