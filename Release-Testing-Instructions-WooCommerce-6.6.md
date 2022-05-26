@@ -426,7 +426,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 10. Finish all the tasks.
 11. The message `You've completed store setup` will be visible.
 12. Refresh the page or select `Show setup task list` in the kebab menu. 
-11. Now the progress header should show: `Welcome to <site name>`.
+13. Now the progress header should show: `Welcome to <site name>`.
 
 ------
 
