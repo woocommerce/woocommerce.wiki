@@ -254,6 +254,7 @@ There are a number of helper scripts exposed via our `package.json` and `project
 
  - `pnpm nx lint woocommerce-admin` : Run eslint over the javascript files and stylelint over scss files
  - `pnpm nx test woocommerce-admin` : Run the JS test suite
+ - `pnpm nx test:watch woocommerce-admin` : Watch the JS test suite
 
 ### Typescript
 
