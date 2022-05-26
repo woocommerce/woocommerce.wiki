@@ -420,10 +420,12 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 4. Navigate to **WooCommerce > Home**, start the onboarding wizard, and press skip.
 5. The progress header should show up with a `Welcome to <site name>` above the task list.
 6. Now start and finish the OBW.
-7. The progress header should stay the same,
+7. The progress header should stay the same.
 8. Finish another task.
 9. Now the progress header should say `Let's get you started :rocket:`.
 10. Finish all the tasks.
+11. The message `You've completed store setup` will be visible.
+12. Refresh the page or select `Show setup task list` in the kebab menu. 
 11. Now the progress header should show: `Welcome to <site name>`.
 
 ------
