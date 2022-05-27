@@ -11,7 +11,7 @@ WooCommerce 6.6 includes:
 ###  Payments Banner in Settings experiment ([#32662](https://github.com/woocommerce/woocommerce/pull/32662), [#32697](https://github.com/woocommerce/woocommerce/pull/32697), [#33066](https://github.com/woocommerce/woocommerce/pull/33066)))
 
 1. Start with a fresh install of WooCommerce
-2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
 
 **Scenario 1 WCPay eligible and WCPay not installed -> Should not see the banner**
 1. Navigate to WooCommerce > Settings and Set the store country to an eligible WooCommerce Payments country, such as United States. (List of eligible countries here https://woocommerce.com/document/payments/countries/#section-1).
@@ -104,9 +104,9 @@ WooCommerce 6.6 includes:
 
 *Prerequisite*
 1. Start with a fresh install of WooCommerce
-1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
 1. Skip OBW
-1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task', 'experimental-import-products-task' and 'experimental-fashion-sample-products' to treatment
+1. Navigate to **Tools > WCA Test Helper > Experiments** and add 'experimental-products-task', 'experimental-import-products-task' and 'experimental-fashion-sample-products' to treatment
 1. Make sure your site has woocommerce_allow_tracking option set to yes
 
 **Test no notice on the empty Products page**
@@ -130,7 +130,7 @@ WooCommerce 6.6 includes:
 
 **Testing stacked layout**
 1. Go to `Tools > WCA Test Helper > Experiments`
-1. Enable treatment for `woocommerce_products_task_layout_stacked` and disable `woocommerce_products_task_layout_card` if required
+1. Enable treatment for `woocommerce_products_task_layout_stacked` and disable `woocommerce_products_task_layout_card`
 1. Navigate to WooCommerce > Home
 1. Go to "Add products" task
 1. Observe new products task with stacked layout
@@ -140,7 +140,7 @@ WooCommerce 6.6 includes:
 ### Add experimental import products task ([#32835](https://github.com/woocommerce/woocommerce/pull/32835), [#33047](https://github.com/woocommerce/woocommerce/pull/33047))
 
 1. Start with a fresh install of WooCommerce
-1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
 1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task', 'experimental-import-products-task' and 'experimental-fashion-sample-products' to treatment
 1. Make sure your site has woocommerce_allow_tracking option set to yes
 1. Start OBW.
@@ -155,7 +155,7 @@ WooCommerce 6.6 includes:
 
 *Prerequisite*
 1. Start with a fresh install of WooCommerce
-1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
 1. Skip OBW
 1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'experimental-products-task'and 'experimental-import-products-task' to treatment
 1. Make sure your site has woocommerce_allow_tracking option set to yes
@@ -194,7 +194,7 @@ WooCommerce 6.6 includes:
 
 
 1. Start with a fresh install of WooCommerce
-1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
 2. **Plugin eligibility**: Ensure the following plugins are not installed at all: 
     - WooCommerce Subscriptions
     - WooCommerce Payments
@@ -258,7 +258,7 @@ define( 'DISALLOW_FILE_MODS', true );
 
 #### Testing the treatments
 
-Download, install and activate the [WooCommerce Admin Test Helper](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4) plugin.
+Download, install and activate the [WooCommerce Admin Test Helper](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5) plugin.
 
 Navigate to **Tools → WCA Test Helper → Experiments**. This page should contain a row for the "woocommerce_wcpay_subscriptions_page_202207_v1" experiment.
 
@@ -292,7 +292,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 
 
 1. Start with a fresh install of WooCommerce
-1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+1. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
 1. Navigate to **Tools > WCA Test Helper > Experiments** and toggle 'woocommerce_products_task_layout_stacked' to treatment
 1. Make sure your site has `woocommerce_allow_tracking` option set to `yes`
 4. Go to OBW
@@ -415,7 +415,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 ### Fix progress header title [#32786](https://github.com/woocommerce/woocommerce/pull/32786)
 
 1. Start with a fresh install
-2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.4)
+2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
 3. Navigate to **Tools > WCA Test Helper > Experiments** and toggle `woocommerce_tasklist_setup_experiment_2_2022_*` to treatment.
 4. Navigate to **WooCommerce > Home**, start the onboarding wizard, and press skip.
 5. The progress header should show up with a `Welcome to <site name>` above the task list.
