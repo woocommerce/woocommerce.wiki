@@ -255,7 +255,7 @@ Prerequisites:
 ## WooCommerce Core Updates
 
 ###  Payments Banner in Settings experiment ([#32662](https://github.com/woocommerce/woocommerce/pull/32662), [#32697](https://github.com/woocommerce/woocommerce/pull/32697), [#33066](https://github.com/woocommerce/woocommerce/pull/33066)))
-**_Workflow: WooCommerce Admin_**
+**_Workflow: WooCommerce Core_**
 
 
 1. Start with a fresh install of WooCommerce
