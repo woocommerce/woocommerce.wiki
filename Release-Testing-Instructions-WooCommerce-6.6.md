@@ -1,9 +1,18 @@
 WooCommerce 6.6 includes:
 
+- [WooCommerce Blocks Updates](#woocommerce-blocks-updates)
 - [WooCommerce Core Updates](#woocommerce-core-updates)
 
 ---
+## WooCommerce Blocks Updates
 
+### Blocks 7.5.0
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/750.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+### Blocks 7.6.0
+
+- [Testing instructions](https://github.com/woocommerce/woocommerce-gutenberg-products-block/blob/trunk/docs/testing/releases/760.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
 
 ## WooCommerce Core Updates
