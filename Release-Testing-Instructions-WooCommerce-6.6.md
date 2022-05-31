@@ -5,6 +5,8 @@ WooCommerce 6.6 includes:
 
 ---
 ## WooCommerce Blocks Updates [#32940](https://github.com/woocommerce/woocommerce/pull/32940)
+**_Workflow: WooCommerce Product Blocks_**
+
 
 ### Blocks 7.5.0
 
@@ -69,7 +71,9 @@ WooCommerce 6.6 includes:
 3. See the Mini Cart looks good on the front end.
 
 ### Fix page load problem due to incorrect URL to certain assets. ([6260](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/6260))
-
+1. Go to an atomic website.
+1. Install WC Subscriptions. Try to open wp-admin > WooCommerce > Home (/wp-admin/admin.php?page=wc-admin).
+1. Page should load normally.
 
 
 ### Make Filters Products by Price work with Active Filters block for the PHP rendered Classic Template. ([6245](https://github.com/woocommerce/woocommerce-gutenberg-products-block/pull/6245))
@@ -251,6 +255,8 @@ Prerequisites:
 ## WooCommerce Core Updates
 
 ###  Payments Banner in Settings experiment ([#32662](https://github.com/woocommerce/woocommerce/pull/32662), [#32697](https://github.com/woocommerce/woocommerce/pull/32697), [#33066](https://github.com/woocommerce/woocommerce/pull/33066)))
+**_Workflow: WooCommerce Admin_**
+
 
 1. Start with a fresh install of WooCommerce
 2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
@@ -311,6 +317,7 @@ Prerequisites:
 1. WCPay eligible and WCPay installed and setup completed and assigned to 'treatment' -> Should not see the banner
 
 ### Change wcpay task display logic [#32923](https://github.com/woocommerce/woocommerce/pull/32923)
+**_Workflow: WooCommerce Core Setup List_**
 
 
 **Display the wcpay task when WooCommerce Payments is installed during the OBW**
@@ -343,6 +350,7 @@ Prerequisites:
 ---
 
 ### Product Task experiment ([#32941](https://github.com/woocommerce/woocommerce/pull/32941), [#32973](https://github.com/woocommerce/woocommerce/pull/32973), [#32801](https://github.com/woocommerce/woocommerce/pull/32801), [#32779](https://github.com/woocommerce/woocommerce/pull/32779))
+**_Workflow: WooCommerce Core Setup List_**
 
 *Prerequisite*
 1. Start with a fresh install of WooCommerce
@@ -432,6 +440,7 @@ Prerequisites:
 ---
 
 ### Add WooCommerce > Subscriptions admin menu item and empty state offer screen [#32957](https://github.com/woocommerce/woocommerce/pull/32957)
+**_Workflow: WooCommerce Core_**
 
 
 1. Start with a fresh install of WooCommerce
@@ -530,6 +539,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 ---
 
 ### Update add product task to only show "subscriptions" product type for stores in the US [#33068](https://github.com/woocommerce/woocommerce/pull/33068)
+**_Workflow: WooCommerce Core Setup List_**
 
 
 1. Start with a fresh install of WooCommerce
@@ -551,6 +561,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 -------
 
 ### Add TikTok marketing task [#32850](https://github.com/woocommerce/woocommerce/pull/32850)
+**_Workflow: WooCommerce Core Setup List_**
 
 1. Start with a fresh install of WooCommerce
 1. Skip OBW
@@ -567,6 +578,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 -----
 
 ### Adding badge to legacy admin menu to indicate remaining onboarding tasks [#32611](https://github.com/woocommerce/woocommerce/pull/32611)
+**_Workflow: WooCommerce Core Setup List_**
 
 
 1. Start with a fresh install of WooCommerce
@@ -583,6 +595,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 ------
 
 ### Update react-dates to 21.8.0 [#32954](https://github.com/woocommerce/woocommerce/pull/32954)
+**_Workflow: WooCommerce Admin**
 
 1. Navigate to Analytics -> Overview
 1. Click Date range: and make sure the date range works as expected.
@@ -590,6 +603,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 -----
 
 ### Remove memoize-one from woo admin & update it to ^6.0.0 for woo components [#32936](https://github.com/woocommerce/woocommerce/pull/32936)
+**_Workflow: WooCommerce Admin_**
 
 1. Go to Analytics > Overview
 1. Confirm that all charts should be rendered without errors.
@@ -597,6 +611,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 -----
 
 ### Allow removal of all zone regions from a shipping zone [#32828](https://github.com/woocommerce/woocommerce/pull/32630)
+**_Workflow: WooCommerce Core_**
 
 1. Go to WC > Settings > Shipping.
 1. Give it a name and choose a region.
@@ -607,6 +622,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 ------
 
 ### Mark marketing task as complete when an extension is installed [#32630](https://github.com/woocommerce/woocommerce/pull/32630)
+**_Workflow: WooCommerce Core Setup List_**
 
 
 1. In a brand new store, go through the OBW, and in step 4 (Business Details), go to `Free features` and install the `MailPoet` extension.
@@ -618,6 +634,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 ------
 
 ### Remove WCAdmin deactivation note [#33028](https://github.com/woocommerce/woocommerce/pull/33028)
+**_Workflow: WooCommerce Admin_**
 
 
 1. In a fresh site, install & activate [WooCommerce 6.4.1](https://downloads.wordpress.org/plugin/woocommerce.6.4.1.zip)
@@ -631,6 +648,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 -----
 
 ### Fix get_options function deprecation notice in WC 6.5 RC [#32891](https://github.com/woocommerce/woocommerce/pull/32891)
+**_Workflow: WooCommerce Core_**
 
 4. Go to **WooCommerce > Settings**
 5. Confirm no deprecation notice in the PHP error log - `The Automattic\WooCommerce\Admin\API\Options::get_options function is deprecated since version 3.1`
@@ -638,6 +656,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 -----
 
 ### Use the price decimal separator to format product weight and dimensions [#32746](https://github.com/woocommerce/woocommerce/pull/32746)
+**_Workflow: WooCommerce Core_**
 
 
 1. Set your thousand separator as a dot (.) and decimal separator as a comma (,):
@@ -654,6 +673,8 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 -----
 
 ### Fix progress header title [#32786](https://github.com/woocommerce/woocommerce/pull/32786)
+**_Workflow: WooCommerce Core Setup List_**
+
 
 1. Start with a fresh install
 2. Install and activate the latest [WooCommerce Test Helper plugin](https://github.com/woocommerce/woocommerce-admin-test-helper/releases/tag/v0.7.5)
@@ -672,6 +693,7 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 ------
 
 ### Add Preview store button to Home screen [#32739](https://github.com/woocommerce/woocommerce/pull/32739)
+**_Workflow: WooCommerce Admin_**
 
 
 2. Go to the Home screen and verify the `Preview store` button is visible in the Activity panel. 
