@@ -427,6 +427,8 @@ Prerequisites:
 1. Trash all products & empty trash
 2. Go to Products task
 3. Click on "Load sample products"
+3. Observe that a confirmation dialog is displayed
+3. Click Import sample products button
 4. Observe 9 products are imported
 
 
@@ -436,6 +438,8 @@ Prerequisites:
 1. Trash all products & empty trash
 2. Go to Products task
 3. Click on "Load sample products"
+3. Observe that a confirmation dialog is displayed
+3. Click Import sample products button
 4. Observe 9 fashion products are imported
 ---
 
