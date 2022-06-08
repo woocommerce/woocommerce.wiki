@@ -705,5 +705,28 @@ Here you can toggle between the control (treatment A) and the treatment (treatme
 3. Press the button.
 4. The store's URL should be opened in a new tab.
 
-----
+------
 
+### Cleanup and fix translation path changes [#33226](https://github.com/woocommerce/woocommerce/pull/33226)
+**_Workflow: WooCommerce Admin_**
+
+
+1. Install Woocommerce and set the site language to a language with good translation coverage such as French (France) or German
+Go to: Dashboard > Settings > General and change the Site language.
+Go to:  Dashboard > Updates and click on the button to update translations
+2. Check that translations are working, both in the onboarding wizard and analytics screens
+
+![image](https://user-images.githubusercontent.com/27843274/170637577-868d7bf5-5565-449b-bef8-fc23f35cecd4.png)
+
+![image](https://user-images.githubusercontent.com/27843274/170637637-f1b267a7-d3c4-40ba-bfc0-8682807f3b3b.png)
+
+------
+
+### Add check for post_types key [#33180](https://github.com/woocommerce/woocommerce/pull/33180)
+**_Workflow: WooCommerce Blocks**
+
+
+
+1. Install and active `Quadrat` theme. [https://en-gb.wordpress.org/themes/quadrat/](https://en-gb.wordpress.org/themes/quadrat/)
+2. Go on the page for adding a product (`/wp-admin/post-new.php?post_type=product`)
+3. Be sure that it is not raised the warning: `Warning: in_array() expects parameter 2 to be array, null given in /plugins/woocommerce/includes/admin/class-wc-admin-meta-boxes.php on line 279`
