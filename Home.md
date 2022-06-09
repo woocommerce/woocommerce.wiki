@@ -12,3 +12,5 @@ You may also be interested in referencing the following resources:
 | **[End-user Documentation](https://docs.woocommerce.com/)** | Docs for users, including documentation for extensions. |
 | **[The Development Blog](https://woocommerce.wordpress.com)** | Where we post about new features and work we're doing on core. |
 | **[How to contribute](https://github.com/woocommerce/woocommerce/blob/trunk/.github/CONTRIBUTING.md)** | How to contribute to WooCommerce core. |
+
+**Spotted a mistake or have a suggestion to improve the wiki?** Please [create a new issue](https://github.com/woocommerce/woocommerce/issues/new?assignees=&labels=type%3A+enhancement%2Cstatus%3A+awaiting+triage&template=2-enhancement.yml&title=[Enhancement]%20[WIKI]%3A+) describing the change you would like to see. Feel free to include any suggested text as a comment.
