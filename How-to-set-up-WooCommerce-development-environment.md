@@ -22,7 +22,7 @@ We also have [more in-depth documentation](https://github.com/woocommerce/woocom
 
 ## Troubleshooting
 
-## Build Out-of-memory Error
+### Build Out-of-memory Error
 
 _Note: Depending on your PHP settings, you may encounter an out-of-memory error similar to the following..._
 
