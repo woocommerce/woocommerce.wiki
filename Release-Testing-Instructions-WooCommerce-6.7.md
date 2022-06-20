@@ -8,7 +8,7 @@ WooCommerce 6.7 includes:
 
 
 
-###  Interactive Walkthrough - Spotlight Tour ([#33452](https://github.com/woocommerce/woocommerce/pull/33452), [#33268](https://github.com/woocommerce/woocommerce/pull/33268), [#33395](https://github.com/woocommerce/woocommerce/pull/33395), [#33400](https://github.com/woocommerce/woocommerce/pull/33400)))
+###  Interactive Walkthrough - Spotlight Tour ([#33452](https://github.com/woocommerce/woocommerce/pull/33452), [#33268](https://github.com/woocommerce/woocommerce/pull/33268), [#33395](https://github.com/woocommerce/woocommerce/pull/33395), [#33448](https://github.com/woocommerce/woocommerce/pull/33448), [#33400](https://github.com/woocommerce/woocommerce/pull/33400)))
 **_Workflow: WooCommerce Core_**
 
 
@@ -60,7 +60,22 @@ Note: please find a [recording](https://user-images.githubusercontent.com/278432
 9. Observe `wcadmin_walkthrough_product_completed` track
 
 
-**Scenario 4: Events are tracked successfully when creating a product from template using the new walkthrough (spotlight tour)**
+**Scenario 4: Spotlight tour is shown again after skipping it and reloading the page**
+1. Go to Tools > WCA Test Helper > Features
+2. Enable experimental-product-tour
+3. Go to Tools > WCA Test Helper > Experiments
+4. Add woocommerce_products_tour to treatment
+5. Go to WooCommerce > Home > Add my products > Start with a template > Physical product
+6. Observe that spotlight tour is displayed and dismiss it.
+7. Switch to the text tab for product description
+8. Reload the page
+9. Observe that spotlight tour is displayed again
+10. Click "next" button
+11. Switch to the Visual tab
+12. Observe that the spotlight tour is still shown and no typeError is shown in dev tools.
+
+
+**Scenario 5: Events are tracked successfully when creating a product from template using the new walkthrough (spotlight tour)**
 1. Enable `experimental-product-tour`
 2. Go to Tools > WCA Test Helper > Experiments
 3. Add `woocommerce_products_tour` to treatment
