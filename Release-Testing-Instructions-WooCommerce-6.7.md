@@ -4,7 +4,7 @@ WooCommerce 6.7 includes:
 
 
 ---
-# WooCommerce Blocks Updates [#33338](https://github.com/woocommerce/woocommerce/pull/33338), [#33514](https://github.com/woocommerce/woocommerce/pull/33514)
+# WooCommerce Blocks Updates ([#33338](https://github.com/woocommerce/woocommerce/pull/33338), [#33514](https://github.com/woocommerce/woocommerce/pull/33514))
 **_Workflow: WooCommerce Product Blocks_**
 
 
