@@ -4,7 +4,7 @@ WooCommerce 6.7 includes:
 
 
 ---
-# WooCommerce Blocks Updates [#33338](https://github.com/woocommerce/woocommerce/pull/33338)
+# WooCommerce Blocks Updates [#33338](https://github.com/woocommerce/woocommerce/pull/33338), [#33514](https://github.com/woocommerce/woocommerce/pull/33514)
 **_Workflow: WooCommerce Product Blocks_**
 
 
@@ -174,6 +174,73 @@ Zip file for testing: [woocommerce-gutenberg-products-block.zip](https://github.
 1. Have a payment method like Stripe or WooCommerce payments enabled.
 2. Go to checkout and try to place an order.
 3. The order is placed and payment is captured and highlighted in admin area.
+
+
+## Blocks 7.8.1
+
+
+Zip file for testing: [woocommerce-gutenberg-products-block.zip](https://github.com/woocommerce/woocommerce-blocks/files/8891266/woocommerce-gutenberg-products-block.zip)
+
+### Feature plugin and package inclusion in WooCommerce
+
+#### Fix PHP notice in Mini Cart when prices included taxes. ([6537](https://github.com/woocommerce/woocommerce-blocks/pull/6537))
+
+1. Go to _WooCommerce_ > _Settings_ and check _Enable tax rates and calculations_.
+2. Go to the _Tax_ tab in the settings and check _Yes, I will enter prices inclusive of tax_ and _Display prices during cart and checkout: Including tax_.
+3. Add the Mini Cart block to a post or page.
+4. Visit that post or page in the frontend, and verify there isn't a PHP notice.
+
+| Before                                                                                                                                    | After                                                                                                                                      |
+|-------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| ![Screenshot showing a PHP warning](https://user-images.githubusercontent.com/3616980/172639823-1b671ac0-58ea-4f4b-9b00-aa481d4acd72.png) | ![Screenshot showing no PHP warning](https://user-images.githubusercontent.com/3616980/172639911-7a1416fe-f49d-4c58-90b7-7e07637b1777.png) |
+
+
+## Blocks 7.8.2
+
+Zip file for testing: [woocommerce-gutenberg-products-block.zip](https://github.com/woocommerce/woocommerce-blocks/files/8938665/woocommerce-gutenberg-products-block.zip)
+
+### Feature plugin and package inclusion in WooCommerce
+
+#### Replace instances of wp_is_block_theme() with wc_current_theme_is_fse_theme(). ([6590](https://github.com/woocommerce/woocommerce-blocks/pull/6590))
+
+**Templates logic:**
+
+1. With a block theme.
+2. Go to Appearance > Editor and verify you can modify the WooCommerce templates: Products by Tag, Products by Category, Single Product or Product Catalog (don't test Product Search template yet).
+3. Do some smoke testing: make an edit, save it, go to the frontend and verify the change has been applied, restore the template, etc.).
+
+**Product Search template:**
+
+1. With a block theme.
+2. Go to Appearance > Editor and verify you can modify the Product Search Results template.
+3. Do some smoke testing: make an edit, save it, go to the frontend and verify the change has been applied, restore the template, etc.).
+
+**Mini Cart link:**
+
+1. With a block theme.
+2. In a post or page, add the Mini Cart block.
+3. In the sidebar, click on _Edit Mini Cart template part(opens in a new tab)_.
+4. Verify you land in the template part editor, editing the Mini Cart block.
+
+
+## Blocks 7.8.3
+
+Zip file for testing: [woocommerce-gutenberg-products-block.zip](https://github.com/woocommerce/woocommerce-blocks/files/8940643/woocommerce-gutenberg-products-block.zip)
+
+### Feature plugin and package inclusion in WooCommerce
+
+#### Fix images hidden by default in Product grid blocks after WC 6.6 update. ([6599](https://github.com/woocommerce/woocommerce-blocks/pull/6599))
+
+1. With WC core 6.5.1 and WC Blocks disabled, add a Handpicked Products block to a post or page.
+2. Hide the Product price and Product rating using the sidebar toggles.
+3. Publish the post or page.
+4. Update to WC core to 6.6.0.
+5. Notice the images are no longer visible.
+6. Enable WC Blocks (with this branch).
+7. Verify images are visible by default.
+8. Verify you can still toggle the images.
+
+
 ---
 
 # WooCommerce Core Updates
