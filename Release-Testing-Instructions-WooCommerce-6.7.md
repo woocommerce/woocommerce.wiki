@@ -122,7 +122,7 @@ Note: please find a [recording](https://user-images.githubusercontent.com/278432
 6. Ensure no warning is displayed here or within the `debug.log`
 
 
-###  Setup Wizard ([#33362](https://github.com/woocommerce/woocommerce/pull/33362))
+###  Setup Wizard ([#33362](https://github.com/woocommerce/woocommerce/pull/33362), [#33292](https://github.com/woocommerce/woocommerce/pull/33292))
 **_Workflow: WooCommerce Core_**
 
 
