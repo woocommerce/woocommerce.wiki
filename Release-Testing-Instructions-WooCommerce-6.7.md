@@ -212,7 +212,7 @@ array(
 3. Confirm the Pinterest has a "Built by WooCommerce" label
 
 
-###  Others ([#33219](https://github.com/woocommerce/woocommerce/pull/33219), [#33036](https://github.com/woocommerce/woocommerce/pull/33036), [#33164](https://github.com/woocommerce/woocommerce/pull/33164))
+###  Others ([#33219](https://github.com/woocommerce/woocommerce/pull/33219), [#33036](https://github.com/woocommerce/woocommerce/pull/33036), [#33164](https://github.com/woocommerce/woocommerce/pull/33164), [#33027](https://github.com/woocommerce/woocommerce/pull/33027), [#31417](https://github.com/woocommerce/woocommerce/pull/31417))
 **_Workflow: WooCommerce Core_**
 
 
@@ -237,6 +237,10 @@ array(
 3. Navigate to Analytics->Categories
 4. Make sure the categories and category names load as expected
 
+
+**Scenario 4: Navigation Exploratory Test**
+1. Enable the Navigation at `WooCommerce -> Settings -> Advanced -> Features`
+2. Perform brief exploratory testing in WooCommerce Admin to check that no errors appear as part of this new Navigation
 
 
 ###  Events tracking ([#33305](https://github.com/woocommerce/woocommerce/pull/33305), [#33400](https://github.com/woocommerce/woocommerce/pull/33400), [#33177](https://github.com/woocommerce/woocommerce/pull/33177))
