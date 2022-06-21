@@ -1,7 +1,7 @@
 WooCommerce 6.7 includes:
 - [WooCommerce Core Updates](#woocommerce-core-updates)
 
----
+---##
 
 ## WooCommerce Core Updates
 
@@ -162,7 +162,7 @@ Note: please find a [recording](https://user-images.githubusercontent.com/278432
 6. See it reflects on the front end.
 
 
-###  WC Admin ([#32728](https://github.com/woocommerce/woocommerce/pull/32728), [#33064](https://github.com/woocommerce/woocommerce/pull/33064), [#33241](https://github.com/woocommerce/woocommerce/pull/33241), [#33270](https://github.com/woocommerce/woocommerce/pull/33270))
+###  WC Admin ([#32728](https://github.com/woocommerce/woocommerce/pull/32728), [#33064](https://github.com/woocommerce/woocommerce/pull/33064), [#33241](https://github.com/woocommerce/woocommerce/pull/33241), [#33270](https://github.com/woocommerce/woocommerce/pull/33270), [#33434](https://github.com/woocommerce/woocommerce/pull/33434))
 **_Workflow: WooCommerce Core_**
 
 
@@ -210,6 +210,12 @@ array(
 1. Make sure `woocommerce_show_marketplace_suggestions` is set to `no` in **wp_options** table
 2. Navigate to http://your-site/wp-admin/admin.php?page=wc-admin&task=marketing
 3. Confirm the Pinterest has a "Built by WooCommerce" label
+
+
+**Scenario 5: Admin should be able to see the Payments settings without any issue**
+1. Install and activate the ["Paytm Payments"](https://wordpress.org/plugins/paytm-payments/) plugin
+2. Go to WC > Settings > Payments
+3. No fatal errors are found
 
 
 ###  Others ([#33219](https://github.com/woocommerce/woocommerce/pull/33219), [#33036](https://github.com/woocommerce/woocommerce/pull/33036), [#33164](https://github.com/woocommerce/woocommerce/pull/33164), [#33027](https://github.com/woocommerce/woocommerce/pull/33027), [#31417](https://github.com/woocommerce/woocommerce/pull/31417))
