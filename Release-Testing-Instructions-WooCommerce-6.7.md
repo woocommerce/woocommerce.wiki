@@ -32,17 +32,6 @@ Zip file for testing: [woocommerce-gutenberg-products-block.zip](https://github.
 3. Verify product price and product summary are not bold.
 4. Verify there are no regressions in the All Products block and in the Shop page.
 
-#### Fix an issue where the Cart & Checkout could have some of the locked inner blocks removed. ([6419](https://github.com/woocommerce/woocommerce-blocks/pull/6419))
-
-1. Install WordPress beta tester plugin and update to WP 6.0.
-2. Go to the Cart page in the editor.
-3. Click on list view.
-4. Try to unlock every inner block with a padlock icon next to it. This should not be possible.
-5. Try to delete any of the inner blocks with a padlock next to it. This should not be possible.
-6. Go to the Checkout page in the editor.
-7. Try to unlock every inner block with a padlock icon next to it (except Order Note block, this is locked for moving, but not for removing). This should not be possible.
-8. Try to delete any of the inner blocks with a padlock next to it. This should not be possible.
-
 
 ## Blocks 7.8.0
 
