@@ -347,7 +347,7 @@ Note: please find a [recording](https://user-images.githubusercontent.com/278432
 6. See it reflects on the front end.
 
 
-###  WC Admin ([#32728](https://github.com/woocommerce/woocommerce/pull/32728), [#33064](https://github.com/woocommerce/woocommerce/pull/33064), [#33241](https://github.com/woocommerce/woocommerce/pull/33241), [#33270](https://github.com/woocommerce/woocommerce/pull/33270), [#33434](https://github.com/woocommerce/woocommerce/pull/33434))
+###  WC Admin ([#33064](https://github.com/woocommerce/woocommerce/pull/33064), [#33241](https://github.com/woocommerce/woocommerce/pull/33241), [#33270](https://github.com/woocommerce/woocommerce/pull/33270), [#33434](https://github.com/woocommerce/woocommerce/pull/33434))
 **_Workflow: WooCommerce Core_**
 
 **Scenario 1: Order/product count should be correct even when order status changes or product stock is set to zero**
