@@ -187,8 +187,8 @@ Zip file for testing: [woocommerce-gutenberg-products-block.zip](https://github.
 2. Hide the Product price and Product rating using the sidebar toggles.
 3. Publish the post or page.
 4. Update WC core to 6.7.0.
-7. Verify images are visible by default.
-8. Verify you can still toggle the images.
+5. Verify images are visible by default.
+6. Verify you can still toggle the images.
 
 
 ---
