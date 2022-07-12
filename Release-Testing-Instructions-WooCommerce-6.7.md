@@ -358,12 +358,13 @@ Note: please find a [recording](https://user-images.githubusercontent.com/278432
 
 
 **Scenario 2: Navigation nudge note should not be added when while using the previous WC navigation**
-1. Do not enable the new navigation
-2. Visit the homescreen
-3. Make sure the navigation note ("You now have access to the WooCommerce navigation") is not added
+1. Make sure you don't update to 6.7 but you directly install 6.7 from scratch (a new fresh site might be needed for this)
+2. Do not enable the new navigation
+3. Visit the homescreen
+4. Make sure the navigation note ("You now have access to the WooCommerce navigation") is not added
 
 
-**Scenario 3: Navigation nudge note should not be added when while using the previous WC navigation**
+**Scenario 3: "Built by WooCommerce" label should be added to Pinterest**
 1. Make sure `woocommerce_show_marketplace_suggestions` is set to `no` in **wp_options** table
 2. Navigate to http://your-site/wp-admin/admin.php?page=wc-admin&task=marketing
 3. Confirm the Pinterest has a "Built by WooCommerce" label
