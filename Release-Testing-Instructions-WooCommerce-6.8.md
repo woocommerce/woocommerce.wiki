@@ -4,7 +4,7 @@ WooCommerce 6.8 includes:
 
 ## WooCommerce Blocks Updates:
 
-### Blocks Release 8.0.0:
+### Blocks Release 8.0.0: ([download](https://github.com/woocommerce/woocommerce-blocks/releases/download/v8.0.0/woo-gutenberg-products-block.zip))
 
 #### Enhancements: 
 
