@@ -1,6 +1,6 @@
 WooCommerce 6.8 includes:
-- WooCommerce Blocks Updates
-- WooCommerce Core Updates
+- [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.8#woocommerce-blocks-updates)
+- [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-6.8#woocommerce-core-updates)
 
 ## WooCommerce Blocks Updates:
 
