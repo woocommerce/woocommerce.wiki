@@ -78,7 +78,7 @@ WooCommerce 6.8 includes:
 2. Make sure you have `archive-product.html` in your theme's templates directory
 3. Notice the `archive-product.html` template shows the correct title and description.
 
-### Blocks Release 8.0.0: ([download](https://github.com/woocommerce/woocommerce-blocks/releases/download/v8.0.0/woo-gutenberg-products-block.zip))
+### Blocks Release 7.9.0: ([download](https://github.com/woocommerce/woocommerce-blocks/files/8950815/woocommerce-gutenberg-products-block.zip))
 
 ### Disable page scroll when Mini Cart drawer is open. (https://github.com/woocommerce/woocommerce-blocks/pull/6532)
 
