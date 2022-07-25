@@ -585,3 +585,11 @@ For each test case, please delete all the shipping zones and woocommerce_admin_c
 1. Set currency in wp-admin / Woo Settings
 2. Ensure store is set to Denmark, and set to use DKK as the currency.
 2. Check Frontend Displaying in Product, Cart, Checkout.  Should show `kr` as the short symbol
+
+### [Fix unusable historical import](https://github.com/woocommerce/woocommerce/pull/34054#)
+#34054
+
+1. Go to Analytics -> Settings
+2. Open browser inspector
+3. Refresh
+4. Observe request to /reports/import/totals
