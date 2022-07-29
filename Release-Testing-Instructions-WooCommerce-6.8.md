@@ -145,7 +145,7 @@ WooCommerce 6.8 includes:
 ### Fix additional payment task name #33727
 
 1. Onboard to WooCommerce from a WCPay eligible country (select United States during setup for the location of your store)
-2. Install WCPay
+2. Install WCPay during the OBW
 3. Set up WCPay
 4. Go to WooCommerce Home
 5. Observe that `Set up additional payment options` task is displayed.
