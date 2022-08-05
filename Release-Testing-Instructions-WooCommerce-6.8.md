@@ -400,18 +400,7 @@ On WC > Settings > Payments, make sure that this text is not untranslated when E
 8. You should not see step 4 as you're already connected.
 
 ![](https://user-images.githubusercontent.com/4723145/176080295-31151279-6670-44fa-850b-4eba8712c56a.jpg)
-![](https://user-images.githubusercontent.com/4723145/176080302-98241a8e-fb04-41d7-b196-93f25becce85.jpg)
-
-### Update review shipping options task complete logic #33650
-
-1. Set `woocommerce_admin_created_default_shipping_zones` option to yes
-2. Enable the `shipping-smart-defaults` feature via WCA Test helper.
-3. Go to `Woocommerce > Home`
-4. Observe that `Review Shipping Options` task is displayed
-5. Click on `Review Shipping Options` task
-6. Should be redirected to shipping settings page
-7. Go to `Woocommerce > Home`
-8. Observe that Review Shipping Options task is marked as completed.
+![](https://user-images.githubusercontent.com/4723145/176080302-98241a8e-fb04-41d7-b196-93f25becce85.jpg)R
 
 ### Add new flow shipping recommendation task #33620
 
