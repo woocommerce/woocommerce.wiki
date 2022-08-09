@@ -1,29 +1,30 @@
 <!-- DOCTOC SKIP -->
 <h1>Commands</h1>
 <ul><li><a href="#wc-shop_coupon">wc shop_coupon</a></li>
-<li><a href="#wc-customer_download">wc customer_download</a></li>
-<li><a href="#wc-customer">wc customer</a></li>
-<li><a href="#wc-order_note">wc order_note</a></li>
-<li><a href="#wc-shop_order_refund">wc shop_order_refund</a></li>
-<li><a href="#wc-shop_order">wc shop_order</a></li>
-<li><a href="#wc-product_attribute_term">wc product_attribute_term</a></li>
-<li><a href="#wc-product_attribute">wc product_attribute</a></li>
-<li><a href="#wc-product_cat">wc product_cat</a></li>
-<li><a href="#wc-product_review">wc product_review</a></li>
-<li><a href="#wc-product_shipping_class">wc product_shipping_class</a></li>
-<li><a href="#wc-product_tag">wc product_tag</a></li>
-<li><a href="#wc-product">wc product</a></li>
-<li><a href="#wc-product_variation">wc product_variation</a></li>
-<li><a href="#wc-setting">wc setting</a></li>
-<li><a href="#wc-shipping_zone">wc shipping_zone</a></li>
-<li><a href="#wc-shipping_zone_location">wc shipping_zone_location</a></li>
-<li><a href="#wc-shipping_zone_method">wc shipping_zone_method</a></li>
-<li><a href="#wc-tax_class">wc tax_class</a></li>
-<li><a href="#wc-tax">wc tax</a></li>
-<li><a href="#wc-webhook_delivery">wc webhook_delivery</a></li>
-<li><a href="#wc-webhook">wc webhook</a></li>
-<li><a href="#wc-shipping_method">wc shipping_method</a></li>
-<li><a href="#wc-payment_gateway">wc payment_gateway</a></li>
+	<li><a href="#wc-customer_download">wc customer_download</a></li>
+	<li><a href="#wc-customer">wc customer</a></li>
+	<li><a href="#wc-order_note">wc order_note</a></li>
+	<li><a href="#wc-shop_order_refund">wc shop_order_refund</a></li>
+	<li><a href="#wc-shop_order">wc shop_order</a></li>
+	<li><a href="#wc-product_attribute_term">wc product_attribute_term</a></li>
+	<li><a href="#wc-product_attribute">wc product_attribute</a></li>
+	<li><a href="#wc-product_cat">wc product_cat</a></li>
+	<li><a href="#wc-product_review">wc product_review</a></li>
+	<li><a href="#wc-product_shipping_class">wc product_shipping_class</a></li>
+	<li><a href="#wc-product_tag">wc product_tag</a></li>
+	<li><a href="#wc-product">wc product</a></li>
+	<li><a href="#wc-product_variation">wc product_variation</a></li>
+	<li><a href="#wc-setting">wc setting</a></li>
+	<li><a href="#wc-shipping_zone">wc shipping_zone</a></li>
+	<li><a href="#wc-shipping_zone_location">wc shipping_zone_location</a></li>
+	<li><a href="#wc-shipping_zone_method">wc shipping_zone_method</a></li>
+	<li><a href="#wc-tax_class">wc tax_class</a></li>
+	<li><a href="#wc-tax">wc tax</a></li>
+	<li><a href="#wc-webhook_delivery">wc webhook_delivery</a></li>
+	<li><a href="#wc-webhook">wc webhook</a></li>
+	<li><a href="#wc-shipping_method">wc shipping_method</a></li>
+	<li><a href="#wc-payment_gateway">wc payment_gateway</a></li>
+	<li><a href="#wc-com">wc com</a></li>
 </ul>
 <h2>wc shop_coupon</h2>
 <h3>wc shop_coupon list</h3>
@@ -1847,3 +1848,42 @@
 <p>Payment gateway settings.</p>
 <h4>--porcelain</h4>
 <p>Output just the id when the operation is successful.</p>
+<h2>wc com</h2>
+<p>The `com` command allows interacting with the WooCommerce.com marketplace via CLI. Connecting to the marketplace via _WooCommerce > Extensions > My Subscriptions_ in your WooCommerce store is required.</p>
+<h3>wc com extension list</h3>
+<p>Gets a list of extensions available for the store from the marketplace.</p>
+<h4>--format</h4>
+<p>Render output in a particular format.<br>
+---<br>
+default: table<br>
+options:<br>
+– table<br>
+– csv<br>
+– json<br>
+– yaml<br>
+---</p>
+<h4>--fields</h4>
+<p>Limit the output to specific object fields.<br/>
+---<br>
+default: all<br>
+options:<br>
+– product_slug<br>
+– product_name<br>
+– auto_renew<br>
+– expires_on<br>
+– expired<br>
+– sites_max<br>
+– sites_active<br>
+– maxed<br>
+---</p>
+<h3>wc com extension install &lt;extension&gt;</h3>
+<h4>--extension</h4>
+<p>Install one plugin from the available extensions.Accepts a plugin slug</p>
+<h4>--force</h4>
+<p>If set, the command will overwrite any installed version of the extension without prompting for confirmation.</p>
+<h4>--activate</h4>
+<p>If set, after installation, the plugin will activate it.</p>
+<h4>--activate-network</h4>
+<p>If set, the plugin will be network activated immediately after installation </p>
+<h4>--insecure</h4>
+<p>Retry downloads without certificate validation if TLS handshake fails. Note: This makes the request vulnerable to a MITM attack.</p>
