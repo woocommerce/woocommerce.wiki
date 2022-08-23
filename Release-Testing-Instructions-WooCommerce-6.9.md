@@ -27,5 +27,4 @@ WooCommerce 6.9 includes:
 3. Make sure you have `archive-product.html` in your theme's templates directory.
 4. Notice the templates shows the correct title and description and not the file name like e.g. `archive-product.html`.
 
----
 ## WooCommerce Core Updates
