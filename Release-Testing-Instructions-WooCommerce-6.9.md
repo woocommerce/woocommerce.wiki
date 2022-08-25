@@ -571,7 +571,7 @@ The two copy actions should create a new product with the `- Copy` tagged on to 
 2. Head over to **WooCommerce > Categories**, click on the number next to the category
 3. Once you are on the category products dashboard, click on the **Sorting** link at the top
 4. Drag products to reorder them
-5. Refresh the page and notice the changes are not saved
+5. Refresh the page and notice the changes are saved.
     https://user-images.githubusercontent.com/3696121/131747478-a50fe0aa-e117-48a6-a34e-5fe5fc267090.mp4
 
 #### Demo
