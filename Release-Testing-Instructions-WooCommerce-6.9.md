@@ -27,6 +27,297 @@ WooCommerce 6.9 includes:
 3. Make sure you have `archive-product.html` in your theme's templates directory.
 4. Notice the templates shows the correct title and description and not the file name like e.g. `archive-product.html`.
 
+### WooCommerce Blocks 8.1.0-8.3.1 [#34359](https://github.com/woocommerce/woocommerce/pull/34359)
+
+#### Blocks [8.1.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/810.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+##### Update WooCommerce block template descriptions. ([6667](https://github.com/woocommerce/woocommerce-blocks/pull/6667))
+
+1. Activate a block theme, like Twenty Twenty-Two.
+2. Open the Appearance > Editor (Beta).
+3. Using the dropdown arrow next to the Template name, select the Browse all templates button.
+4. Confirm the following updated WooCommerce templates' descriptions:
+    - Single Product: Displays a single product.
+    - Product Catalog: Displays your products.
+    - Products by Category: Displays products filtered by a category.
+    - Products by Tag: Displays products filtered by a tag.
+    - Product Search Results: Displays search results for your store.
+
+##### Add filter URL support to filter blocks when filtering for All Products block. ([6642](https://github.com/woocommerce/woocommerce-blocks/pull/6642))
+
+For each filter block (by Price, by Attribute, by Stock and Active filters) ensure:
+
+1. No regression when used with PHP templates.
+2. The URL is updated when checking or unchecking filters.
+3. For filter blocks using the filter button, the URL is updated after clicking the filter button.
+4. With the updated URL, all selected filters are set correctly after reloading the page. Filter blocks with or without the filter button should work the same.
+5. Removing the filter from the Active Filters block should update the URL and the corresponding filter block.
+
+##### Add: Allow choosing between single and multiple sections. ([6620](https://github.com/woocommerce/woocommerce-blocks/pull/6620))
+
+1. Edit a page containing an attribute filter block.
+2. See no "Attempt block recovery" button for that block.
+3. Select that attribute filter block, and see the new setting "Allow selecting multiple options?" set to "Multiple by default".
+4. Switch that setting to Single. See the Query Type setting disappear.
+5. Switch back to Multiple. Set display style to Dropdown and query type to AND.
+6. Save the page.
+7. Visit the page on the front end, and see that we can select multiple attributes.
+
+##### Prevent Featured Product block from breaking when product is out of stock + hidden from catalog. ([6640](https://github.com/woocommerce/woocommerce-blocks/pull/6640))
+
+1. Add a Featured Product block to a page and save.
+2. Head to the product and set the product to Out of Stock.
+3. Under WooCommerce > Settings > Products > Inventory, check the box that says "Hide out of stock items from the catalog".
+4. Return to the page with your Featured Product block, select it, and select "Edit" to choose a new product to feature.
+5. Make sure the block can still be edited to choose a new product.
+
+##### Contrast improvement for checkout error messages when displayed over a theme's dark mode. ([6292](https://github.com/woocommerce/woocommerce-blocks/pull/6292))
+
+1. Use a theme that supports dark mode and enable it, e.g. Eksell.
+2. Create a test page and add the checkout block.
+3. Click on the checkout block and activate the option Style » Dark mode inputs in the sidebar.
+4. Save that test page and go to the frontend.
+5. Add a product to the cart and go to the test page with the checkout block.
+6. Clear all form fields, if they're pre-filled, and click on place order.
+7. See the error messages with sufficient color contrast.
+
+#### Blocks [8.1.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/820.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+##### Remove compatibility notice for Mini Cart block ([6803](https://github.com/woocommerce/woocommerce-blocks/pull/6803))
+
+0. Make sure you have a blocks theme active (like Twenty Twenty-Two).
+1. Clear the local storage of your browser.
+2. Add the Mini Cart block to the header template part.
+3. Don't see compatibility notice.
+4. Create a new page > Add the Cart block to that page.
+5. See the compatibility notice as normal.
+
+##### Add new icon for mini cart block ([6784](https://github.com/woocommerce/woocommerce-blocks/pull/6784))
+
+1. Make sure you have a blocks theme active (like Twenty Twenty-Two).
+2. Navigate to **Appearance > Editor (Beta)** and add a Mini Cart block somewhere in your site.
+3. Select the Mini Cart block in the editor and confirm the icon in the inserter and toolbar reflect the changes.
+
+| Before | After |
+| ------ | ----- |
+|  ![CleanShot 2022-07-28 at 14 57 58](https://user-images.githubusercontent.com/481776/181622493-d618649c-e9ee-4649-9e10-a2aed6737fc5.png)  |  ![CleanShot 2022-07-28 at 15 31 41](https://user-images.githubusercontent.com/481776/181622516-4bade22f-944a-488e-aacc-6094afa97efe.png)  |
+
+##### Fix: Replace DropdownSelector with FormTokenField from Gutenberg ([6647](https://github.com/woocommerce/woocommerce-blocks/pull/6647))
+
+1. Add the Filter Products by Attribute block and the All Products block into a post or page.
+2. Change the display type of Filter Products by Attribute to `Dropdown`.
+3. Ensure the block functions normally.
+4. Enable the Filter button, and ensure the block functions normally.
+
+##### Use the archive-product template to render product attributes pages ([6776](https://github.com/woocommerce/woocommerce-blocks/pull/6776))
+
+1. Make sure you have a blocks theme active (like Twenty Twenty-Two).
+2. Navigate to `Products` > `Attributes` and edit an existing one or create a new one.
+3. Click the `Enable Archives` option and save, go back.
+4. Click `Configure terms` next to your attribute.
+5. Hover over one of the terms and click the `View` link of one of the attributes.
+6. Check that the page is rendered with a header, a footer, and using a product grid.
+
+| Before | After |
+| ------ | ----- |
+| <img width="1338" alt="Screenshot 2022-07-27 at 16 38 51" src="https://user-images.githubusercontent.com/186112/181275852-03346db7-efa1-40bc-9e11-17d5c83fafe8.png"> | ![Screenshot 2022-07-27 at 16 38 41](https://user-images.githubusercontent.com/186112/181275933-3b712c54-1c6f-4578-8a25-659052cde175.png)|
+
+##### All Products block: Migrate to block.json ([6754](https://github.com/woocommerce/woocommerce-blocks/pull/6754))
+
+1. Add the All Products block to a post or page.
+2. Verify it works as before in the editor and the frontend and there are no errors.
+
+##### Start using block.json and convert to TS the Product by Category block ([6680](https://github.com/woocommerce/woocommerce-blocks/pull/6680))
+
+Test that there are no regressions compared with the previous `Products by Category` block version.
+
+1. Create a page and add a `Products by Category` block.
+2. Save the page and check it renders correctly the default config in the frontend.
+3. Edit the page again and make some changes to the block (hiding some content, changing columns number, ordering, etc.).
+4. Save the page and check it renders properly with the new config.
+
+##### Start using block.json and convert to TS the Product Best Sellers block ([6683](https://github.com/woocommerce/woocommerce-blocks/pull/6683))
+
+Test that there are no regressions compared with the previous `Product Best Sellers` block version.
+
+1. Create a page and add a `Product Best Sellers` block.
+2. Save the page and check it renders correctly the default config in the frontend.
+3. Edit the page again and make some changes to the block (hiding some content, changing columns number, ordering, etc.).
+4. Save the page and check it renders properly with the new config.
+
+##### Select the correct inner button for the "Featured Item" button to update its url ([6741](https://github.com/woocommerce/woocommerce-blocks/pull/6741))
+
+1. Create a new page and add a `Featured Product` block.
+2. Edit the block and select a different product.
+3. Make sure the button URL on the block is updated to the new product link.
+4. Duplicate the block and change the new block to a different product.
+5. Make sure the button URL on the block is updated to the new product link.
+6. Repeat 1-5 for the `Featured Category` block.
+
+##### Fix: navigate through Mini Cart contents with keyboard ([6731](https://github.com/woocommerce/woocommerce-blocks/pull/6731))
+
+1. In the site editor, add the Mini Cart block to your site header.
+2. Edit the Mini Cart template part and add an image in the inner contents.
+3. In the frontend, add some products to the Cart.
+4. With the keyboard, open the Mini Cart.
+5. With the <kbd>Tab</kbd> key try to navigate to the Mini Cart products.
+6. Notice you can focus the Mini Cart products inner elements.
+
+##### Fix: WooCommerce messages don't appear in block themes with Mini Cart block ([6728](https://github.com/woocommerce/woocommerce-blocks/pull/6728))
+
+1. Switch to a block theme (ie: Twenty Twenty-Two), add the Mini Cart block to the header, and go to a product page.
+2. Add the product to your cart.
+3. Notice the add to cart success message is shown on the top of the page.
+
+##### SearchListControl: Fix preserving case of original item ([6551](https://github.com/woocommerce/woocommerce-blocks/pull/6551))
+
+1. Add a “Hand-picked Products” block to your page.
+2. Type the name of one of your products with the incorrect case (e.g. if you have imported the sample data, type “hOoDiE”.
+3. Make sure all matching products appear on the list.
+4. Make sure all items on the list preserve their original case.
+
+
+| Before | After |
+| ------ | ----- |
+| <img width="747" alt="172268138-7445fbf1-ad25-4716-8b5a-ee4b463af54b" src="https://user-images.githubusercontent.com/1847066/173202016-249f5fe1-08f1-4ab9-aec5-18507c754d68.png"> |  ![Screenshot 2022-06-11 at 21 16 42](https://user-images.githubusercontent.com/1847066/173202019-aa3659e5-0dd4-454b-95bd-f2ead03ee40d.png) |
+
+
+#### Blocks [8.2.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/821.md#feature-plugin)
+
+##### Ensure onChange is set for radio buttons in `SavedPaymentMethodOptions` ([6825](https://github.com/woocommerce/woocommerce-blocks/pull/6825))
+
+1.  Install Stripe, set it up so you can use it at Checkout.
+2. Add items to your cart and go to checkout. Add a credit/debit card via stripe and choose `Save payment information to my account for future purchases.`
+3. Check out. Repeat step 2 once more with a different card number. **Ensure the new card you use ends in four different numbers than the first one!** You can see test cards here: <https://stripe.com/docs/testing>
+4. Add items to your cart and go to checkout a third time. This time ensure you can switch between saved cards.
+   <img width="662" alt="image" src="https://user-images.githubusercontent.com/5656702/182586601-d0cd308f-b8fa-45f3-9ce6-1b2f142d13c3.png">
+5. Check out successfully, and then go to the back end of your site. Go to the orders you made (WooCommerce -> Orders) and for each order check the payment method used (you'll need to follow this through to Stripe), and ensure the card number used matches the one you chose in the Checkout block. (Click the link on the order page)
+   <img width="880" alt="image" src="https://user-images.githubusercontent.com/5656702/182587320-4f8e511a-b4cc-4420-a91a-cb2732617183.png">
+
+#### Blocks [8.3.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/830.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+##### Enable the Cart and Checkout blocks when WooCommerce Blocks is bundled in WooCommerce Core. ([6805](https://github.com/woocommerce/woocommerce-blocks/pull/6805))
+
+**Cart Block**:
+
+1. In the Cart Block in the editor, ensure the shipping calculator is enabled.
+2. Enable coupons on your site (WooCommerce -> Settings -> General -> Enable the use of coupon codes) and add one.
+3. Add two shipping methods for different locations, e.g. two for USA and two for UK.
+4. Do not add items to your cart.
+5. Go to the Cart Block and ensure the empty cart is displayed.
+6. Add items to your cart and revisit the Cart Block.
+7. Enter your address in the shipping calculator, ensure the correct shipping prices are displayed based on your location.
+8. Enter a coupon and ensure it works, and the price is modified accordingly.
+9. Modify the quantities of items in your cart, ensure it works and the prices update properly.
+10. If you have express payments enabled and working, try checking out from the Cart Block using GPay or Apple pay.
+11. If you don't, hit proceed to checkout and ensure it works correctly.
+
+**Checkout Block**:
+
+1. Go to WooCommerce -> Settings -> Accounts & Privacy and enable ` Allow customers to create an account during checkout` and `Allow customers to log into an existing account during checkout`.
+2. Go to Checkout Block editor, select contact information block and enable `Allow shoppers to sign up for a user account during checkout`.
+3. Enable the Stripe payment method, COD, and cheque.
+4. Log out of the site then add items to your cart and go to the Checkout Block.
+5. Check the `create account` box when entering your details.
+6. Remove the coupon added in the Cart testing steps, and try re-adding it.
+7. Change shipping methods and ensure the prices update.
+8. Change address, ensure shipping prices update when the country changes.
+9. Leave some fields empty on the address form, ensure you get an error.
+10. Re-fill them and enter an invalid ZIP code. (Set country to UK and enter 234345 as the Postcode). Ensure you see an error at the top of the block.
+11. Correct the error (A valid one is `SW19 1AA` if in UK).
+12. Check out and ensure it works and the order is logged correctly.
+13. Ensure you received emails relating to your order (if using Local WP you can go to your site -> tools -> mailhog to check this).
+
+##### Refactor Product Categories block to use block.json. ([6875](https://github.com/woocommerce/woocommerce-blocks/pull/6875))
+
+**WooCommerce Blocks**:
+
+1. Add Product Categories List block as a widget (Appearance → Widgets)
+2. Open block settings
+3. Test block controls, save, and review if it still renders correctly in the frontend
+
+**WPCOM**:
+
+1. Add Product Categories List block as a widget (Appearance → Widgets)
+2. Open block settings
+3. Open Advanced and click on "Add new rule" under Visibility
+
+##### Add feedback box to the Cart & Checkout Inner Blocks in the inspector. ([6881](https://github.com/woocommerce/woocommerce-blocks/pull/6881))
+
+1. Go to the Cart and Checkout editor pages
+2. Select the Block and each of its inner blocks. You should notice the feedback box in the inspector.
+
+![image](https://user-images.githubusercontent.com/14235870/183031149-73a4bb4b-975a-4c9e-a82f-9241a61beb8a.png)
+
+##### Add notice to Cart and Checkout blocks' inspector controls which links to the list of compatible plugins. ([6869](https://github.com/woocommerce/woocommerce-blocks/pull/6869))
+
+1. Go to the editor, insert the Checkout block.
+2. Select it, verify you see the notice. Click through each and every inner block and ensure the notice displays for it.
+3. Dismiss the notice, click back through the inner blocks and ensure the notice is gone. Reload the page, ensure the notice is still gone.
+4. Go to the editor, insert the Cart block.
+5. Select it, verify you see the notice. Click through each and every inner block and ensure the notice displays for it.
+6. Dismiss the notice, click back through the inner blocks and ensure the notice is gone. Reload the page, ensure the notice is still gone.
+7. Clear local storage again.
+8. Go back to the Cart and Checkout blocks and ensure the notice is back.
+9. Create a new page. Add the Checkout Block. Select it and verify the sidebar contains the default warning:
+<img width="266" alt="image" src="https://user-images.githubusercontent.com/5656702/183895778-44d3d079-09a4-4806-9096-e80e2a46a318.png">.
+Verify the wording says **checkout**.
+10. Add the Cart Block, ensure the same notice appears but ensure it says **cart**.
+
+##### Add the ability to register patterns by adding them under the "patterns" folder and add the new "WooCommerce Filters" pattern. ([6861](https://github.com/woocommerce/woocommerce-blocks/pull/6861))
+
+1. Create a new page with the `All Products` block.
+2. Open the block inserter, go to the patterns tab, and select the WooCommerce category from the dropdown
+3. Make sure you see a pattern under that category named: `WooCommerce Filters`
+4. Click on it to insert it on the page.
+5. Check that all 4 filter blocks (by attribute, price, stock, and active filters) are added.
+6. Complete the filter by attribute by selecting one of them.
+7. Save the page and make sure all the filters are rendered on the front-end.
+
+##### Override the description to prevent infinite loop. ([6849](https://github.com/woocommerce/woocommerce-blocks/pull/6849))
+
+1. Make sure you are using a block theme (ie: Twenty Twenty Two).
+2. Go to Appearance > Editor > Templates.
+3. Click on Add New and select Single Item: Product.
+4. Select any product from the list (ie: Hoodie).
+5. In the template, add the Hand-picked Products block and select the same product.
+6. Visit that product page in the frontend and notice the correct product is selected.
+
+##### Update billing address when shipping address gets change in shipping calculator at Cart block. ([6823](https://github.com/woocommerce/woocommerce-blocks/pull/6823))
+
+1. Add a product to the cart and go to the Cart block.
+2. Add a new address with a valid zip code in the Shipping calculator, different from what you already used.
+3. Click on the Update button and wait for the update.
+4. Proceed to Checkout.
+5. In the Checkout block, see the new address for shipping being added to the Shipping address.
+6. Uncheck the checkbox for `Use same address for billing`.
+7. Look at the Billing address form and confirm it has the same address which was selected in the shipping calculator.
+
+##### Fix: Add font-weight controls to the Mini Cart block text. ([6760](https://github.com/woocommerce/woocommerce-blocks/pull/6760))
+
+1. Make sure you have a blocks theme active (like Twenty Twenty-Two).
+2. Navigate to Appearance > Editor (Beta) and add a Mini Cart block somewhere in your site.
+3. In the editor, select the Mini Cart block and, in the block settings, choose Font Weight under the Typography section.
+4. Adjust the font weight to something other than the Default.
+5. Confirm changes are present in the editor.
+6. Save changes and preview the frontend to confirm the changes have persisted.
+
+
+#### Blocks [8.3.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/831.md#feature-plugin-and-package-inclusion-in-woocommerce)
+
+##### Prevent unnecessarily showing the item names in a shipping package if it's the only package. ([6899](https://github.com/woocommerce/woocommerce-blocks/pull/6899))
+
+1. Set up shipping zones so you have multiple methods for your country (flat rate and free is fine) and a single method for a different country.
+2. Install the ["Multiple Packages for WooCommerce" plugin](https://wordpress.org/plugins/multiple-packages-for-woocommerce/)
+3. Navigate to WooCommerce -> Settings -> Multiple Packages
+4. Adjust the settings to work based on "Per Product"
+5. Add two items that require shipping to your cart.
+6. Go to the Cart block. Ensure you see the item name listed under each package.
+7. Remove one of the items, ensure the list of shipping options updates and does not include the item name.
+8. Change your address to one that only has a single shipping method. Repeat steps 5-7.
+9. Repeat 5-7 on the Checkout block too.
+
+
 ## WooCommerce Core Updates
 
 ### Fix store details fails to save store address after navigating back to the tab ([34426](https://github.com/woocommerce/woocommerce/pull/34426))
