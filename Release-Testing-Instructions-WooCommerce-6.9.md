@@ -236,12 +236,6 @@ Test that there are no regressions compared with the previous `Product Best Sell
 2. Open block settings
 3. Test block controls, save, and review if it still renders correctly in the frontend
 
-**WPCOM**:
-
-1. Add Product Categories List block as a widget (Appearance → Widgets)
-2. Open block settings
-3. Open Advanced and click on "Add new rule" under Visibility
-
 ##### Add feedback box to the Cart & Checkout Inner Blocks in the inspector. ([6881](https://github.com/woocommerce/woocommerce-blocks/pull/6881))
 
 1. Go to the Cart and Checkout editor pages
