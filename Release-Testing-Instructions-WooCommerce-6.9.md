@@ -82,9 +82,11 @@ For each filter block (by Price, by Attribute, by Stock and Active filters) ensu
 7. See the error messages with sufficient color contrast.
 
 **Before the contrast improvement**
+
 ![](https://user-images.githubusercontent.com/17236129/164450118-2652edf1-7b16-47c0-8d7c-df3a3f5f3404.png)
 
 **After the contrast improvement**
+
 ![](https://user-images.githubusercontent.com/17236129/164450213-051fd1f8-274c-46e3-9018-61fca6bc2d7b.png)
 
 
