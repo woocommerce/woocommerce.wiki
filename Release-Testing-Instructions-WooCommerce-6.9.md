@@ -81,6 +81,13 @@ For each filter block (by Price, by Attribute, by Stock and Active filters) ensu
 6. Clear all form fields, if they're pre-filled, and click on place order.
 7. See the error messages with sufficient color contrast.
 
+**Before the contrast improvement**
+![](https://user-images.githubusercontent.com/17236129/164450118-2652edf1-7b16-47c0-8d7c-df3a3f5f3404.png)
+
+**After the contrast improvement**
+![](https://user-images.githubusercontent.com/17236129/164450213-051fd1f8-274c-46e3-9018-61fca6bc2d7b.png)
+
+
 #### Blocks [8.1.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/820.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
 ##### Remove compatibility notice for Mini Cart block ([6803](https://github.com/woocommerce/woocommerce-blocks/pull/6803))
