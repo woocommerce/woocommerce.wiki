@@ -73,7 +73,7 @@ For each filter block (by Price, by Attribute, by Stock and Active filters) ensu
 
 ##### Contrast improvement for checkout error messages when displayed over a theme's dark mode. ([6292](https://github.com/woocommerce/woocommerce-blocks/pull/6292))
 
-1. Use a theme that supports dark mode and enable it, e.g. Eksell.
+1. Use a theme that supports dark mode and enable it, e.g. Eksell. You can do this by going to Appearance > Themes > Make sure Eksell is the active theme > Click 'Customize' in the Eksell theme > Colors > Scroll down to the setting `Enable Dark Mode Color Palette` and check it.
 2. Create a test page and add the checkout block.
 3. Click on the checkout block and activate the option Style » Dark mode inputs in the sidebar.
 4. Save that test page and go to the frontend.
