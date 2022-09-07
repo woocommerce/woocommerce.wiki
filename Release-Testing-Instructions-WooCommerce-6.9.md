@@ -6,28 +6,18 @@ WooCommerce 6.9 includes:
 ---
 ## WooCommerce Blocks Updates
 
-### WooCommerce Blocks 8.0.0 [#34021](https://github.com/woocommerce/woocommerce/pull/34021)
+### Blocks 8.3.2 [#34543](https://github.com/woocommerce/woocommerce/pull/34543)
 
-#### Enhancement: Footer Template Parts use now `<footer>` instead of `<div>` and Header uses `<header>` instead of `<div>`. ([6596](https://github.com/woocommerce/woocommerce-blocks/pull/6596))
+#### Fix Best Selling Products block ordering [(7025)](https://github.com/woocommerce/woocommerce-blocks/pull/7025)
 
-1. Go to a WooCommerce page and view the source.
-2. Check the header is wrapped in a `<header>` tag, not in a `<div>` tag.
-3. Check the footer is wrapped in a `<footer>` tag, not in a `<div>` tag.
+1. Place a test order on a product if you haven't done so already on your store. Make sure you mark this order as complete in WooCommerce > Orders after checkout.
+1. Create a page and add the best [best_selling_products] shortcode.
+1. Create a 2nd page and add Best Selling Products block.
+1. View the 1st page (the one that has the [best_selling_products] shortcode) on the frontend.
+1. View the 2nd page (the one that has the Best Selling Products block) on the frontend.
+1. Verify that the sorting of the items in these 2 pages are exactly the same. 
 
-#### Enhancement: Replace the ProductTag tax_query field to be the term_id instead of the id. ([6585](https://github.com/woocommerce/woocommerce-blocks/pull/6585))
-
-1. Create a page and add a `Products by Tag` block.
-2. Check that is rendered correctly in the editor.
-3. Save the page and check that is rendered correctly in the frontend.
-
-#### Fix: Ensure WooCommerce templates show correct titles. ([6452](https://github.com/woocommerce/woocommerce-blocks/pull/6452))
-
-1. Install and activate the [Extendable theme](https://wordpress.org/themes/extendable/).
-2. Go to `Appearance → Editor → Browse all templates`.
-3. Make sure you have `archive-product.html` in your theme's templates directory.
-4. Notice the templates shows the correct title and description and not the file name like e.g. `archive-product.html`.
-
-### WooCommerce Blocks 8.1.0-8.3.1 [#34359](https://github.com/woocommerce/woocommerce/pull/34359)
+### Blocks 8.1.0-8.3.1 [#34359](https://github.com/woocommerce/woocommerce/pull/34359)
 
 #### Blocks [8.1.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/810.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
@@ -311,8 +301,54 @@ Verify the wording says **checkout**.
 8. Change your address to one that only has a single shipping method. Repeat steps 5-7.
 9. Repeat 5-7 on the Checkout block too.
 
+### Blocks 8.0.0 [#34021](https://github.com/woocommerce/woocommerce/pull/34021)
+
+#### Enhancement: Footer Template Parts use now `<footer>` instead of `<div>` and Header uses `<header>` instead of `<div>`. ([6596](https://github.com/woocommerce/woocommerce-blocks/pull/6596))
+
+1. Go to a WooCommerce page and view the source.
+2. Check the header is wrapped in a `<header>` tag, not in a `<div>` tag.
+3. Check the footer is wrapped in a `<footer>` tag, not in a `<div>` tag.
+
+#### Enhancement: Replace the ProductTag tax_query field to be the term_id instead of the id. ([6585](https://github.com/woocommerce/woocommerce-blocks/pull/6585))
+
+1. Create a page and add a `Products by Tag` block.
+2. Check that is rendered correctly in the editor.
+3. Save the page and check that is rendered correctly in the frontend.
+
+#### Fix: Ensure WooCommerce templates show correct titles. ([6452](https://github.com/woocommerce/woocommerce-blocks/pull/6452))
+
+1. Install and activate the [Extendable theme](https://wordpress.org/themes/extendable/).
+2. Go to `Appearance → Editor → Browse all templates`.
+3. Make sure you have `archive-product.html` in your theme's templates directory.
+4. Notice the templates shows the correct title and description and not the file name like e.g. `archive-product.html`.
+
+
 
 ## WooCommerce Core Updates
+
+###  Enable WC Customizer panels in customize.php routes also for block themes [#34443](https://github.com/woocommerce/woocommerce/pull/34443)
+
+**With a classic theme (ie: Storefront)**
+
+1. Verify links to the Customizer are shown in the admin top bar and under Appearance (in the admin sidebar).
+2. Verify you can access the Customizer normally and modify settings under the WooCommerce panel.
+3. Verify once you save the settings and reload the page, they are persisted.
+
+**With a block theme (ie: Twenty Twenty Two)**
+
+1. Verify there are no links to the Customizer anywhere: not in the admin top bar neither under Appearance (in the admin sidebar).
+2. Verify you can access the Customizer if you write (`/wp-admin/customize.php` in the URL bar of your browser).
+3. Verify you can modify settings under the WooCommerce panel.
+3. Verify once you save the settings and reload the page, they are persisted.
+
+###  Update product task experiment names to re-run [#34495](https://github.com/woocommerce/woocommerce/pull/34495)
+
+1. Navigate to **Tools > WCA Test Helper > Experiments** and add `woocommerce_products_task_layout_card_v3`  to treatment
+2. Go to **WooCommerce > Home > Add products**
+3. Observe the [Card UI](![GOKsL3.png](https://user-images.githubusercontent.com/4509348/188791339-f3540520-0ed6-4274-95ee-6fd61c33a328.png)) is displayed
+1. Navigate to **Tools > WCA Test Helper > Experiments** and add `woocommerce_products_task_layout_card_v3`  to control and `woocommerce_products_task_layout_stacked_v3` to treatment
+2. Go to **WooCommerce > Home > Add products**
+3. Observe the [Stacked UI](![LJ79Wh.png](https://user-images.githubusercontent.com/4509348/188791338-5c18a1fb-153c-4492-96d3-fb88449ea555.png)) is displayed
 
 ###  Revert skip button changes on the OBW pages [#34455](https://github.com/woocommerce/woocommerce/pull/34455)
 
