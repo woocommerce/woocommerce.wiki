@@ -277,16 +277,6 @@ Verify the wording says **checkout**.
 6. Uncheck the checkbox for `Use same address for billing`.
 7. Look at the Billing address form and confirm it has the same address which was selected in the shipping calculator.
 
-##### Fix: Add font-weight controls to the Mini Cart block text. ([6760](https://github.com/woocommerce/woocommerce-blocks/pull/6760))
-
-1. Make sure you have a blocks theme active (like Twenty Twenty-Two).
-2. Navigate to Appearance > Editor (Beta) and add a Mini Cart block somewhere in your site.
-3. In the editor, select the Mini Cart block and, in the block settings, choose Font Weight under the Typography section.
-4. Adjust the font weight to something other than the Default.
-5. Confirm changes are present in the editor.
-6. Save changes and preview the frontend to confirm the changes have persisted.
-
-
 #### Blocks [8.3.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/831.md#feature-plugin-and-package-inclusion-in-woocommerce)
 
 ##### Prevent unnecessarily showing the item names in a shipping package if it's the only package. ([6899](https://github.com/woocommerce/woocommerce-blocks/pull/6899))
