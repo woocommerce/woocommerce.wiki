@@ -190,3 +190,33 @@ function render_xyz_metabox( $post_or_order_object ) {
 }
 
 ```
+
+## Declaring extension (in)compatible
+
+Once you examined the extension's code, you can declare whether it's compatible with HPOS or not. We've prepared an API to make this easy:
+
+```php
+
+use Automattic\WooCommerce\Internal\Features\FeaturesController;
+
+add_action( 
+    'init', 
+    FeaturesController::declare_compatibility( 'custom_order_tables', basename(__DIR__) )
+);
+
+```
+
+If you know your code doesn't support HPOS, you should declare incompatibility in the following way:
+```php
+
+use Automattic\WooCommerce\Internal\Features\FeaturesController;
+
+add_action( 
+    'init', 
+    FeaturesController::declare_compatibility( 'custom_order_tables', basename(__DIR__), false )
+);
+
+```
+
+To prevent problems, WooCommerce will warn users if they try to enable HPOS while any of the incompatible plugins are active. It will also display a warning in the Plugins screen to make sure people would know if extension is incompatible. 
+As many WordPress extensions aren't WooCommerce related, WC will only display this information for extensions that declare `WC tested up to` in their readme file.
