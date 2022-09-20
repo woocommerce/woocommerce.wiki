@@ -12,7 +12,6 @@ Blocks 8.4.0
 
 Blocks 8.5.0
 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/850.md)
-[Release post](https://developer.woocommerce.com/2022/09/13/woocommerce-blocks-8-5-0-release-notes/)
 
 ## WooCommerce Core Updates
 
