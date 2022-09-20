@@ -16,17 +16,22 @@ Blocks 8.5.0
 ## WooCommerce Core Updates
 
 ### [Use localised time when displaying order date.](https://github.com/woocommerce/woocommerce/pull/34687#top) #34687
+**_Slack Workflow: WooCommerce Core_**
+
 1. Make sure your site is on a timezone other than UTC +0.
 2. Go to the new order screen, and click on create to publish a new order (no need to add any details).
 3. Order created date will stay the same.
 
 ### [Set multichannel-marketing feature flag to true in core.json](https://github.com/woocommerce/woocommerce/pull/34683#top) #34683
+**_Slack Workflow: WooCommerce Marketplace_**
+
 1. Go to WooCommerce Settings > Advanced > Features page. You should see the new Marketing option checkbox, which should be disabled by default.
 ![](https://user-images.githubusercontent.com/417342/190235033-bf3dc552-523a-4d83-b7ff-a054782e72a9.png)
 2. Open another tab and go to the Marketing page: /wp-admin/admin.php?page=wc-admin&path=%2Fmarketing. You should see the normal marketing page.
 3. Check the new Marketing option checkbox and save, and then reload the Marketing page. You should see the new beta marketing page.
 
 ### [Feature integration: UI Revamp on Marketing Page](https://github.com/woocommerce/woocommerce/pull/34642#top) #34642
+**_Slack Workflow: WooCommerce Marketplace_**
 
 
 📹 Demo video : [https://user-images.githubusercontent.com/417342/181312100-54783465-b740-4546-b4e4-ba437c7c288b.mov](https://user-images.githubusercontent.com/417342/181312100-54783465-b740-4546-b4e4-ba437c7c288b.mov)
@@ -62,9 +67,8 @@ Blocks 8.5.0
 9. Install all the recommended extensions, and go back to the Marketing page. There should be no tabs. There should be an "empty" message.
 
 ### [Add: mobile app welcome modal and magic link](https://github.com/woocommerce/woocommerce/pull/34637#top) #34637
+**_Slack Workflow: WooCommerce Core Setup List**
 
-Should see the "Get WooCommerce mobile app" task in the next things tasklist
-![](https://user-images.githubusercontent.com/27843274/189815898-65761532-b49f-4154-826a-f38f6703d3f4.png)
 
 #### Guided Jetpack Installation flow
 1. Start with a WooCommerce install that does not have Jetpack installed, and do not include it if you complete the onboarding profiler. Completing the onboarding profiler is optional and should not affect the flow.
