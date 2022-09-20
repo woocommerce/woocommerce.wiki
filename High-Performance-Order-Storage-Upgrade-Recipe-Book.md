@@ -172,7 +172,7 @@ function add_xyz_metabox() {
 	add_meta_box(
 		'xyz',
 		'Custom Meta Box',
-		render_xyz_metabox,
+		'render_xyz_metabox',
 		$screen,
 		'side',
 		'high'
