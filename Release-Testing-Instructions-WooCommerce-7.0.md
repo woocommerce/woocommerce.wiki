@@ -6,6 +6,7 @@ WooCommerce 7.0 includes:
 ---
 ## WooCommerce Blocks Updates [#34654](https://github.com/woocommerce/woocommerce/pull/34654)
 **_Slack Workflow: WooCommerce Product Blocks_**
+
 Blocks 8.4.0
 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/840.md)
 
