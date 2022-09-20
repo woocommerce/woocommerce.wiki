@@ -1,0 +1,1 @@
+This page has moved. [Follow this link to find the new page](https://github.com/woocommerce/woocommerce/wiki/High-Performance-Order-Storage-Upgrade-Recipe-Book).
