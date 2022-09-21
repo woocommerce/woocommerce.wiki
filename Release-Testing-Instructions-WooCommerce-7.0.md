@@ -231,4 +231,16 @@ Confirm that FB is listed in the "Installed marketing extensions" section of the
 1. Create a downloadable/virtual product with a PDF file.
 1. From Woocommerce Settings > Products > Downloadable Products select Inline File Delivery
 1. Create a test purchase of the downloadable product
-1. Test download delivery to be delivered inline so they would open directly in the browser. 
+1. Test download delivery to be delivered inline so they would open directly in the browser.
+
+
+### [Reintroduce JITMs in the WC Admin](https://github.com/woocommerce/woocommerce/pull/34383#top) #34383
+**_Slack Workflow: WooCommerce Core_**
+
+![screenshot-fermarichal jurassic tube-2022 09 09-17_17_47](https://user-images.githubusercontent.com/1314156/189438616-0b8613a6-e06c-4f13-9447-e0760a76223a.png)
+
+1. Install WC on a connected Jetpack site.
+2. To be able to see a testing JITM, you'll need to add `&test_jitm=/1/` at the end of a WooCommerce URL. It will work on every WooCommerce page except for: `Products > Categories`, `Products > Tags`, `Products > Attributes`, and `Products > Reviews`. 
+3. Verify that the JITMs look good using the new navigation.
+4. They should look good also with different browser widths.
+5. Verify that they are not being shown in the Onboarding wizard.
