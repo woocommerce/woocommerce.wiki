@@ -304,3 +304,29 @@ https://user-images.githubusercontent.com/2240960/184427098-11d5ab38-c4ba-4a58-b
 4. Verify that clicking "store settings" in the label below the list price takes you to `wp-admin/admin.php?page=wc-settings&tab=tax`
 5. Verify that clicking "store settings" fires the `wcadmin_product_pricing_list_price_help_tax_settings_click` Tracks event
 
+
+### [Fix failing to update onboarding profile data for PHP 8](https://github.com/woocommerce/woocommerce/pull/34832#top) #34832
+**_Slack Workflow: WooCommerce Core_**
+
+**Test update industries**
+1. Using Atomic site (or site with PHP 8).
+1. Start OBW.
+1. Fill the Store address and click on Continue.
+1. Select any options from Industry tab.
+1. Click on Continue.
+1. Observe that "There was a problem updating your industries" notification should NOT displayed.
+
+**Test shipping task**
+1. Using Atomic site (or site with PHP 8).
+1. Complete the Onboarding setup wizard.
+1. Go to Woocommerce > Home
+1. Observe that "Shipping task" is displayed on Woocommerce > Home page after completing OBW.
+
+**Test saving the store address**
+* Using Atomic site (or site with PHP 8).
+* Complete the Onboarding setup wizard.
+* Start OBW.
+* Fill Store address and Email Address.
+* Click on Contiune.
+* Click on Store details header.
+* Observe that "Country/ Region" and "Email address" are saved properly
