@@ -195,18 +195,22 @@ Once you examined the extension's code, you can declare whether it's compatible 
 
 ```php
 
-add_action('before_woocommerce_init', function() {
-     \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', __FILE__, true);
- });
+if ( class_exists( '\Automattic\WooCommerce\Utilities\FeaturesUtil' ) ) {
+	add_action('before_woocommerce_init', function() {
+		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', __FILE__, true);
+	});
+}
 
 ```
 
 If you know your code doesn't support HPOS, you should declare incompatibility in the following way:
 ```php
 
-add_action('before_woocommerce_init', function() {
-     \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', __FILE__, false);
- });
+if ( class_exists( '\Automattic\WooCommerce\Utilities\FeaturesUtil' ) ) {
+	add_action('before_woocommerce_init', function() {
+		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', __FILE__, false);
+	});
+}
 
 ```
 
