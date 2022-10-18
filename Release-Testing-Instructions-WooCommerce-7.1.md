@@ -47,7 +47,7 @@ Video: [https://user-images.githubusercontent.com/13334210/193664590-cfc4f1ed-45
 ### [Fix onboarding wizard popover padding](https://github.com/woocommerce/woocommerce/pull/34896) #34896
 **_Slack Workflow: WooCommerce Core_**
 
-1. Use a site with WP 6.1
+1. Use a site with WP 6.1 (you can use the WordPress Beta Tester plugin for this)
 2. Go to OBW.
 3. Go to Product types step.
 4. Click on an info icon (i).
