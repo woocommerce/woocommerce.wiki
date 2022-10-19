@@ -73,22 +73,6 @@ https://user-images.githubusercontent.com/94531721/181192036-a3074b29-82c5-439c-
 - After:
 https://user-images.githubusercontent.com/4344253/192672052-be097f80-1746-486b-9cf1-7a3eb685aba0.mov
 
-### [Adding toolbar to the Image Gallery component](https://github.com/woocommerce/woocommerce/pull/34871) #34871
-**_Slack Workflow: WooCommerce Core_**
-
-1. Run storybook and browse to Image Gallery -> Basic story
-2. Enable console and view callback logs while testing basic functions:
-     - Drag and drop item
-     - Click item to reveal toolbar
-     - Toolbar -> move left
-     - Toolbar -> move right
-     - Toolbar -> drag item by handle
-     - Toolbar -> set item as cover image
-     - Toolbar -> replace item
-     - Toolbar -> remove item
-3. Ensure that you cannot drag/drop cover item or move with toolbar
-4. Ensure that you cannot move final item forward
-
 ### [Deploy spotlight product tour](https://github.com/woocommerce/woocommerce/pull/34859) #34859
 **_Slack Workflow: WooCommerce Core_**
 
