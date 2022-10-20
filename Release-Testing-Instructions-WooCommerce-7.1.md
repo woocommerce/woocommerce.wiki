@@ -201,7 +201,7 @@ add_action( 'admin_init', 'test_create_product_objects' );
 
 ![Image](https://user-images.githubusercontent.com/13334210/190249987-9226a1d7-70d9-4dd2-b53d-7fee8dd3f647.png)
 
-4. A Shipping class dropdown should list `No shipping class`, `Standard shipping` options and the other shipping classes you added in point 1.
+4. A Shipping class dropdown should list `No shipping class`, `Add new shipping class` options and the other shipping classes you added in point 1.
 
 ![Image](https://user-images.githubusercontent.com/13334210/190250988-c6d1f9cc-d54b-4c51-aacd-db1ec20ff17e.png)
 
