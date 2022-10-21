@@ -349,12 +349,8 @@ After:
 1. Visit the new product page `Products -> Add new (MVP)`
 2. Type in a product name and blur the input
 3. Note the SKU has been added in slug format to the SKU field
-4. Change the SKU to a bad format including non-alphanumeric characters and spaces
-5. Note the error
-6. Make a very long SKU (greater than 160 characters) and note the error
-7. Save and make sure the SKU persists on refresh
-8. Remove the product name so it's empty
-9. Blur the field and make sure the error appears
+4. Try to add/update the SKU value
+5. Check the new SKU value is persisted
 
 ### [Images Product management MVP 1.0](https://github.com/woocommerce/woocommerce/pull/34769) #34769
 **_Slack Workflow: WooCommerce Core_**
