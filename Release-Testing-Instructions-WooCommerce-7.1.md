@@ -135,7 +135,7 @@ Video: https://user-images.githubusercontent.com/13334210/192798656-9a5bacc3-bc3
 
 1. Enable the `new-product-management-experience` feature flag by using the WCA Test Helper (Tools > WCA Test Helper > Features) and refresh the page.
 2. Click the **Products > Add New (MVP)** button and notice the new attributes section
-3. It should look the same as the design here: 5sAIeTRd9Yp7nSCT33BAWz-fi-6823%3A312388 the only difference is that the add new button is disabled.
+3. It should look the same as the design here: [5sAIeTRd9Yp7nSCT33BAWz-fi-6823%3A312388](https://href.li/?https://www.figma.com/file/5sAIeTRd9Yp7nSCT33BAWz/?node-id=6823%3A312388) the only difference is that the add new button is disabled.
 4. Check that the link in the Section description links to [this documentation page](https://woocommerce.com/document/managing-product-taxonomies/#product-attributes) in a new tab.
 5. Save this Product and add some attributes using the old UI
 6. Refresh the page, the attributes empty state section should now be gone ( as this will be done as part of https://github.com/woocommerce/woocommerce/issues/34333 )
