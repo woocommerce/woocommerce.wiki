@@ -16,6 +16,12 @@ Blocks 8.7.0
 Blocks 8.7.1
 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/871.md)
 
+Blocks 8.7.3
+[Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/873.md)
+
+Blocks 8.7.4
+[Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/874.md)
+
 ## WooCommerce Core Updates
 
 ### [Add Tiktok to OBW grow list](https://github.com/woocommerce/woocommerce/pull/34953) #34953
