@@ -38,8 +38,8 @@ Visit the [Product CSV Importer and Exporter](https://docs.woocommerce.com/docum
 | `Visibility in catalog` | catalog_visibility | `visible` | Supported values: `visible`, `catalog`, `search`, `hidden` |
 | `Short description` | short_description | `This is a product.` |  |
 | `Description` | description | `This is more information about a product.` |  |
-| `Date sale price starts` | date_on_sale_from | `2013-06-07 10:53:15` | Date or leave blank. |
-| `Date sale price ends` | date_on_sale_to | `2013-06-07 10:53:15` | Date or leave blank. |
+| `Date sale price starts` | date_on_sale_from | `2013-06-07` | Date (start of day) or leave blank. |
+| `Date sale price ends` | date_on_sale_to | `2013-06-07` | Date (end of day) or leave blank. |
 | `Tax status` | tax_status | `taxable` | Supported values: `taxable`, `shipping`, `none` |
 | `Tax class` | tax_class | `standard` | Can use any existing tax class. |
 | `In stock?` | stock_status | `1` | 1 or 0 |
