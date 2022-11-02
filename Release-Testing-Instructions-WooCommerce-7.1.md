@@ -23,8 +23,7 @@ Blocks 8.7.4
 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/874.md)
 
 Blocks 8.7.5
-[Testing instructions]
-(https://github.com/woocommerce/woocommerce-blocks/blob/c3c31bdfc0f6518988a449e3d66f2d04345c2c85/docs/internal-developers/testing/releases/875.md)
+[Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/c3c31bdfc0f6518988a449e3d66f2d04345c2c85/docs/internal-developers/testing/releases/875.md)
 
 ## WooCommerce Core Updates
 
