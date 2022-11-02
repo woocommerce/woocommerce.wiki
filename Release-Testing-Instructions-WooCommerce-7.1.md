@@ -388,3 +388,4 @@ You need to test that the features page (WooCommerce - Settings - Advanced - Fea
 - Check this in different viewport sizes
 - Check all of this with different browsers
 - Check all of this with each style in TT3 (Appearance > Editor > Click on Styles (half moon icon to the top right) and switch to another one)
+![image](https://user-images.githubusercontent.com/2207451/197823191-114bcbd7-dda0-4748-b7e6-20dc654f31b0.png)
