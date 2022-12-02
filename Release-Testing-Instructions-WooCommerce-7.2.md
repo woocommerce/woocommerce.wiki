@@ -236,6 +236,8 @@ We should check if the banner still shows, it would look like this:
 
 ### Add filter hook handle_bulk_actions-woocommerce_page_wc-orders [#35442](https://github.com/woocommerce/woocommerce/pull/35442)
 
+** The WooCommerce Beta Tester plugin hasn't declared compatibility with HPOS, so use it to install the beta, RC or final release and then deactivate the plugin.  You should then be able to proceed with the steps below. **
+
 > First, in case handy, here is a quick reminder on how to enable HPOS, etc 💡
 - If necessary, start by running the WooCommerce ▸ Status ▸ Tools ▸ Create Custom Order Tables tool.
 - Then, visit WooCommerce ▸ Settings ▸ Advanced ▸ Features and enable High-Performance Order Storage.
