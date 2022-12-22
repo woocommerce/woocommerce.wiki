@@ -74,6 +74,14 @@ With a new site,
 
 <video src="https://user-images.githubusercontent.com/13334210/207671173-d5c0418f-ab45-43cc-9464-7a4f3935189d.mov"></video>
 
+### [Fix product tab to be shown on production build #35976](https://github.com/woocommerce/woocommerce/pull/35976)
+
+1. Navigate to the new product management experience (Products -> Add new (MVP))
+2. Click the various tabs in the header to navigate between product sections (General/Pricing/etc)
+3. Make sure that all content is shown and works as expected
+4. Narrow your viewport to make sure that the header placement works with various screen sizes
+5. Scroll down inside a given tab and then click another tab to make sure you're scrolled back to the top
+
 **Tab content (only MVP scope)**
 
 - General
@@ -652,8 +660,8 @@ If you wanted to re-test you can delete the `woocommerce_ces_product_mvp_ces_act
 1. Create an order in WP Admin.
 1. In WooCommerce > Orders, in the order list, hover on the status button of the order.
 1. Verify that you can see that order note in the tooltip:
-   ![see screen shot](https://d.pr/i/U6yDw6+)
-   ![img](https://d.pr/i/SLKzDa+)
+   ![see screen shot](![U6yDw6.png](https://user-images.githubusercontent.com/4509348/209173246-6a993aa3-206f-4efc-9802-966c7293ec2c.png)+)
+   ![img](![SLKzDa.png](https://user-images.githubusercontent.com/4509348/209173247-eaea9bb4-4abd-476c-ac53-5360cf96c1d6.png)+)
 
 ### [Add a confirmation modal when the user tries to navigate away with unsaved changes #35625](https://github.com/woocommerce/woocommerce/pull/35625)
 
