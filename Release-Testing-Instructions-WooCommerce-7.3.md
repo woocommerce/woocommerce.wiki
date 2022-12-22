@@ -72,7 +72,7 @@ With a new site,
 3. Then copy the id of your product and then visit `/wp-admin/admin.php?page=wc-admin&path=/product/{product_id}`. Replace the `{product_id}` string with your real id.
 4. Under `Options` tab and in the `Variations` section you should see the pagination component at the botton of the list if and only if the product has more than 25 variations and if the items per page is less than the total amount of variations.
 
-<video src="https://user-images.githubusercontent.com/13334210/207671173-d5c0418f-ab45-43cc-9464-7a4f3935189d.mov"></video>
+**Video:** https://user-images.githubusercontent.com/13334210/207671173-d5c0418f-ab45-43cc-9464-7a4f3935189d.mov
 
 ### [Fix product tab to be shown on production build #35976](https://github.com/woocommerce/woocommerce/pull/35976)
 
