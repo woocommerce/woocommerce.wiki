@@ -13,6 +13,10 @@ Blocks 9.1.0 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 
 Blocks 9.1.1 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/911.md)
 
+Blocks 9.1.2 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/912.md)
+
+Blocks 9.1.3 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/913.md)
+
 ## WooCommerce Core Updates
 
 ### [Remove redundant Pinterest listing from marketing task #36158](https://github.com/woocommerce/woocommerce/pull/36158)
