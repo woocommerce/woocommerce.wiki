@@ -268,11 +268,12 @@ after:
 
 **Test this using a Block and non-block theme**
 
-1. If you are testing a block theme, open the FSE editor and add the Mini Cart Block in the header, otherwise, open the widget area and put the Mini Cart in the footer. Save.
-2. Go to the frontend and add the product to the Cart. Be sure that on Mini Cart Block, any "notice" is visible on top.
-3. On the editor side, edit the product that you added and set it as out of stock. Save.
-4. On the frontend side, refresh the page. Go to the Cart page and see the notice.
-5. Open the Mini Cart block and be sure that the notice is visible. Please check on a WooCommerce page (`/shop`) and a WordPress page (in case of a default installation, the homepage is fine).
+1. Install [woocommerce-gutenberg-products-block.zip](https://github.com/woocommerce/woocommerce/files/10196073/woocommerce-gutenberg-products-block.zip)
+2. If you are testing a block theme, open the FSE editor and add the Mini Cart Block in the header, otherwise, open the widget area and put the Mini Cart in the footer. Save.
+3. Go to the frontend and add the product to the Cart. Be sure that on Mini Cart Block, any "notice" is visible on top.
+4. On the editor side, edit the product that you added and set it as out of stock. Save.
+5. On the frontend side, refresh the page. Go to the Cart page and see the notice.
+6. Open the Mini Cart block and be sure that the notice is visible. Please check on a WooCommerce page (`/shop`) and a WordPress page (in case of a default installation, the homepage is fine).
 
 | Theme                   | WooCommerce Page                                                                                               | WordPress Page                                                                                                 |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
