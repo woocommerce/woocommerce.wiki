@@ -268,7 +268,7 @@ after:
 
 **Test this using a Block and non-block theme**
 
-1. Install [woocommerce-gutenberg-products-block.zip](https://github.com/woocommerce/woocommerce/files/10196073/woocommerce-gutenberg-products-block.zip)
+1. Install [woocommerce-gutenberg-products-block.zip](https://github.com/woocommerce/woocommerce/files/10323915/woocommerce-gutenberg-products-block.zip)
 2. If you are testing a block theme, open the FSE editor and add the Mini Cart Block in the header, otherwise, open the widget area and put the Mini Cart in the footer. Save.
 3. Go to the frontend and add the product to the Cart. Be sure that on Mini Cart Block, any "notice" is visible on top.
 4. On the editor side, edit the product that you added and set it as out of stock. Save.
