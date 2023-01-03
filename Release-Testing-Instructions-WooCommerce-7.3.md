@@ -865,8 +865,8 @@ Some screenshots etc, in case helpful when trying to find some of the locations 
 7. Create a second variable product that uses that attribute for variations, this time with only one variation for 小
 8. Go to Status - Tools and run "Regenerate the product attributes lookup table", either for the entire table or for each of the products you just created.
 9. Go to the shop page, and verify that the widget shows correct information:
-
-![FilterByJapaneseSize2](https://user-images.githubusercontent.com/937723/186136107-ab4a1bb4-e4dc-4645-b9bd-cad4cc9771c2.png)
+   ![FilterByJapaneseSize2](https://user-images.githubusercontent.com/937723/186136107-ab4a1bb4-e4dc-4645-b9bd-cad4cc9771c2.png)
+1. Repeat this test on PHP 7.4.
 
 ### [Fix payment instruction location in on-hold email (#31880) #31886](https://github.com/woocommerce/woocommerce/pull/31886)
 
