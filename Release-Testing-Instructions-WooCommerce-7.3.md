@@ -349,21 +349,7 @@ after:
 ### [Add \_\_experimentalSelectControl suffix prop #35809](https://github.com/woocommerce/woocommerce/pull/35809)
 
 1. Go to `Products` > `Add new (MVP)`
-2. Verify the `Categories` select control renders properly
-
-### [Automatically show attributes in Variations #35807](https://github.com/woocommerce/woocommerce/pull/35807)
-
-1. Go to `Products` > `Add New` > `Product data` > `Attributes`
-2. Add a custom attribute by clicking on `Add custom attribute`. Also add a few `values`.
-3. Press `Save attributes`.
-4. Press `Variations`.
-5. You'll see an alert saying the number of variations that will be added.
-
-![Screenshot 2022-12-01 at 16 45 47](https://user-images.githubusercontent.com/1314156/205145717-9e95ba66-1284-4436-9c8e-48b221e22d1e.png)
-
-6. Verify that the attributes have been added correctly.
-
-![Screenshot 2022-12-01 at 16 48 13](https://user-images.githubusercontent.com/1314156/205145920-c3bf4cba-19be-4d67-ad26-c481888a46f5.png)
+2. Verify the `Categories` select control renders properly.
 
 ### [Create ProductForm component to merge duplicated UI #35783](https://github.com/woocommerce/woocommerce/pull/35783)
 
