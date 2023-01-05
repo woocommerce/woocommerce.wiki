@@ -1,0 +1,46 @@
+## Background
+
+In 2022, the end-to-end tests for WooCommerce Core were migrated from a [Puppeteer](https://github.com/puppeteer/puppeteer)/Jest-based setup to running in [Playwright](https://playwright.dev/) using Playwright's native test runner. There were a number of reasons for this migration:
+
+ - Increase the reliability/decrease the flakiness of the end-to-end test suite
+ - Simplify the code base, eliminate a good deal of boilerplate code in favour of built-in functions/conventions
+ - Speed up the test suite execution
+ - Position the test suite to use some of the advanced features available in Playwright (cross browser/device, visual testing)
+
+A fair amount of research was done on how tests could be migrated from Puppeteer directly to Playwright, but at the end of the day there were so many inter-dependencies between the test environment and various helper packages that had been written, we had to take a step back and re-engineer a lot of the test suite.
+
+## Approach
+
+The first step in the migration was installing the Playwright dependency in the WooCommerce monorepo and creating a basic test to ensure that all components were functioning as intended. One of the goals was to be as non-destructive as possible with the migration so that anybody depending on the existing end-to-end suite would still be able to make use of the Puppeteer framework that had been created. With that in mind, we opted to install Playwright alongside Puppeteer.
+
+```bash
+$ /plugins/woocommerce/tests/e2e/
+```
+
+Puppeteer tests and dependencies were kept in their original location.
+
+```bash
+$ /plugins/woocommerce/tests/e2e-pw
+```
+
+Playwright was installed in a new folder within the tests directory.
+
+A [standard installation](https://playwright.dev/docs/intro) of Playwright was performed:
+
+```bash
+$ pnpm dlx create-playwright
+```
+
+This creates a few files and folders automatically for you. `package.json` and `package-lock.json` are self-explanatory, and depending on your setup you may want to keep these or just make sure that you add `@playwright/test` as a dependency to your existing `package.json`.
+
+[playwright.config.js](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/tests/e2e-pw/playwright.config.js) (or `playwright.config.ts` if you picked TypeScript) is the key configuration file for your test suite. We'll go over a few of the options:
+
+- [globalSetup](https://github.com/woocommerce/woocommerce/blob/4c236bdc37a8a8be81efe988f48a240041a86379/plugins/woocommerce/tests/e2e-pw/playwright.config.js#L17) is (as the name suggests) a file that runs before the test suite executes. There's more details about the contents of this file below.
+- [globalTeardown](https://github.com/woocommerce/woocommerce/blob/4c236bdc37a8a8be81efe988f48a240041a86379/plugins/woocommerce/tests/e2e-pw/playwright.config.js#L18) similar to above, but this executes after all tests run.
+- [reporter](https://github.com/woocommerce/woocommerce/blob/4c236bdc37a8a8be81efe988f48a240041a86379/plugins/woocommerce/tests/e2e-pw/playwright.config.js#L22) lets you specify any number of report formatters (list, html, json). Enabling the HTML reporter is very useful for debugging and troubleshooting your tests.
+- [baseURL](https://github.com/woocommerce/woocommerce/blob/4c236bdc37a8a8be81efe988f48a240041a86379/plugins/woocommerce/tests/e2e-pw/playwright.config.js#L47) set the root URL for the web site you'll be testing.  
+- [stateDir](https://github.com/woocommerce/woocommerce/blob/4c236bdc37a8a8be81efe988f48a240041a86379/plugins/woocommerce/tests/e2e-pw/playwright.config.js#L49) used to save the authentication "states" for use during your tests. [One of the unique features of Playwright](https://playwright.dev/docs/auth) is that you can sign in as a registered user (in `global-setup`) and save that signed in state for re-use in all your tests.
+- [projects](https://github.com/woocommerce/woocommerce/blob/4c236bdc37a8a8be81efe988f48a240041a86379/plugins/woocommerce/tests/e2e-pw/playwright.config.js#L54) is where you can configure which browser(s)/configuration(s) you want to test against. Playwright supports Chrome, Safari and Firefox right out of the gates.
+
+[global-setup.js](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/tests/e2e-pw/global-setup.js) (or .ts) is where you can run a number of things before executing your tests.  If you need to populate the database, or "reset" a test site, this is a pretty good place to do it. `global-setup` is also a great place to sign in with any/all accounts you'll use during your test runs and save the authenticated state (so that you aren't wasting time signing in before individual tests).
+
