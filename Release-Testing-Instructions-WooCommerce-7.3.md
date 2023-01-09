@@ -5,7 +5,7 @@ WooCommerce 7.3 includes:
 
 ---
 
-## WooCommerce Blocks Updates [#36004](https://github.com/woocommerce/woocommerce/pull/36004)
+## WooCommerce Blocks Updates
 
 **_Slack Workflow: WooCommerce Product Blocks_**
 
@@ -16,6 +16,8 @@ Blocks 9.1.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 Blocks 9.1.2 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/912.md)
 
 Blocks 9.1.3 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/913.md)
+
+Blocks 9.1.4 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/a680ca27df0a9b88d6130137a90d698c12c906b7/docs/internal-developers/testing/releases/914.md)
 
 ## WooCommerce Core Updates
 
