@@ -19,6 +19,9 @@ Blocks 9.1.3 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 
 Blocks 9.1.4 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/a680ca27df0a9b88d6130137a90d698c12c906b7/docs/internal-developers/testing/releases/914.md)
 
+
+Blocks 9.1.5 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/5c157d2514f83cfcb2f98e67c0f2eeca1eb47a38/docs/internal-developers/testing/releases/915.md)
+
 ## WooCommerce Core Updates
 
 ### [Update country select control regex #36159](https://github.com/woocommerce/woocommerce/pull/36159)
