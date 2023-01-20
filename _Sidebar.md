@@ -15,6 +15,7 @@
 
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
+  - [7.4](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.4)
   - [7.3](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.3)
   - [7.2](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.2)
   - [7.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.1)
