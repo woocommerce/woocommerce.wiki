@@ -11,6 +11,7 @@
 - [Deprecation in core](Deprecation-in-core)
 - [Adding Actions and Filters](Adding-Actions-and-Filters)
 - [Common Issues](https://github.com/woocommerce/woocommerce/wiki/Common-Issues)
+- [Writing high-quality testing instructions](https://github.com/woocommerce/woocommerce/wiki/Writing-high-quality-testing-instructions)
 
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
