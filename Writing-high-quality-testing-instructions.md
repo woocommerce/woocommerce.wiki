@@ -18,7 +18,7 @@ Specifying what are the preconditions, action and validation can be quite benefi
 - The **action** lets us know the purpose of the test, in other words, it is the key to understanding what we need to test.
 - The **validation** stage lets us know what to expect when executing the test.
 
-In this context, we will refer to testing instructions as the tests we need to execute in order to validate that the changes delivered in a Pull Request or Release work as expected.
+In this context, we will refer to testing instructions as the tests we need to execute in order to validate that the changes delivered in a Pull Request or Release work as expected. This means the testing instructions could refer to a test or more, involving the happy path and potential edge cases.
 
 ## Flow to write good testing instructions
 1. **Outline the user flows** you want to cover.
