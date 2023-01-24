@@ -115,3 +115,43 @@ Before | After
 ![imatge](https://user-images.githubusercontent.com/3616980/209931185-9b0f625d-2cdc-4770-93a1-41b585a94078.png) | ![imatge](https://user-images.githubusercontent.com/3616980/209931164-e20902ee-07fa-4484-9c51-36bb6a562e83.png)
 
 7. Now repeat the steps above with [Storefront](https://wordpress.org/themes/storefront/), another classic theme (ie: [GeneratePress](https://wordpress.org/themes/generatepress/)), [Twenty Twenty-Two](https://wordpress.org/themes/twentytwentytwo/) and [Twenty Twenty-Three](https://wordpress.org/themes/twentytwentythree/).
+
+--
+
+### [Fix notices styling in Twenty Twenty-Three](https://github.com/woocommerce/woocommerce/pull/36475#top) #36475
+**_Slack Workflow: WooCommerce Core_**
+
+--
+
+### [Fix tax task showing as not completed after setting up tax](https://github.com/woocommerce/woocommerce/pull/36468#top) #36468
+**_Slack Workflow: WooCommerce Core Setup List_**
+
+1. In a new site, skip OBW
+2. Go to `WooCommerce > Home > Add tax rates`
+3. Do all the steps and connect the site
+4. Click on "Yes please" button when seeing "Jetpack and WooCommerce Tax can automate your sales tax calculations" texts.
+5. Observe that the tax task is marked as completed
+
+--
+
+### [Fix issue #34344 - Cannot edit replies to product reviews](https://github.com/woocommerce/woocommerce/pull/35888#top) #35888
+**_Slack Workflow: WooCommerce Core_**
+
+--
+
+### [Migrate Table component to TS](https://github.com/woocommerce/woocommerce/pull/36370#top) #36370
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+1. Setup a new site with WooCommerce 7.3
+2. Add some sample products and orders to the site
+3. Setup an additional site with WooCommerce 7.4
+2. Add some sample products and orders to this site
+5. Compare Analytics -> Products and Analytics -> Orders side by side and see if there are any differences between 7.3 and 7.4.
+
+--
+
+### [Fix/36530 settings tables styles](https://github.com/woocommerce/woocommerce/pull/36531#top) #36531
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+
