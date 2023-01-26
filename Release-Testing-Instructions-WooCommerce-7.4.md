@@ -2,6 +2,7 @@ WooCommerce 7.4 includes:
 
 - [WooCommerce Blocks Updates](#woocommerce-blocks-updates)
 - [WooCommerce Core Updates](#woocommerce-core-updates)
+- [WooCommerce Core Updates Added Jan 26](#woocommerce-core-updates-added-jan-26)
 - [WooCommerce New Product Editing Updates](#woocommerce-new-product-editing-updates)
 
 ---
@@ -154,7 +155,9 @@ Before | After
 ### [Fix/36530 settings tables styles](https://github.com/woocommerce/woocommerce/pull/36531#top) #36531
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
---
+---
+
+## WooCommerce Core Updates Added Jan 26
 
 ### [Add new filter to add additional clauses for SQL statement in Variations report](https://github.com/woocommerce/woocommerce/pull/36378#top) #36378
 **_Slack Workflow: WooCommerce Admin Start Manage_**
