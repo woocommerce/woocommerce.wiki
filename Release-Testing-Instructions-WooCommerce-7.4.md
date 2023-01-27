@@ -22,6 +22,7 @@ Blocks 9.3.0 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 Blocks 9.4.0 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/940.md)
 
 Blocks 9.4.1 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/941.md)
+
 ---
 
 ## WooCommerce Core Updates
