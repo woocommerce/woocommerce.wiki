@@ -84,3 +84,12 @@ In this section, you will see some real examples of testing instructions that ha
 
 #### Improvements
 ![Screen Shot on 2023-01-11 at 13-36-29 (1)](https://user-images.githubusercontent.com/45979455/213682597-8d06e638-35dd-4ff8-9236-63c6ec5d05b8.jpg)
+
+#### Before
+![Screenshot 2023-02-02 at 16 07 29](https://user-images.githubusercontent.com/45979455/216365611-b540a814-3b8f-40f3-ae64-81018b9f97fb.png)
+
+#### After
+![Screenshot 2023-02-02 at 16 22 31](https://user-images.githubusercontent.com/45979455/216366043-967e5daa-6a23-4ab8-adda-5f3082d1ebf7.png)
+
+#### Improvements
+![Screenshot 2023-02-02 at 16 09 24](https://user-images.githubusercontent.com/45979455/216366152-b331648d-bcef-443b-b126-de2621a20862.png)
