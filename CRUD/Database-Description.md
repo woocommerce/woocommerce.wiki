@@ -30,7 +30,7 @@ Since WooCommerce is a WordPress plugin, it makes use of many of the WordPress t
 
 Note that the posts tables is used by Custom Post Types, and WooCommerce uses those for products, coupons, and orders.
 
-WooCommerce also add some of it's own custom tables. These are listed below.
+WooCommerce also adds some of its own custom tables. These are listed below.
 
 ## Table Overview
 
