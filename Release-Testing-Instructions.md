@@ -2,6 +2,7 @@
 
 This document contains all the testing instructions for new features and enhancements that are added to each new release. 
 
+- [7.5](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.5)
 - [7.4](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.4)
 - [7.3](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.3)
 - [7.2](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.2)
