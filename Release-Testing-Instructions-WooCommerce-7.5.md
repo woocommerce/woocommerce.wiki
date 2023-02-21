@@ -69,28 +69,27 @@ Please tests the same steps (2-14) on the latest WP 6.2 version
 
 --
 ### [Add SlotFill for marketing overview screen](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36828) #36828
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
-1. Install marketing plugins such as [Google Listings & Ads](https://woocommerce.com/products/google-listings-and-ads/)
-1. Go to WooCommmerce > Marketing > Overview
-1. Observe the demo fill should look like the above screencap
-https://user-images.githubusercontent.com/4344253/218641327-2c9c0f85-7565-4857-93c2-291207bd8c51.mov
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Have “Grow your store” appear first in marketing task by default](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36826) #36826
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Disable product info in Status Widget when stock management is disabled](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36703) #36703
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Make state optional for BG and HU](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36701) #36701
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [FlexSlider legacy browser code clean-up](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36690) #36690
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
+
+1. Go to a Single Product Page with a desktop browser.
+1. Click on a slider image thumbnail different from the currently selected one and check if the slider changes images correctly.
+1. Use Left/Right arrow keys to check if the slider changes images correctly.
 
 --
 ### [Fixing issue preventing import products CES exit page from firing](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36656) #36656
@@ -106,19 +105,15 @@ https://user-images.githubusercontent.com/4344253/218641327-2c9c0f85-7565-4857-9
 
 --
 ### [Update default payment gateway list](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36550) #36550
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Add Channels card into Multichannel Marketing page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36541) #36541
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Code refactor on marketing components](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36540) #36540
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
---
-### [Add date sorting configuration for Analytics](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36492) #36492
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Update cart form quantity and coupon code input style](https://href.li/?https://github.com/woocommerce/woocommerce/pull/29122) #29122
