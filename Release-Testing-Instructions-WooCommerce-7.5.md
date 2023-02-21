@@ -65,7 +65,7 @@ Please tests the same steps (2-14) on the latest WP 6.2 version
 
 --
 ### [Switched matching of screen ID with the untranslated string.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36854) #36854
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Add SlotFill for marketing overview screen](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36828) #36828
@@ -97,15 +97,15 @@ Please tests the same steps (2-14) on the latest WP 6.2 version
 
 --
 ### [Remove opinionated styles from buttons in block themes so they inherit theme styles more accurately](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36651) #36651
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Show attribute creation form when there are no attributes](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36606) #36606
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Update default payment gateway list](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36550) #36550
-**_Slack Workflow: WooCommerce Core_**
+**_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
 ### [Add Channels card into Multichannel Marketing page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36541) #36541
@@ -117,7 +117,7 @@ Please tests the same steps (2-14) on the latest WP 6.2 version
 
 --
 ### [Update cart form quantity and coupon code input style](https://href.li/?https://github.com/woocommerce/woocommerce/pull/29122) #29122
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 1. Use Twenty Twenty One Theme
 1. Go to your WooCommerce cart.
