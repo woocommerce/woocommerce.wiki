@@ -24,11 +24,87 @@ Blocks 9.6.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 
 ### _When we link directly to a Pull Request, please use the testing instructions in that Pull Request. If it mentions something like "Load this branch" you can assume the release you are testing._
 
-### [Make sure attribute term dropdown adheres to sort order setting](https://github.com/woocommerce/woocommerce/pull/36047#top) #36047
+### [Fix inconsistent colors products task icons](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36889) #36889
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
-### [Fix product table dropdown on mobile](https://github.com/woocommerce/woocommerce/pull/36046#top) #36046
+### [Temporary remove free trial terms from Avalara tax task](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36888) #36888
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Add fills prop to useSlot return object to fix task list bugs in WP 6.2](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36887) #36887 Update Instructions********
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Remove Facebook/Meta from grow your store list](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36886) #36886
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Remove id column from experimental product import sample files](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36857) #36857
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Switched matching of screen ID with the untranslated string.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36854) #36854
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Update WooCommerce blocks package to 9.6.1](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36852) #36852
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Add SlotFill for marketing overview screen](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36828) #36828
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Have “Grow your store” appear first in marketing task by default](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36826) #36826
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Fix SelectControl and TreeControl styles](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36718) #36718
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Disable product info in Status Widget when stock management is disabled](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36703) #36703
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Make state optional for BG and HU](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36701) #36701
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Fixing issue preventing import products CES exit page from firing](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36656) #36656
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Remove opinionated styles from buttons in block themes so they inherit theme styles more accurately](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36651) #36651
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Add default value for backorders](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36607) #36607
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Show attribute creation form when there are no attributes](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36606) #36606
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Update default payment gateway list](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36550) #36550
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Add date sorting configuration for Analytics](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36492) #36492
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [add Iran country to get_country_locale method](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36491) #36491
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Enable new experience when new user selects “Physical product”](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36406) #36406
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Update cart form quantity and coupon code input style](https://href.li/?https://github.com/woocommerce/woocommerce/pull/29122) #29122
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
