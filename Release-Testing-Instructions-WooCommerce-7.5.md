@@ -33,31 +33,48 @@ Blocks 9.6.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 
 --
 ### [Temporary remove free trial terms from Avalara tax task](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36888) #36888
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
-### [Add fills prop to useSlot return object to fix task list bugs in WP 6.2](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36887) #36887 Update Instructions********
+### [Add fills prop to useSlot return object to fix task list bugs in WP 6.2](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36887) #36887
 **_Slack Workflow: WooCommerce Admin Start Manage_**
+
+1. Use WP 6.1.1.
+1. Start with OBW.
+1. Go to the "Product Types" step.
+1. Select all Product Type and Click Continue.
+1. Complete OBW.
+1. Go to Woocommerce > Home page
+1. Click on "Add to my store" option from Task list.
+1. Observe that it pops up a Would you like to add the following paid features to your store now? modal, instead of showing a blank page.
+1. Navigate to wp-admin/admin.php?page=wc-admin&task=payments&id=bacs
+1. Observe that the page shows the "Add your bank details" form.
+1. Go to WooCommerce > Home
+1. In the Home task list, click "Set up payments".
+1. Notice that the "Back" button text is "Set up payments".
+1. Observe that the button beside "Direct bank transfer" is labeled "Get started".
+
+Please tests the same steps (2-14) on the latest WP 6.2 version
+![image](https://user-images.githubusercontent.com/105309450/220418178-c5e76088-b823-4eb5-9d4b-afe39d84c8c4.png)
+![image](https://user-images.githubusercontent.com/105309450/220418209-51f4566b-133b-4a8c-a656-35f7c30bb8f8.png)
+![image](https://user-images.githubusercontent.com/105309450/220418228-2e94c64b-7ccf-41fc-beea-2ddfbd9c8ff2.png)
 
 --
 ### [Remove Facebook/Meta from grow your store list](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36886) #36886
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
---
-### [Remove id column from experimental product import sample files](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36857) #36857
-**_Slack Workflow: WooCommerce Admin Start Manage_**
+**_Slack Workflow: WooCommerce Core_**
 
 --
 ### [Switched matching of screen ID with the untranslated string.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36854) #36854
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
-### [Update WooCommerce blocks package to 9.6.1](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36852) #36852
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
---
 ### [Add SlotFill for marketing overview screen](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36828) #36828
 **_Slack Workflow: WooCommerce Admin Start Manage_**
+
+1. Install marketing plugins such as [Google Listings & Ads](https://woocommerce.com/products/google-listings-and-ads/)
+1. Go to WooCommmerce > Marketing > Overview
+1. Observe the demo fill should look like the above screencap
+https://user-images.githubusercontent.com/4344253/218641327-2c9c0f85-7565-4857-93c2-291207bd8c51.mov
 
 --
 ### [Have “Grow your store” appear first in marketing task by default](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36826) #36826
