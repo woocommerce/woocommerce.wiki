@@ -24,6 +24,10 @@ Blocks 9.6.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 
 ### _When we link directly to a Pull Request, please use the testing instructions in that Pull Request. If it mentions something like "Load this branch" you can assume the release you are testing._
 
+### [Product editor: disable the feature in advanced Settings.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36894) #36894
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
 ### [Fix inconsistent colors products task icons](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36889) #36889
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
@@ -60,15 +64,15 @@ Blocks 9.6.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
-### [Fix SelectControl and TreeControl styles](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36718) #36718
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
---
 ### [Disable product info in Status Widget when stock management is disabled](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36703) #36703
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
 ### [Make state optional for BG and HU](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36701) #36701
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [FlexSlider legacy browser code clean-up](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36690) #36690
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
@@ -80,10 +84,6 @@ Blocks 9.6.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
-### [Add default value for backorders](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36607) #36607
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
---
 ### [Show attribute creation form when there are no attributes](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36606) #36606
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
@@ -92,15 +92,15 @@ Blocks 9.6.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
+### [Add Channels card into Multichannel Marketing page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36541) #36541
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
+### [Code refactor on marketing components](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36540) #36540
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+--
 ### [Add date sorting configuration for Analytics](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36492) #36492
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
---
-### [add Iran country to get_country_locale method](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36491) #36491
-**_Slack Workflow: WooCommerce Admin Start Manage_**
-
---
-### [Enable new experience when new user selects “Physical product”](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36406) #36406
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
 --
