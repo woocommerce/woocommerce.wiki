@@ -43,6 +43,8 @@ Blocks 9.6.1 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 1. Start with OBW.
 1. Go to the "Product Types" step.
 1. Select all Product Type and Click Continue.
+1. Go to "Business Details" > "Free features"
+1. Uncheck "WooCommerce Payments" if it's included in business features
 1. Complete OBW.
 1. Go to Woocommerce > Home page
 1. Click on "Add to my store" option from Task list.
