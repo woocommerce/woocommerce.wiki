@@ -36,17 +36,7 @@ Feature plugins and experimental features are however subject to change and may 
 
 ## Roadmap
 
-Github is home to all things that we intend to build into core. A longer term roadmap is being hosted on Github Projects here: https://github.com/woocommerce/woocommerce/projects/3
-
-- Near-term projects are to be tackled in the next 3-6 months
-- Medium-term projects are to be done in the next 6-12 months
-- Long-term projects are at least a year away
-
-Items on the roadmap reflect when things will ship, not when development will begin. More details about an item should be added to the issue/card descriptions. Discussion on issues/cards is welcome.
-
-Non-issue cards on the roadmap will be converted to issues when development is being planned. 
-
-Milestones will only be created when a target date for the release is decided.
+If you'd like a better understanding of upcoming initiatives planned for future versions of WooCommerce, check out our [roadmap available on the developer site](https://developer.woocommerce.com/roadmap/).
 
 ## Feature requests
 
