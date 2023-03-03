@@ -32,7 +32,7 @@ Whenever possible, we're committed to ensure releases are non-breaking and fully
 
 If keeping backwards compatibility is not possible, the feature, the enhancement, or the bug fix will be scheduled for a future release, and we'll make every effort to announce the upcoming change ahead of time.
 
-Feature plugins and experimental features are however subject to change and may not be backwards compatible since these will be used at your own risk.
+Experimental features are subject to change and may not be backwards compatible. These features are opt-in, and must be enabled from `WooCommerce` > `Settings` > `Advanced` > `Features`.
 
 ## Roadmap
 
