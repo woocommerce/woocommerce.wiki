@@ -40,6 +40,6 @@ If you'd like a better understanding of upcoming initiatives planned for future 
 
 ## Feature requests
 
-You can [request new features on the ideas board](http://ideas.woocommerce.com/). Ideas which gain traction will be considered for core inclusion, or as extensions/services.
+You can [request new features on our features request page](https://woocommerce.com/feature-requests/woocommerce/). Ideas which gain traction will be considered for addition to our roadmap.
 
-If you'd like to contribute to a new idea thats great! You can chat to us and get validation on Slack or in the dev chats (these are announced on the [dev blog](https://woocommerce.wordpress.com/) and are bi-weekly).
+If you'd like to request code enhancements, such as few filters or actions, you can open up a [new enhancement request](https://github.com/woocommerce/woocommerce/issues/new?assignees=&labels=type%3A+enhancement%2Cstatus%3A+awaiting+triage&template=2-enhancement.yml&title=%5BEnhancement%5D%3A+) here on GitHub.
