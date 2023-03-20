@@ -20,16 +20,16 @@ TBD
 ### [Show message in Inventory tab for variable products](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37185) #37185
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
-[Show link to store settings when stock management is disabled](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37140) #37140
+### [Show link to store settings when stock management is disabled](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37140) #37140
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
-[Rename “Manage stock?” label to “Stock management”](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37135) #37135
+### [Rename “Manage stock?” label to “Stock management”](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37135) #37135
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
-[Fix duplicated global attribute](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37109) #37109
+### [Fix duplicated global attribute](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37109) #37109
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
-[Fix the ArrayUtil::get_value_or_default method](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37053) #37053
+### [Fix the ArrayUtil::get_value_or_default method](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37053) #37053
 **_Slack Workflow: WooCommerce Core_**
 
 Conduct exploratory testing of the following flows:
@@ -37,7 +37,7 @@ Conduct exploratory testing of the following flows:
 - The features page (WooCommerce - Settings - Advanced - Features)
 - The tools page (WooCommerce - Status - Tools)
 
-[Fix class name in ProductDownloadsServiceProvider](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37052) #37052
+### [Fix class name in ProductDownloadsServiceProvider](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37052) #37052
 **_Slack Workflow: WooCommerce Core_**
 
 (Note: this is a downloadable products regression to check that this tiny change didn't cause any issues in the main downloadable products flow):
