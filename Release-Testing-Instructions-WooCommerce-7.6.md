@@ -83,7 +83,119 @@ Conduct exploratory testing of the following flows:
 3. Add a new `Legacy Widget` block and inside the widget, select `Product list`
 4. Check apart from `Date`, `Price`, `Random` and `Sales`, you can also order by `Menu order`
 
+### [Update/use theme color for completed task strikethrough](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37001) #37001
+**_Slack Workflow: WooCommerce Core_**
 
+### [Moving currencyContext to currency package and updating references](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36959) #36959
+**_Slack Workflow: WooCommerce Admin Start Manage_**
 
+1. Open the [browser devtools console](https://developer.chrome.com/docs/devtools/open/#shortcuts)
+2. Run through the onboarding wizard and ensure currencies display properly and there are no relevant errors thrown
+3. Use [smooth generator](https://github.com/woocommerce/wc-smooth-generator) to add several dummy products and orders
+   1. To create products and orders wich WC Smooth Generator, head to `Tools > WooCommerce Smooth Generator` in the admin panel
+4. Conduct a brief exploratory testing session of the homescreen and ensure currencies display properly and there are no relevant errors thrown in the UI or the browser console
+5. Conduct a brief exploratory testing session of Analytics reports and ensure currencies display properly and there are no relevant errors thrown in the UI or the browser console
+
+### [Change Variations form shown in Variations tab when there are no variations created](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36957) #36957
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+### [Turn WC_Order::get_tax_location public](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36953) #36953
+**_Slack Workflow: WooCommerce Core_**
+
+### [Add existing global attribute layout](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36944) #36944
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+### [Fix: variations exported as draft were imported as draft](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36933) #36933
+**_Slack Workflow: WooCommerce Core_**
+
+### [Fix: can’t apply or remove a coupon whose code is “0”.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36924) #36924
+**_Slack Workflow: WooCommerce Core_**
+
+### [Fix blank screen is displayed during OBW when using WP5.9](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36903) #36903
+**_Slack Workflow: WooCommerce Core_**
+
+### [Product Importer: Ensure all products in the file get processed](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36839) #36839
+**_Slack Workflow: WooCommerce Core_**
+
+1. Download the test CSV file [here](https://gist.github.com/coreymckrill/ed2ba276bc97e4b8b97bb889c112b766). (The sample.csv file in this changeset won't work because the Ajax-powered importer works in batches of 30 rows, so the number of rows needs to be a multiple of 30 + 1.)
+2. Note that it has 211 data rows in it (not including the headings row).
+3. In WooCommerce 7.5, try importing the file:
+   1. Go to All Products > Import
+   2. Check the box to update existing products (this way the data rows won't actually be imported into your test site)
+   3. Continue and run the import
+4. You should see that 210 products were skipped, despite there being 211 products in the file.
+5. Now update to the WooCommerce 7.6 version that you are testing and go through the same process. This time it should correctly show that 211 products were skipped.
+
+### [Add a string encoding selector to the product importer](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36819) #36819
+**_Slack Workflow: WooCommerce Core_**
+
+### [Create spotlight on analytics revenue report](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36653) #36653
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+### [fix/#34200-need-to-add-space-between-author-image-and-meta](https://href.li/?https://github.com/woocommerce/woocommerce/pull/34994) #34994
+**_Slack Workflow: WooCommerce Core_**
+
+1. Go to `WooCommerce > Settings > Products` and make sure “Enable product reviews” is enabled
+2. Head to `Products > Add New` and add a new product
+3. Go to `Products > All Products` and open the details of the product you created in the previous step
+4. In that page, scroll down to the `Reviews` section and add a comment
+5. Check that the spacing between the avatar looks good, and the info is not attached to the image as it is in earlier versions (like WooCommerce 7.5)
+6. Head to `Product > Reviews` and check that the spacing looks good here too
+
+### [fix: payments recommendations pane wrong image size](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37259) #37259
+**_Slack Workflow: WooCommerce Core_**
+
+### [Remove the product block breadcrumbs and sidebar inspector](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37250) #37250
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+1. Install the WooCommerce Beta Tester plugin
+2. Head to `Tools > WCA Test Helper > Features` and enable the `new-product-management-experience` feature flag
+3. Navigate to the add new product page
+4. Verify that the blocks breadcrumbs (beneath the header and tabs) and the sidebar blocks inspector no longer appear (see image provided in the PR)
+
+### [Update Customers report with latest user data after editing user](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37237) #37237
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+### [Update default payment gateways for payment partners](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37233) #37233
+**_Slack Workflow: WooCommerce Core_**
+
+### [add: payment transaction processor images to payment recommendations](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37230) #37230
+**_Slack Workflow: WooCommerce Core_**
+
+### [Update Avalara CTA copy in tax task](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37224) #37224
+**_Slack Workflow: WooCommerce Core_**
+
+### [Improve accessibility around product editor tabs](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37217) #37217
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+### [Update product rest config and template block usage](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37206) #37206
+**_Slack Workflow: WooCommerce Admin Start Manage_**
+
+1. Install the WooCommerce Beta Tester plugin
+2. Head to `Tools > WCA Test Helper > Features` and enable the `block-editor-feature-enabled` feature flag
+3. Go to WooCommerce > Products > Add new
+4. Make sure things load correctly
+5. Now go to `WooCommerce > Products > All products` and click edit on a product, the block editor should load with the name correctly filled in
+
+### [Remove accordion from “Other payment providers” in WC Pay Task](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37205) #37205
+**_Slack Workflow: WooCommerce Core_**
+
+### [Prevent possible PHP warnings produced by ‘woocommerce_ajax_order_items_removed’ hook](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37178) #37178
+**_Slack Workflow: WooCommerce Core_**
+
+1. Go to `WooCommerce > Orders`
+2. Create a test order with a few products.
+3. Open the browser's JS console and execute the following command:
+   ```js
+   jQuery.ajax({url: woocommerce_admin_meta_boxes.ajax_url, data: { order_id: woocommerce_admin_meta_boxes.post_id, order_item_ids: [1], action: 'woocommerce_remove_order_item', security: woocommerce_admin_meta_boxes.order_item_nonce }, type: 'POST' });  
+   ```
+4.
+   - On `WooCommerce 7.5`, you should see a few PHP warnings like these:
+      > PHP Warning:  foreach() argument must be of type array|object, string given in [...]woocommerce/includes/class-wc-ajax.php on line 1321
+      > PHP Warning:  Undefined variable $item_id in [...]woocommerce/includes/class-wc-ajax.php on line 1356
+      > PHP Warning:  Undefined variable $item in [...]woocommerce/includes/class-wc-ajax.php on line 1356
+      > PHP Warning:  Undefined variable $changed_stock in [...]woocommerce/includes/class-wc-ajax.php on line 1356      
+   - On the current `WooCommerce 7.6` version that you're testing, no warnings should be logged.
+5. Confirm that you are able to add and remove products and order items from the order successfully.
 
 --
