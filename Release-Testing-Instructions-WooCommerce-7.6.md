@@ -9,7 +9,11 @@ WooCommerce 7.6 includes:
 
 **_Slack Workflow: WooCommerce Blocks_**
 
-TBD
+Blocks 9.8.1 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/981.md)
+
+Blocks 9.8.0 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/980.md)
+
+Blocks 9.7.0 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/970.md)
 
 ---
 
