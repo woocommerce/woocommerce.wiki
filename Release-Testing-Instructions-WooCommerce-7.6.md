@@ -290,6 +290,7 @@ Note: ignore point `1` for release testing.
   }
 });```
 
+
 2. Set tax options like this in Woo settings
 ![image](https://user-images.githubusercontent.com/45979455/226566065-4e023a3f-85ee-48e9-9cc3-a1af8694e779.png)
 
