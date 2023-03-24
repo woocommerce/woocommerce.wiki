@@ -15,6 +15,8 @@ Blocks 9.8.0 [Testing instructions](https://github.com/woocommerce/woocommerce-b
 
 Blocks 9.7.0 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/970.md)
 
+Note: Please avoid testing [this PR](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/970.md#show-cart-and-checkout-blocks-in-style-book-8489) from Blocks 9.7.0 as it was [reverted](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/980.md#revert-show-cart-and-checkout-blocks-in-style-book-8602) in Blocks 9.8.0.
+
 ---
 
 ## WooCommerce Core Updates
