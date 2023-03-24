@@ -169,9 +169,6 @@ Conduct exploratory testing of the following flows:
 ### [Update Customers report with latest user data after editing user](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37237) #37237
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
-### [Update default payment gateways for payment partners](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37233) #37233
-**_Slack Workflow: WooCommerce Core_**
-
 ### [add: payment transaction processor images to payment recommendations](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37230) #37230
 **_Slack Workflow: WooCommerce Core_**
 
