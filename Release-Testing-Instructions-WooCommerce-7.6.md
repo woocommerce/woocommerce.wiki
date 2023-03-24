@@ -260,9 +260,6 @@ Note: ignore point `1` for release testing.
 ### [Add a product header component to the blocks interface](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37152) #37152
 **_Slack Workflow: WooCommerce Admin Start Manage_**
 
-### [Add introduction banner card into multichannel marketing page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37110) #37110
-**_Slack Workflow: WooCommerce Core_**
-
 ### [Load same stylesheets in the Site Editor as in the frontend](https://href.li/?https://github.com/woocommerce/woocommerce/pull/36911) #36911
 **_Slack Workflow: WooCommerce Core_**
 
