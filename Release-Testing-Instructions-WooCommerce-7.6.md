@@ -9,6 +9,10 @@ WooCommerce 7.6 includes:
 
 **_Slack Workflow: WooCommerce Blocks_**
 
+Blocks 9.8.3 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/983.md)
+
+Blocks 9.8.2 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/982.md)
+
 Blocks 9.8.1 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/981.md)
 
 Blocks 9.8.0 [Testing instructions](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/980.md)
@@ -283,5 +287,15 @@ add_action('init', function(){
 
 3. Create a product with a price of 100 and a tax rate of 15% for testing purposes.
 4. Visit the Shop page and make sure the price for the created product showing 100.
+
+### [Revert "Add missing woocommerce_run_on_woocommerce_admin_updated hook for RemoteInboxNotificationsEngine scheduled action"](https://github.com/woocommerce/woocommerce/pull/37354) #37354
+**_Slack Workflow: WooCommerce Core_**
+
+1. Install directly the new WooCommerce version, without upgrading from a previous one.
+2. Check that the Setup Wizard appears after activating WooCommerce.
+3. Complete the Setup Wizard.
+4. Check that you're redirected to the `WooCommerce > Home` page, you can see the `Task list` and only the first one appears as completed.
+
+
 
 --
