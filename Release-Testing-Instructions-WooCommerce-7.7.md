@@ -15,6 +15,9 @@ _Slack Workflow: WooCommerce Blocks_
 
 _When we link directly to a Pull Request, please use the testing instructions in that Pull Request. If it mentions something like "Load this branch" you can assume the release you are testing._
 
+### [Fix disabled "Save attributes" button when editing a product](https://github.com/woocommerce/woocommerce/pull/37790)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
 ### [Delete shipping zone count cache in Shipping Task](https://github.com/woocommerce/woocommerce/pull/37693)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
