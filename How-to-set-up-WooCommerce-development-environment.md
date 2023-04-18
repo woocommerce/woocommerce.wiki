@@ -72,7 +72,7 @@ WooCommerce core has linting rules in place via pre-commit hooks to ensure code 
 While developing, we recommend adding support to your editor for the following (most IDEs have plugins for this):
 
 - phpcs
-    * [VS Studio Code extension](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)
+    * [VS Studio Code extension](https://marketplace.visualstudio.com/items?itemName=obliviousharmony.vscode-php-codesniffer)
 - eslint
 - editorconfig
     * [VS Studio Code extension](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
