@@ -190,3 +190,12 @@ _Slack Workflow: WooCommerce Core_
 
 ### [Fix rounding difference on refunds with per-line taxes. Closes #30263](https://github.com/woocommerce/woocommerce/pull/34641)
 _Slack Workflow: WooCommerce Core_
+
+### [Rewrite the useOptionsHydration hook to not dispatch inside useSelect](https://github.com/woocommerce/woocommerce/pull/37882)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Hide stock status field if stock management is enabled](https://github.com/woocommerce/woocommerce/pull/37890)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix disabled "Save attributes" button when editing a product](https://github.com/woocommerce/woocommerce/pull/37790)
+_Slack Workflow: WooCommerce Admin Start Manage_
