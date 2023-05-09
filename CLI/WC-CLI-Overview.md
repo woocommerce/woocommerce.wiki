@@ -223,9 +223,9 @@ Full documentation for every command is available using `--help`. Below are some
 
 All the examples below use user ID 1 (usually an admin account), but you should replace that with your own user account.
 
-You can also find other examples (without output) by looking at the testing files for our CLI tests: https://github.com/woocommerce/woocommerce/tree/trunk/tests/cli/features
+You can also find other examples (without output) by looking at the testing files for our CLI tests: https://github.com/woocommerce/woocommerce/tree/trunk/plugins/woocommerce/tests/cli/features
 
-Each command will have a `.feature` file. Here are some payment gateway commands, for example: https://github.com/woocommerce/woocommerce/blob/trunk/tests/cli/features/payment_gateway.feature.
+Each command will have a `.feature` file. Here are some payment gateway commands, for example: https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/tests/cli/features/payment_gateway.feature.
 
 #### Command:
 
