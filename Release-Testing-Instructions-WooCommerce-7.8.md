@@ -257,6 +257,7 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Moving section icon svgs to assets folder and loading by URL](https://github.com/woocommerce/woocommerce/pull/37869)
 _Slack Workflow: WooCommerce Admin Start Manage_
+    
     - Start on step 3
 
 ### [Reduce padding within notices for smaller screens in the Twenty Twenty One theme](https://github.com/woocommerce/woocommerce/pull/37862)
