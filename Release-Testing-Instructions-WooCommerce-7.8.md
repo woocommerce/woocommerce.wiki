@@ -210,7 +210,7 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ### [Remove AUTO-DRAFT in product name field on create new product page](https://github.com/woocommerce/woocommerce/pull/37982)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
-### [Working add shipping class option and modal](https://github.com/woocommerce/woocommerce/pull/37968)
+### [Working add shipping class option and modal](https://github.com/woocommerce/woocommerce/pull/37968#issuecomment-1566716346)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Update List price Pricing link on the general tab to navigate to the Pricing tab](https://github.com/woocommerce/woocommerce/pull/37961)
