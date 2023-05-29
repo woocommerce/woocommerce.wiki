@@ -230,6 +230,7 @@ _Slack Workflow: WooCommerce Core_
 
 ### [Fix #36664](https://github.com/woocommerce/woocommerce/pull/37916)
 _Slack Workflow: WooCommerce Core_
+
     * Please test using more than 100 tax rates.
 
 ### [Disable toolbars in all relevant product editor blocks](https://github.com/woocommerce/woocommerce/pull/37912)
