@@ -16,6 +16,9 @@ _Slack Workflow: WooCommerce Blocks_
 
 _When we link directly to a Pull Request, please use the testing instructions in that Pull Request. If it mentions something like "Load this branch" you can assume the release you are testing._
 
+### [add: wccom migrate link in nux](https://github.com/woocommerce/woocommerce/pull/38441)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
 ### [Always show product variations empty state with message when there are no "used for variations" attributes](https://github.com/woocommerce/woocommerce/pull/38358)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
