@@ -10,11 +10,24 @@ _Slack Workflow: WooCommerce Blocks_
 - [Blocks 10.1.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1010.md)
 - [Blocks 10.2.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1020.md)
 - [Blocks 10.2.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1021.md)
-
+- [Blocks 10.2.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1022.md)
 
 # WooCommerce Core Updates
 
 _When we link directly to a Pull Request, please use the testing instructions in that Pull Request. If it mentions something like "Load this branch" you can assume the release you are testing._
+
+## RC Updates
+
+- [Fix Layout Controller forwarding arrays from the URL query string.](https://github.com/woocommerce/woocommerce/pull/38593)
+  - _Slack Workflow: WooCommerce Admin Start Manage_
+- [Fix The Task Header Width in 2-Col Layout](https://github.com/woocommerce/woocommerce/pull/38585)
+  - _Slack Workflow: WooCommerce Admin Start Manage_
+- [Fix save settings error within Analytics](https://github.com/woocommerce/woocommerce/pull/38542)
+  - _Slack Workflow: WooCommerce Admin Start Manage_
+
+
+
+## Beta Updates
 
 ### [add: wccom migrate link in nux](https://github.com/woocommerce/woocommerce/pull/38441)
 _Slack Workflow: WooCommerce Admin Start Manage_
