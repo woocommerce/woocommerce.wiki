@@ -7,11 +7,10 @@ WooCommerce 7.9 includes:
 
 _Slack Workflow: WooCommerce Blocks_
 
-- [Blocks 10.1.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1010.md)
-- [Blocks 10.2.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1020.md)
-- [Blocks 10.2.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1021.md)
-- [Blocks 10.2.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1022.md)
-- [Blocks 10.2.3](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1023.md)
+- [Blocks 10.3.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1030.md)
+- [Blocks 10.4.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1040.md)
+- [Blocks 10.4.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1042.md)
+
 
 # WooCommerce Core Updates
 
