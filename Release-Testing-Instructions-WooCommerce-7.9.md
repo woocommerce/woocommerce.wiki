@@ -1,7 +1,7 @@
-WooCommerce 7.8 includes:
+WooCommerce 7.9 includes:
 
-- [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.8#woocommerce-blocks-updates)
-- [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.8#woocommerce-core-updates)
+- [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.9#woocommerce-blocks-updates)
+- [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-7.9#woocommerce-core-updates)
 
 # WooCommerce Blocks Updates
 
