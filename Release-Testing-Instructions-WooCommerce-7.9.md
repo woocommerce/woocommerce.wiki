@@ -28,6 +28,7 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Fix transient notices overlapping product editor footer (take 2)](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38698)
 _Slack Workflow: WooCommerce Admin Start Manage_
+- To delete options as mentioned in the PR, include the WooCommerce Beta tester in your install then access it via /wp-admin > Tools > WCA Test Helper. Options are the first tab. Delete them using the appropriate red Delete button 
 
 ### [Remove editor-styles-wrapper class from product editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38681)
 _Slack Workflow: WooCommerce Admin Start Manage_
