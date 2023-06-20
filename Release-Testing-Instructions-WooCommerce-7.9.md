@@ -38,3 +38,26 @@ _Slack Workflow: WooCommerce Core_
 ### [Visual changes for Intro, guided setup, and skipped guided setup pages](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38709)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
+### [Fix task list header overlap](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38707)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix transient notices overlapping product editor footer (take 2)](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38698)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Remove editor-styles-wrapper class from product editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38681)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Show feedback bar after product editor tour/guide](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38669)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [improve get_children transient validation](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38666)
+_Slack Workflow: WooCommerce Core_
+
+### [add: updated payment gateways for 2023 Q3](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38646)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix PHP notice when outside of orders screens](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38641)
+_Slack Workflow: WooCommerce Core_
+
+[Product Editor Onboarding: Add “tell me more” button to wc.com page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38639)
+
