@@ -25,11 +25,11 @@ User profile page design, desktop
 
 User profile page design, with platforms selected, desktop
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-14.png?w=1024)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/e2c33ada-74f4-4afb-8f28-f663fc1b6c92)
 
 User profile page drop-down designs
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-10.png?w=781)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/0838baa8-d606-4927-88e5-8ce82ccbb0b5)
 
 User profile page designs, mobile
 
@@ -39,11 +39,12 @@ User profile page designs, mobile
 
 ### Business Info
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-12.png?w=1024)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/34ccfe42-a66e-4c80-9a78-ea383b92f9b7)
 
 Business info page design, desktop and mobile
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-13.png?w=931)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/c1958dd4-b988-4875-8c01-7f85a2c4224f)
+
 
 Business info page design, with geolocation overriden, desktop
 
@@ -65,19 +66,20 @@ Business info page design, with geolocation overriden, desktop
 
 ### Extensions
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-19.png?w=1024)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/6fb5ff6d-d074-4f68-ba1e-b87d6208be98)
 
 Extensions page design, desktop
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-20.png?w=1024)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/155f7199-0309-42f4-9908-c7bd8063974f)
 
 Extensions page design, unselected checkbox, desktop and mobile
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-21.png?w=1024)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/f08c9ce6-29d5-45e9-b1f2-c587d42cd252)
+
 
 Extensions page design, odd numbers, aligned left, desktop
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-22.png?w=1024)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/6675fb84-45db-409c-86f4-c755f416f504)
 
 Extensions page design, error occurred, desktop
 
@@ -96,7 +98,7 @@ Extensions page design, error occurred, desktop
 
 ### Business Location (Skip Guided Setup)
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-15.png?w=1024)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/fca60fb9-a8d4-4bdb-8ee6-eda87430aa23)
 
 Business location page, desktop and mobile
 
@@ -105,7 +107,7 @@ Business location page, desktop and mobile
 
 ### Jetpack Connection
 
-![](https://ghidorahp2.files.wordpress.com/2023/06/image-24.png?w=1013)
+![image](https://github.com/woocommerce/woocommerce/assets/9312929/3fde4483-8ebf-4ecf-bcc0-d3e242ac23fa)
 
 Jetpack connection page design, user previously logged in, desktop
 
