@@ -59,5 +59,23 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ### [Fix PHP notice when outside of orders screens](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38641)
 _Slack Workflow: WooCommerce Core_
 
-[Product Editor Onboarding: Add “tell me more” button to wc.com page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38639)
+### [Product Editor Onboarding: Add “tell me more” button to wc.com page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38639)
+_Slack Workflow: WooCommerce Admin Start Manage_
 
+### [Add Saint Kitts and Nevis localizations for address entry](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38621)
+_Slack Workflow: WooCommerce Core_
+
+### [HPOS: Add descriptive document titles to HPOS order admin screens](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38617)
+_Slack Workflow: WooCommerce Core_
+
+### [Show “Save draft” instead of “Saved” on initial product page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38609)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Show feedback footer on product editor page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38599)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Add Core Profiler loading spinner](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38598)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+###[Update product editor CES modal to match new designs](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38592)
+_Slack Workflow: WooCommerce Admin Start Manage_
