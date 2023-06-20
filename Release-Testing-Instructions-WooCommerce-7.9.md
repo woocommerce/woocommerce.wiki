@@ -16,7 +16,7 @@ _Slack Workflow: WooCommerce Blocks_
 
 _When we link directly to a Pull Request, please use the testing instructions in that Pull Request. If it mentions something like "Load this branch" you can assume the release you are testing. If it mentions `trunk` then it is referring to the previous version of WC_
 
-If you are required to enable the new product editor, visit /wp-admin/tools.php?page=woocommerce-admin-test-helper (Beta tester must be disabled)
+If you are required to enable the new product editor, visit `/wp-admin/tools.php?page=woocommerce-admin-test-helper` (Beta tester must be disabled)
 
 For new-product-management-experience, install the Beta tester and visit
  /wp-admin/tools.php?page=woocommerce-admin-test-helper
