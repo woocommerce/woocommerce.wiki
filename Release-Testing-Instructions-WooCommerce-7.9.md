@@ -31,3 +31,10 @@ _Slack Workflow: WooCommerce Core_
 
 ### [Hide state selector from Ethiopia and Rwanda addresses](https://github.com/woocommerce/woocommerce/pull/35481)
 _Slack Workflow: WooCommerce Core_
+
+
+7.9 Commences here
+
+### [Visual changes for Intro, guided setup, and skipped guided setup pages](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38709)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
