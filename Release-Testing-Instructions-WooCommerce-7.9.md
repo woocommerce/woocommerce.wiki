@@ -229,5 +229,5 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [fix deprecated warning in dashboard setup](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38776)
-_Slack Workflow: WooCommerce Admin Start Manage_
+_Slack Workflow: WooCommerce Core_
 - use Atomic site with PHP 8.1 for testing
