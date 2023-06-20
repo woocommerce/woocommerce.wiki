@@ -19,21 +19,6 @@ _When we link directly to a Pull Request, please use the testing instructions in
 
 ## Beta Updates
 
-### [add: wccom migrate link in nux](https://github.com/woocommerce/woocommerce/pull/38441)
-_Slack Workflow: WooCommerce Admin Start Manage_
-
-
-### [Remove the global wc-cart-fragments enqueue](https://github.com/woocommerce/woocommerce/pull/35530)
-_Slack Workflow: WooCommerce Blocks_
-
-### [fixed spacing issue of thumb image](https://github.com/woocommerce/woocommerce/pull/35491)
-_Slack Workflow: WooCommerce Core_
-
-### [Hide state selector from Ethiopia and Rwanda addresses](https://github.com/woocommerce/woocommerce/pull/35481)
-_Slack Workflow: WooCommerce Core_
-
-
-7.9 Commences here
 
 ### [Visual changes for Intro, guided setup, and skipped guided setup pages](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38709)
 _Slack Workflow: WooCommerce Admin Start Manage_
@@ -77,5 +62,158 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ### [Add Core Profiler loading spinner](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38598)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
-###[Update product editor CES modal to match new designs](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38592)
+### [Update product editor CES modal to match new designs](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38592)
 _Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Product Editor Onboarding: Show spotlight for first time visitors](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38590)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Add editor history and undo/redo toolbar buttons](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38573)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Support values written in exponential notation for HPOS migrations.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38561)
+_Slack Workflow: WooCommerce Core_
+
+### [Publishing product in classic editor redirects back to new editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38551)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Add iframe editor header toolbar and block inserter](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38549)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [fix string + string for PHP 8.X](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38534)
+_Slack Workflow: WooCommerce Core_
+
+### [fix Unsupported operand string * float](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38532)
+_Slack Workflow: WooCommerce Core_
+
+### [Always show pricing group fields, disable if not available for a product type](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38531)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Product route not updated after save initially failed and succeeded after](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38507)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Prevent theme styles from being used in the block-based product editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38491)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [View should scroll to the top when navigating between tabs](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38484)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Opt out of Reset and Help buttons in DateTimePickerControl](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38480)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Maybe default the selected state as the first one when it’s “*”](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38469)
+_Slack Workflow: WooCommerce Core_
+
+### [Update DateTimePickerControl's dropdown positioning](https://github.com/woocommerce/woocommerce/pull/38466)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update shipping partner suggestions to use data from API](https://github.com/woocommerce/woocommerce/pull/38457)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix editing Shipping methods auto-saving](https://github.com/woocommerce/woocommerce/pull/38431)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Check for unsaved changes before leaving product editor](https://github.com/woocommerce/woocommerce/pull/38430)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Replace interpolateComponents within onboarding package](https://github.com/woocommerce/woocommerce/pull/38423)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [[HPOS] Add properties and methods for detecting order admin screens more easily](https://github.com/woocommerce/woocommerce/pull/38417)
+_Slack Workflow: WooCommerce Core_
+
+### [List price gets reset on blur when error is shown](https://github.com/woocommerce/woocommerce/pull/38414)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Don't show confirmation message when removing a non-variation attribute from a product](https://github.com/woocommerce/woocommerce/pull/38386)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Tweak typography and element spacing in product editor](https://github.com/woocommerce/woocommerce/pull/38351)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [[MVP QA #1] Visual: spacings](https://github.com/woocommerce/woocommerce/pull/38325)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update deprecated jQuery ready calls](https://github.com/woocommerce/woocommerce/pull/37320)
+_Slack Workflow: WooCommerce Core_
+
+### [Fixed import and visibility tax values to lowercase](https://github.com/woocommerce/woocommerce/pull/33820)
+_Slack Workflow: WooCommerce Core_
+
+### [Add meta boxes for custom taxonomies in order edit screens](https://github.com/woocommerce/woocommerce/pull/38676)
+_Slack Workflow: WooCommerce Core_
+
+### [CES modal modifications](https://github.com/woocommerce/woocommerce/pull/38643)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update style of Block product editor TourKit](https://github.com/woocommerce/woocommerce/pull/38640)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Additional changes for the core profiler plugins page](https://github.com/woocommerce/woocommerce/pull/38616)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Remove StoreDetails task when core-profiler flag is on](https://github.com/woocommerce/woocommerce/pull/38722)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [fix: core profiler plugins list race condition](https://github.com/woocommerce/woocommerce/pull/38732)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Extract usePublishedProductsCount hook and use it in about-the-editor-menu-item](https://github.com/woocommerce/woocommerce/pull/38742)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update product editor tour design](https://github.com/woocommerce/woocommerce/pull/38726)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Enable core-profiler flag](https://github.com/woocommerce/woocommerce/pull/38729)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix selection of multiple orders in HPOS list table](https://github.com/woocommerce/woocommerce/pull/38749)
+_Slack Workflow: WooCommerce Core_
+
+### [Update/38743 loading changes in core profiler](https://github.com/woocommerce/woocommerce/pull/38750)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Various UI fixes in Core profiler steps](https://github.com/woocommerce/woocommerce/pull/38759)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Allow plugins_page_skipped parameter in Onboarding API endpoint](https://github.com/woocommerce/woocommerce/pull/38764)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix infinite redirect from homescreen to core profiler](https://github.com/woocommerce/woocommerce/pull/38768)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Keep showing product editor feedback bar after feedback modal shown](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38773)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix styles for modals](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38775)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Set attributes to visible by default](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38777)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Decode HTML entities from store name](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38791)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix empty state for currency inputs in product editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38697)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix payment gateway suggestions display logic](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38658)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Product Editor Onboarding: Add About the editor… option the more menu in product block editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38691)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Replace ‘use classic editor’ with ‘Turn off the new product editor’ in options menu](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38693)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update/implement connect to jetpack](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38674)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Disable ‘Used for variations’ checkbox when product type is not variable](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38802)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix base location remote inbox rule](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38794)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [fix deprecated warning in dashboard setup](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38776)
+_Slack Workflow: WooCommerce Core_
