@@ -228,3 +228,6 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ### [Fix base location remote inbox rule](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38794)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
+### [fix deprecated warning in dashboard setup](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38776)
+_Slack Workflow: WooCommerce Admin Start Manage_
+- use Atomic site with PHP 8.1 for testing
