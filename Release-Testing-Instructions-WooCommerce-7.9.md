@@ -68,7 +68,6 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Show feedback footer on product editor page](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38599)
 _Slack Workflow: WooCommerce Admin Start Manage_
-- 
 
 ### [Add Core Profiler loading spinner](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38598)
 _Slack Workflow: WooCommerce Admin Start Manage_
