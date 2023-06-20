@@ -96,3 +96,4 @@
 - [wc_get_products and WC_Product_Query](https://github.com/woocommerce/woocommerce/wiki/wc_get_products-and-WC_Product_Query)
 - [Importer and Exporter](https://github.com/woocommerce/woocommerce/wiki/Product-CSV-Importer-&-Exporter)
 - [Testing Action Scheduler](https://github.com/woocommerce/woocommerce/wiki/Testing-Action-Scheduler)
+- [Core Profiler Testing Instructions](https://github.com/woocommerce/woocommerce/wiki/Core-Profiler---Testing-Instructions)
