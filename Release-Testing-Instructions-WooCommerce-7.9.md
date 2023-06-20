@@ -149,6 +149,7 @@ _Slack Workflow: WooCommerce Core_
 
 ### [Fixed import and visibility tax values to lowercase](https://github.com/woocommerce/woocommerce/pull/33820)
 _Slack Workflow: WooCommerce Core_
+- Use the steps and the csv files provided in the closed [Issue](https://github.com/woocommerce/woocommerce/issues/33794) to test the changes 
 
 ### [Add meta boxes for custom taxonomies in order edit screens](https://github.com/woocommerce/woocommerce/pull/38676)
 _Slack Workflow: WooCommerce Core_
