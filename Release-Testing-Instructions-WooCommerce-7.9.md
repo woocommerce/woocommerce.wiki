@@ -10,6 +10,8 @@ _Slack Workflow: WooCommerce Blocks_
 - [Blocks 10.3.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1030.md)
 - [Blocks 10.4.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1040.md)
 - [Blocks 10.4.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1042.md)
+- [Blocks 10.4.3](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1043.md)
+- [Blocks 10.4.4](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1044.md)
 
 
 # WooCommerce Core Updates
@@ -231,3 +233,33 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ### [fix deprecated warning in dashboard setup](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38776)
 _Slack Workflow: WooCommerce Core_
 - use Atomic site with PHP 8.1 for testing
+
+## Beta 2 Updates
+
+### [Add ‘product_block_editor’ to ‘legacy_feature_ids’.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38835)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Add missing tracks events to product editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38728)
+_Slack Workflow: WooCommerce Admin Start Manage_
+- This is a tracks event PR - low priority and optional testing if you have time
+
+### [Change select option hover color on core profiler pages](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38724)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Redirect to the old editor when attempting to edit a non-supported product type](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38745)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Remove feature related query args after enabling/disabling it](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38852)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update to WooCommerce blocks 10.4.3](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38839)
+_Slack Workflow: WooCommerce Blocks_
+
+### [Fix Core Profiler UI issues](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38872)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Refresh onboarding profile values on the Homescreen](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38861)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update WooCommerce Blocks to 10.4.4](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38918)
+_Slack Workflow: WooCommerce Blocks_
