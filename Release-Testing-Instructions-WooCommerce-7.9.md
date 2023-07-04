@@ -12,6 +12,7 @@ _Slack Workflow: WooCommerce Blocks_
 - [Blocks 10.4.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1042.md)
 - [Blocks 10.4.3](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1043.md)
 - [Blocks 10.4.4](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1044.md)
+- [Blocks 10.4.5](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1045.md)
 
 
 # WooCommerce Core Updates
@@ -263,3 +264,9 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Update WooCommerce Blocks to 10.4.4](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38918)
 _Slack Workflow: WooCommerce Blocks_
+
+### [Send $product_name through woocommerce_cart_item_name filter once](https://github.com/woocommerce/woocommerce/pull/38999)
+_Slack Workflow: WooCommerce Core_
+
+### [Update CSS styles for core profiler headers](https://github.com/woocommerce/woocommerce/pull/39059)
+_Slack Workflow: WooCommerce Admin Start Manage_
