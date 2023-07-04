@@ -223,7 +223,7 @@ However, the Jetpack connection screens will present differently depending on wh
 
 ##### Flow 8: Start with Jetpack pre-installed but not connected
 
--   If Jetpack is previously installed but not activated or connected, you should still see that Jetpack is available for installation
+-   If Jetpack is previously installed but not activated, you should still see that Jetpack is available for installation
 -   Proceeding with Jetpack selected should redirect you to the Jetpack Connection pages
 
 ##### Flow 9: Start with Jetpack pre-installed and connected
