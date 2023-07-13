@@ -7,8 +7,8 @@ WooCommerce 8.0 includes:
 
 _Slack Workflow: WooCommerce Blocks_
 
-- [Blocks 10.4.5](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1045.md)
-
+- [Blocks 10.5.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1050.md)
+- [Blocks 10.6.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1060.md)
 
 # WooCommerce Core Updates
 
@@ -17,6 +17,10 @@ _When we link directly to a Pull Request, please use the testing instructions in
 ## Beta Updates
 
 **Note** Core Profiler will be enabled by default (so no steps are required to enable this feature)
+
+
+### [Fix/ Decrease product total_sales when an order is reversed #23796](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37842)
+_Slack Workflow: WooCommerce Core_
 
 ### [Visual changes for Intro, guided setup, and skipped guided setup pages](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38709)
 _Slack Workflow: WooCommerce Admin Start Manage_
