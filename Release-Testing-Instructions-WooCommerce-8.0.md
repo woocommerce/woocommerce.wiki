@@ -18,42 +18,97 @@ _When we link directly to a Pull Request, please use the testing instructions in
 
 **Note** Core Profiler will be enabled by default (so no steps are required to enable this feature)
 
-
 ### [Fix/ Decrease product total_sales when an order is reversed #23796](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37842)
 _Slack Workflow: WooCommerce Core_
 
-### [Visual changes for Intro, guided setup, and skipped guided setup pages](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38709)
-_Slack Workflow: WooCommerce Admin Start Manage_
-
-### [Fix task list header overlap](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38707)
-_Slack Workflow: WooCommerce Admin Start Manage_
-
-## Beta 2 Updates
-
-### [Add ‘product_block_editor’ to ‘legacy_feature_ids’.](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38835)
-_Slack Workflow: WooCommerce Admin Start Manage_
-
-### [Add missing tracks events to product editor](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38728)
-_Slack Workflow: WooCommerce Admin Start Manage_
-- This is a tracks event PR - low priority and optional testing if you have time
-
-### [Change select option hover color on core profiler pages](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38724)
-_Slack Workflow: WooCommerce Admin Start Manage_
-
-### [Redirect to the old editor when attempting to edit a non-supported product type](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38745)
-_Slack Workflow: WooCommerce Admin Start Manage_
-
-### [Remove feature related query args after enabling/disabling it](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38852)
-_Slack Workflow: WooCommerce Admin Start Manage_
-
-### [Update to WooCommerce blocks 10.4.3](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38839)
-_Slack Workflow: WooCommerce Blocks_
-
-### [Update WooCommerce Blocks to 10.4.4](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38918)
-_Slack Workflow: WooCommerce Blocks_
-
-### [Send $product_name through woocommerce_cart_item_name filter once](https://github.com/woocommerce/woocommerce/pull/38999)
+### [Validate shipping rates](https://github.com/woocommerce/woocommerce/pull/39146)
 _Slack Workflow: WooCommerce Core_
 
-### [Update CSS styles for core profiler headers](https://github.com/woocommerce/woocommerce/pull/39059)
+### [[HPOS] Add action for order_edit_form_top as a replacement to edit_form_top](https://github.com/woocommerce/woocommerce/pull/39165)
+_Slack Workflow: WooCommerce Core_
+
+### [On-/offboarding copy updates](https://github.com/woocommerce/woocommerce/pull/39055)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+
+### [Create variations block with empty state](https://github.com/woocommerce/woocommerce/pull/39038)
 _Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Remove Tiktok from the onboarding plugin suggestion list](https://github.com/woocommerce/woocommerce/pull/39135)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+
+### [Core profiler -- fix the gap at the top on iPad and iPad Mini](https://github.com/woocommerce/woocommerce/pull/39108)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+- To view iPad and iPad Mini, open Developer Tools, turn on Device Toolbar, select Edit then ensure iPad and iPad Mini are selected in Emulated Devices
+![image](https://github.com/woocommerce/woocommerce/assets/105309450/b84168f1-93ff-4beb-b5b6-2ec219369b73)
+
+### [Add button on toolbar to toggle show/hide block inspector](https://github.com/woocommerce/woocommerce/pull/39090)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Add Klaviyo into default free extensions for onboarding task list](https://github.com/woocommerce/woocommerce/pull/39087)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+
+### [Rename "Install plugin" button text to "Install extension" in Marketing page](https://github.com/woocommerce/woocommerce/pull/39130)
+_Slack Workflow: WooCommerce Admin Start Manage_
+- To see the "Create a new campaign" modal, after step 1, click Install on the 'Google Listings & Ads', click Create a New Campaign then expand the 'Add channels for other campaign types'
+
+### [Closing and opening tags must match.](https://github.com/woocommerce/woocommerce/pull/39053)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+
+### [Tourkit: focus the step after opening](https://github.com/woocommerce/woocommerce/pull/38963)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+- Test the 2nd section of tests 1-6 (ignore first set of storybook related tests 1-6)
+
+### [Console Errors when the New Product Editor is enabled](https://github.com/woocommerce/woocommerce/pull/39027)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+
+### [Fix grey background when menu collapsed](https://github.com/woocommerce/woocommerce/pull/38941)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Replace button text "Proceed" with "Continue" to be more consistent](https://github.com/woocommerce/woocommerce/pull/38961)
+_Slack Workflow: WooCommerce Core Setup List_
+
+### [Update CSS styles for core profiler headers](https://github.com/woocommerce/woocommerce/pull/39042)
+_Slack Workflow: WooCommerce Core Setup Wizard_
+
+### [Fix "View Cart" link layout in post/page](https://github.com/woocommerce/woocommerce/pull/38950)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix display of "empty cart" notices when using a shortcode cart and the checkout block](https://github.com/woocommerce/woocommerce/pull/38738)
+_Slack Workflow: WooCommerce Blocks_
+
+### [Add Variations tab to Product Block Editor](https://github.com/woocommerce/woocommerce/pull/38921)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Add the list view component and button to the modal editor](https://github.com/woocommerce/woocommerce/pull/38809)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Add support for 6 new countries in WCPay](https://github.com/woocommerce/woocommerce/pull/38109)
+_Slack Workflow: WooCommerce Admin Start Manage_
+- 6 new countries are Bulgaria, Czech Republic, Croatia, Hungary, Romania, Sweden.
+
+### [Fix help panel links](https://github.com/woocommerce/woocommerce/pull/38817)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Focus on name field when mounting and update summary field UI](https://github.com/woocommerce/woocommerce/pull/39050)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Product Editor: Add help menu item to description modal editor](https://github.com/woocommerce/woocommerce/pull/39178)
+_Slack Workflow: WooCommerce Admin Start Manage_
+- tracks test is lower priority test
+
+### [Update product experiment name](https://github.com/woocommerce/woocommerce/pull/39210)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Introduce the add and edit view Tracks events in the new form](https://github.com/woocommerce/woocommerce/pull/39186)
+_Slack Workflow: WooCommerce Admin Start Manage_
+- Tracks tasks so low priority
+
+### [Adding basic Woo AI settings screen](https://github.com/woocommerce/woocommerce/pull/38920)
+_Slack Workflow: WooCommerce Admin Start Manage_
+- WooAI plugin to be provided
+
+### [Change WooCommerce Payments to WooPayments across the WC Core](https://github.com/woocommerce/woocommerce/pull/39188)
+_Slack Workflow: WooCommerce Core Setup List_
+
+
+
