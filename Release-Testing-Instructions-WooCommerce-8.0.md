@@ -110,5 +110,17 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ### [Change WooCommerce Payments to WooPayments across the WC Core](https://github.com/woocommerce/woocommerce/pull/39188)
 _Slack Workflow: WooCommerce Core Setup List_
 
+### [Product Editor: Add "Copy all content" menu item to description editor modal](https://github.com/woocommerce/woocommerce/pull/39199)
+_Slack Workflow: WooCommerce Admin Start Manage_
 
+### [Product Editor: Fix description modal editor scrolling](https://github.com/woocommerce/woocommerce/pull/39212)
+_Slack Workflow: WooCommerce Admin Start Manage_
 
+### [Add header buttons to the description editor modal](https://github.com/woocommerce/woocommerce/pull/39156)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Allow the user to delete the description](https://github.com/woocommerce/woocommerce/pull/39229)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Enhancement class-wc-admin-api-keys-table-list.php](https://github.com/woocommerce/woocommerce/pull/39195)
+_Slack Workflow: WooCommerce Core_
