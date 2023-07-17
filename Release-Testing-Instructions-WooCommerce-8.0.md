@@ -21,9 +21,6 @@ _When we link directly to a Pull Request, please use the testing instructions in
 ### [Fix/ Decrease product total_sales when an order is reversed #23796](https://href.li/?https://github.com/woocommerce/woocommerce/pull/37842)
 _Slack Workflow: WooCommerce Core_
 
-### [Validate shipping rates](https://github.com/woocommerce/woocommerce/pull/39146)
-_Slack Workflow: WooCommerce Core_
-
 ### [[HPOS] Add action for order_edit_form_top as a replacement to edit_form_top](https://github.com/woocommerce/woocommerce/pull/39165)
 _Slack Workflow: WooCommerce Core_
 
