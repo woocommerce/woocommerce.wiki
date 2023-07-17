@@ -121,3 +121,6 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Enhancement class-wc-admin-api-keys-table-list.php](https://github.com/woocommerce/woocommerce/pull/39195)
 _Slack Workflow: WooCommerce Core_
+
+### [add: removed avalara task list item](https://github.com/woocommerce/woocommerce/pull/39238)
+_Slack Workflow: WooCommerce Admin Start Manage_
