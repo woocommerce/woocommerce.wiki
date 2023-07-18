@@ -124,3 +124,9 @@ _Slack Workflow: WooCommerce Core_
 
 ### [add: removed avalara task list item](https://github.com/woocommerce/woocommerce/pull/39238)
 _Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Revert PR#39146: fix basic flat rate shipping scenario](https://github.com/woocommerce/woocommerce/pull/39259)
+_Slack Workflow: WooCommerce Core_
+
+### [Add activation option workaround to trigger woocommerce_newly_installed action](https://github.com/woocommerce/woocommerce/pull/38694)
+_Slack Workflow: WooCommerce Core_
