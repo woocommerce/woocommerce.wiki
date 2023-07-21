@@ -9,6 +9,7 @@ _Slack Workflow: WooCommerce Blocks_
 
 - [Blocks 10.5.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1050.md)
 - [Blocks 10.6.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1060.md)
+- [Blocks 10.6.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1061.md)
 
 # WooCommerce Core Updates
 
@@ -130,3 +131,9 @@ _Slack Workflow: WooCommerce Core_
 
 ### [Add activation option workaround to trigger woocommerce_newly_installed action](https://github.com/woocommerce/woocommerce/pull/38694)
 _Slack Workflow: WooCommerce Core_
+
+### [Unable to “turn off the new product form” from within the editor](https://github.com/woocommerce/woocommerce/pull/39317)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Restore the woocommerce_variations_added jQuery trigger](https://github.com/woocommerce/woocommerce/pull/39301)
+_Slack Workflow: WooCommerce Admin Start Manage_
