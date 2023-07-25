@@ -132,6 +132,8 @@ _Slack Workflow: WooCommerce Core_
 ### [Add activation option workaround to trigger woocommerce_newly_installed action](https://github.com/woocommerce/woocommerce/pull/38694)
 _Slack Workflow: WooCommerce Core_
 
+## Beta 2 Updates
+
 ### [Unable to “turn off the new product form” from within the editor](https://github.com/woocommerce/woocommerce/pull/39317)
 _Slack Workflow: WooCommerce Admin Start Manage_
 
@@ -140,3 +142,4 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Update/39325 typo in core profiler data sharing copy](https://href.li/?https://github.com/woocommerce/woocommerce/pull/39327)
 _Slack Workflow: WooCommerce Admin Start Manage_
+
