@@ -137,3 +137,6 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 
 ### [Restore the woocommerce_variations_added jQuery trigger](https://github.com/woocommerce/woocommerce/pull/39301)
 _Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Update/39325 typo in core profiler data sharing copy](https://href.li/?https://github.com/woocommerce/woocommerce/pull/39327)
+_Slack Workflow: WooCommerce Admin Start Manage_
