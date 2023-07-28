@@ -265,6 +265,8 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ### [Update WooCommerce Blocks to 10.4.4](https://href.li/?https://github.com/woocommerce/woocommerce/pull/38918)
 _Slack Workflow: WooCommerce Blocks_
 
+## RCs Updates
+
 ### [Send $product_name through woocommerce_cart_item_name filter once](https://github.com/woocommerce/woocommerce/pull/38999)
 _Slack Workflow: WooCommerce Core_
 
