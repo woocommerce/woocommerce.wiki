@@ -10,6 +10,7 @@ _Slack Workflow: WooCommerce Blocks_
 - [Blocks 10.5.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1050.md)
 - [Blocks 10.6.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1060.md)
 - [Blocks 10.6.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1061.md)
+- [Blocks 10.6.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1062.md)
 
 # WooCommerce Core Updates
 
