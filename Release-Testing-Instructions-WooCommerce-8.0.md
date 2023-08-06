@@ -12,6 +12,7 @@ _Slack Workflow: WooCommerce Blocks_
 - [Blocks 10.6.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1061.md)
 - [Blocks 10.6.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1062.md)
 - [Blocks 10.6.3](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1063.md)
+- [Blocks 10.6.4](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1064.md)
 
 # WooCommerce Core Updates
 
@@ -148,4 +149,12 @@ _Slack Workflow: WooCommerce Admin Start Manage_
 ## RC Updates
 
 ### [Pass down height of inserter panel to allow for scrolling](https://github.com/woocommerce/woocommerce/pull/39491)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+## RC 2 Updates
+
+### [Fix toolbar button text not showing in WP 6.3](https://github.com/woocommerce/woocommerce/pull/39572)
+_Slack Workflow: WooCommerce Admin Start Manage_
+
+### [Fix selection of term after clicking the value name](https://github.com/woocommerce/woocommerce/pull/39574)
 _Slack Workflow: WooCommerce Admin Start Manage_
