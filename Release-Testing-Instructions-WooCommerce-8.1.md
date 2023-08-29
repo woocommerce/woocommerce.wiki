@@ -7,7 +7,12 @@ WooCommerce 8.1 includes:
 
 _Slack Workflow: WooCommerce Blocks_
 
-
+- [Blocks 10.7.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1070.md)
+- [Blocks 10.8.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1080.md)
+- [Blocks 10.8.1](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1081.md)
+- [Blocks 10.8.2](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1082.md)
+- [Blocks 10.8.3](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1083.md)
+- [Blocks 10.9.0](https://github.com/woocommerce/woocommerce-blocks/blob/trunk/docs/internal-developers/testing/releases/1090.md)
 
 # WooCommerce Core Updates
 
