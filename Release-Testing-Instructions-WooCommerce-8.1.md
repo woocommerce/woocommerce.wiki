@@ -27,7 +27,7 @@ _When we link directly to a Pull Request, please use the testing instructions in
   - https://github.com/woocommerce/woocommerce/pull/39155 
   - Note: for step 12 this means “Confirm free shipping is still available”
   - Slack Workflow: WooCommerce Core
-- **Fix Storefront recommendation link and missing image in Marketplace **
+- **Fix Storefront recommendation link and missing image in Marketplace**
   - https://github.com/woocommerce/woocommerce/pull/39294
   - Note: https://github.com/woocommerce/woocommerce/issues/39292 has some further information on how to test this
   - Slack Workflow: WooCommerce Core
