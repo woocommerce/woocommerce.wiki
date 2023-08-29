@@ -1,6 +1,7 @@
 WooCommerce 8.1 includes:
 
-
+- [WooCommerce Blocks Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-8.1#woocommerce-blocks-updates)
+- [WooCommerce Core Updates](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-8.1#woocommerce-core-updates)
 
 # WooCommerce Blocks Updates
 
