@@ -14,4 +14,4 @@ _When we link directly to a Pull Request, please use the testing instructions in
 
 ## Beta Updates
 
-[Fix for free shipping handling of minimum order rule]()
+https://github.com/woocommerce/woocommerce/pull/39155
