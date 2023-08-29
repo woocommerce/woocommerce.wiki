@@ -14,3 +14,4 @@ _When we link directly to a Pull Request, please use the testing instructions in
 
 ## Beta Updates
 
+https://github.com/woocommerce/woocommerce/pull/39155
