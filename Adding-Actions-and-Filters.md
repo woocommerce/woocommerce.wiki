@@ -1,1 +1,1 @@
-This document has moved to this repo's docs folder. See: [Adding actions and filters](https://github.com/woocommerce/woocommerce/blob/trunk/docs/tutorials/adding-actions-and-filters.md)
+## ⚠️ Notice: This document has moved to this repo's docs folder. See: [Adding actions and filters](https://github.com/woocommerce/woocommerce/blob/trunk/docs/tutorials/adding-actions-and-filters.md).
