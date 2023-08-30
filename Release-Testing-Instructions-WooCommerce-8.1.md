@@ -23,28 +23,4 @@ _When we link directly to a Pull Request, please use the testing instructions in
 
 ## Beta Updates
 
-- **Fix for free shipping handling of minimum order rule** 
-  - https://github.com/woocommerce/woocommerce/pull/39155 
-  - Note: for step 12 this means “Confirm free shipping is still available”
-  - Slack Workflow: WooCommerce Core
-- **Fix Storefront recommendation link and missing image in Marketplace**
-  - https://github.com/woocommerce/woocommerce/pull/39294
-  - Note: https://github.com/woocommerce/woocommerce/issues/39292 has some further information on how to test this
-  - Slack Workflow: WooCommerce Core
-- **Create the Organization tab**
-  - https://github.com/woocommerce/woocommerce/pull/39232
-  - Slack Workflow: WooCommerce Admin Start Manage
-- **Include post_ID in HPOS order edit screen**
-  - https://github.com/woocommerce/woocommerce/pull/39321
-  - Slack Workflow: WooCommerce Core
-- **[Block Product Editor]: Only run name validation if the field has been edited** 
-  - https://github.com/woocommerce/woocommerce/pull/39320
-  - Slack Workflow: WooCommerce Admin Start Manage
-- **Fix hardcoded admin colors, use admin theme colors** 
-  - https://github.com/woocommerce/woocommerce/pull/39182
-  - Start from the instruction “Chose a dashboard theme other than the Default under Users -> Profile” (this means Admin Color Scheme)
-  - Free feel to skip sections “Update Core” and “Auth screen”
-  - Slack Workflow: WooCommerce Core
-- **Include postcode in Vietnam address format**
-  - https://github.com/woocommerce/woocommerce/pull/39403
-  - Slack Workflow: WooCommerce Core
+Please test [PRs marked with 8.1 milestone](https://github.com/woocommerce/woocommerce/milestone/222?closed=1).  
