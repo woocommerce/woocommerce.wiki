@@ -1,8 +1,10 @@
-[[https://github.com/woocommerce/woocommerce/blob/trunk/.github/wiki.png|alt=WooCommerce WIKI]]
+Howdy!
 
-Howdy! The WooCommerce Wiki is where we place our **developer focused documentation** for the **core WooCommerce project**. See the links on the right side of the page to navigate!
+Welcome to the WooCommerce Wiki, the traditional home of our developer-centric documentation for WooCommerce. As part of our ongoing commitment to enhancing documentation accessibility and clarity, we are currently transitioning to a refreshed [docs folder](https://github.com/woocommerce/woocommerce/blob/trunk/docs) located directly within the WooCommerce monorepo.
 
-You may also be interested in referencing the following resources:
+While some articles will remain in this wiki during the transition, our primary aim is to centralize and refine our documentation for a seamless experience for WooCommerce developers.
+
+To assist you further, here are some essential links:
 
 | Resource      | Description   |
 | ------------- | ------------- |
