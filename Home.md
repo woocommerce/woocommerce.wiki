@@ -9,8 +9,8 @@ To assist you further, here are some essential links:
 | Resource      | Description   |
 | ------------- | ------------- |
 | **[Developer Documentation](https://github.com/woocommerce/woocommerce/tree/trunk/docs/)** | A centralized collection of documentation, tools, and resources for developers working with WooCommerce. |
-| **[Developer Resources](https://github.com/woocommerce/woocommerce/blob/trunk/docs/getting-started/developer-resources.md)** | A centralized collection of documentation, tools, and resources for developers working with WooCommerce. |
-| **[Developer Tools](https://github.com/woocommerce/woocommerce/blob/trunk/docs/getting-started/developer-tools.md)** | A centralized collection of documentation, tools, and resources for developers working with WooCommerce. |
+| **[Developer Resources](https://github.com/woocommerce/woocommerce/blob/trunk/docs/getting-started/developer-resources.md)** | Check out a list of the key resources for Woo developers. |
+| **[Developer Tools](https://github.com/woocommerce/woocommerce/blob/trunk/docs/getting-started/developer-tools.md)** | The tools you need for working with WooCommerce. |
 | **[REST API Documentation](http://woocommerce.github.io/woocommerce-rest-api-docs/)** | Covers our latest REST API and legacy versions v1, v2 and v3. |
 | **[Internal API Documentation](https://docs.woocommerce.com/wc-apidocs/index.html)** | Automagically generated from our source code. |
 | **[End-user Documentation](https://docs.woocommerce.com/)** | Docs for users, including documentation for extensions. |
