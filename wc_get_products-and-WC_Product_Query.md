@@ -263,6 +263,18 @@ $args = array(
 $products = wc_get_products( $args );
 ```
 
+**name**
+
+Accepts a string: the product name (sometimes referred to as the product title) to match on. Case sensitivity depends on the collation of the WordPress posts table.
+
+```
+// Get a product named "Test Product".
+$args = array(
+    'name' => 'Test Product',
+);
+$products = wc_get_products( $args );
+```
+
 **tag**
 
 Accepts an array: Limit results to products assigned to specific tags by slug.
