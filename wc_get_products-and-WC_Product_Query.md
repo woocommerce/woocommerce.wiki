@@ -287,6 +287,17 @@ $args = array(
 $products = wc_get_products( $args );
 ```
 
+**tag ID**
+
+Accepts a single ID or an array of IDs: Limit results to products assigned to specific tags by ID.
+
+```
+$args = array(
+    'product_tag_id' => array( 17, 23 ),
+);
+$products = wc_get_products( $args );
+```
+
 **category**
 
 Accepts an array: Limit result to products assigned to specific categories by slug.
@@ -295,6 +306,17 @@ Accepts an array: Limit result to products assigned to specific categories by sl
 // Get shirts.
 $args = array(
     'category' => array( 'shirts' ),
+);
+$products = wc_get_products( $args );
+```
+
+**category ID**
+
+Accepts a single ID or an array of IDs: Limit result to products assigned to specific categories by ID.
+
+```
+$args = array(
+    'product_category_id' => array( 17, 23 ),
 );
 $products = wc_get_products( $args );
 ```
