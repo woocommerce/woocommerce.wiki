@@ -25,6 +25,15 @@
 	<li><a href="#wc-shipping_method">wc shipping_method</a></li>
 	<li><a href="#wc-payment_gateway">wc payment_gateway</a></li>
 	<li><a href="#wc-com">wc com</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-hpos-status">wc hpos status</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-cot-enable">wc cot enable</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-cot-disable">wc cot disable</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-cot-count_unmigrated">wc cot count_unmigrated</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-cot-sync">wc cot sync</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-cot-verify_cot_data">wc cot verify_cot_data</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-hpos-diff">wc hpos diff</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-hpos-backfill">wc hpos backfill</a></li>
+<li><a href="https://github.com/woocommerce/woocommerce/wiki/HPOS-CLI-commands#wc-hpos-cleanup">wc hpos cleanup</a></li>
 </ul>
 <h2>wc shop_coupon</h2>
 <h3>wc shop_coupon list</h3>
