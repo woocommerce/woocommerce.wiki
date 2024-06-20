@@ -321,4 +321,4 @@ The following tables are installed with WooCommerce. Please note, each table nam
 | `expires`        | `datetime`   |      |         | `0000-00-00 00:00:00` |       |
 
 ## Source File
-The database scheme is defined in [`includes/class-wc-install.php`](https://github.com/woocommerce/woocommerce/blob/trunk/includes/class-wc-install.php)
+The database scheme is defined in [`includes/class-wc-install.php`](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/includes/class-wc-install.php)
