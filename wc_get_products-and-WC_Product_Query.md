@@ -64,12 +64,20 @@ $products = $query->get_products();
 
 **status**
 
-Accepts a string or array of strings: one or more of 'draft', 'pending', 'private', 'publish', or a custom status. By default include all WP default post statuses: `array( 'draft', 'pending', 'private', 'publish' )`. 
+Accepts a string or array of strings: one or more of 'draft', 'pending', 'private', 'publish', or a custom status. For a list of all available statuses, you can check the [ProductStatus constant class](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/src/Enums/ProductStatus.php).
 
 ```
 // Get draft products.
 $args = array(
     'status' => 'draft',
+);
+$products = wc_get_products( $args );
+```
+
+Referencing the constant class:
+```
+$args = array(
+    'status' => ProductStatus::DRAFT,
 );
 $products = wc_get_products( $args );
 ```
