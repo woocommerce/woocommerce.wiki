@@ -84,12 +84,20 @@ $products = wc_get_products( $args );
 
 **type**
 
-Accepts a string or array of strings: one or more of 'external', 'grouped', 'simple', 'variable', or a custom type.
+Accepts a string or array of strings: one or more of 'external', 'grouped', 'simple', 'variable', or a custom type. For a list of the standard product types, you can check the [ProductType constant class](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/src/Enums/ProductType.php).
 
 ```
 // Get external products.
 $args = array(
     'type' => 'external',
+);
+$products = wc_get_products( $args );
+```
+
+Referencing the constant class:
+```
+$args = array(
+    'type' => ProductType::EXTERNAL,
 );
 $products = wc_get_products( $args );
 ```
