@@ -442,7 +442,7 @@ Accepts a string: 'taxable', 'shipping', or 'none'.
 ```
 // Get taxable products.
 $args = array(
-    'stock_status' => 'taxable',
+    'tax_status' => 'taxable',
 );
 $products = wc_get_products( $args );
 ```
