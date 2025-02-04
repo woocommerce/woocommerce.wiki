@@ -411,6 +411,15 @@ $args = array(
 $products = wc_get_products( $args );
 ```
 
+Referencing the constant class:
+
+```
+$args = array(
+    'visibility' => CatalogVisibility::CATALOG,
+);
+$products = wc_get_products( $args );
+```
+
 **stock_quantity**
 
 Accepts an int: The quantity of a product in stock.
@@ -435,6 +444,15 @@ $args = array(
 $products = wc_get_products( $args );
 ```
 
+Referencing the constant class:
+
+```
+$args = array(
+    'stock_status' => ProductStockStatus::OUT_OF_STOCK,
+);
+$products = wc_get_products( $args );
+```
+
 **tax_status**
 
 Accepts a string: 'taxable', 'shipping', or 'none'. For a list of all available values, you can check the [ProductTaxStatus constant class](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/src/Enums/ProductTaxStatus.php).
@@ -443,6 +461,15 @@ Accepts a string: 'taxable', 'shipping', or 'none'. For a list of all available 
 // Get taxable products.
 $args = array(
     'tax_status' => 'taxable',
+);
+$products = wc_get_products( $args );
+```
+
+Referencing the constant class:
+
+```
+$args = array(
+    'tax_status' => ProductTaxStatus::TAXABLE,
 );
 $products = wc_get_products( $args );
 ```
