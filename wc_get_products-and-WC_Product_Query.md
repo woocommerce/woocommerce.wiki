@@ -401,7 +401,7 @@ $products = wc_get_products( $args );
 
 **visibility**
 
-Accepts a string: One of 'visible', 'catalog', 'search', or 'hidden'.
+Accepts a string: One of 'visible', 'catalog', 'search', or 'hidden'. For a list of all available values, you can check the [CatalogVisibility constant class](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/src/Enums/CatalogVisibility.php).
 
 ```
 // Get products that show in the catalog.
@@ -425,7 +425,7 @@ $products = wc_get_products( $args );
 
 **stock_status**
 
-Accepts a string: 'outofstock' or 'instock'.
+Accepts a string: 'outofstock' or 'instock'. For a list of all available values, you can check the [ProductStockStatus constant class](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/src/Enums/ProductStockStatus.php).
 
 ```
 // Get out of stock products.
@@ -437,7 +437,7 @@ $products = wc_get_products( $args );
 
 **tax_status**
 
-Accepts a string: 'taxable', 'shipping', or 'none'.
+Accepts a string: 'taxable', 'shipping', or 'none'. For a list of all available values, you can check the [ProductTaxStatus constant class](https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/src/Enums/ProductTaxStatus.php).
 
 ```
 // Get taxable products.
