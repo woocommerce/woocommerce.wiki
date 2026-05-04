@@ -16,7 +16,7 @@ Visit the [Product CSV Importer and Exporter](https://docs.woocommerce.com/docum
 - CSVs should be in UTF-8 format.
 - Any dates should be defined for the store's local timezone.
 - If importing a boolean value (true or false) use 1 or 0 in your CSV.
-- Multiple values in a field get separated with commas.
+- Multiple values in a field get separated with commas, surrounded by quotes.  For example "Small, Medium, Large".
 - If referencing an existing product ID, prefix the id with `id:`. If referencing a SKU, no prefix is needed. e.g. `id:100, SKU101` 
 - Custom meta is supported/imported but only plain text - no support for JSON or Serialised data.
 - Taxonomy term hierarchy is denoted with `>`, terms are separated with commas.
